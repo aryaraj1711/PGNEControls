@@ -1,0 +1,31 @@
+$script = <<-SCRIPT
+sudo sed  -i 's/ChallengeResponseAuthentication no/ChallengeResponseAuthentication yes/' /etc/ssh/sshd_config
+sudo systemctl restart sshd
+curl -fsSL https://get.docker.com -o get-docker.sh
+sudo chmod +x get-docker.sh
+sudo sh get-docker.sh
+sudo usermod -aG docker vagrant
+sudo curl -L "https://github.com/docker/compose/releases/download/1.26.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
+sudo touch /usr/sbin/tcpdump
+sudo chmod +x /usr/sbin/tcpdump
+sudo touch /usr/sbin/tcpslice
+sudo chmod +x /usr/sbin/tcpslice
+sudo route del default
+sudo route add default gw 192.168.100.1 dev enp0s8
+sudo sh -c 'echo SystemMaxUse=50M >> /etc/systemd/journald.conf'
+sudo systemctl restart systemd-journald.service
+SCRIPT
+
+Vagrant.configure("2") do |config|
+  config.vm.box = "ubuntu/bionic64"
+  config.vm.network "public_network", ip: "192.168.100.50", bridge: "eno1"
+  config.vm.provision "shell", inline: $script
+  config.vm.provider :virtualbox do |vb|
+    vb.customize ['modifyvm', :id,'--memory', '1024']
+  end
+  config.vm.provision "shell",
+    run: "always",
+    inline: "sudo route del default; sudo route add default gw 192.168.100.1 dev enp0s8"  
+end
+

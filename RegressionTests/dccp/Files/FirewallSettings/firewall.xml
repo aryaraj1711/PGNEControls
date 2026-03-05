@@ -1,0 +1,189 @@
+<?xml version="1.0"?>
+<iptables-rules version="1.0">
+  <table name="nat">
+    <chain name="POSTROUTING" policy="ACCEPT" packet-count="0" byte-count="0" />
+    <chain name="PREROUTING" policy="ACCEPT" packet-count="0" byte-count="0" />
+    <chain name="OUTPUT" policy="ACCEPT" packet-count="0" byte-count="0" />
+  </table>
+  <table name="filter">
+    <chain name="INPUT" policy="ACCEPT" packet-count="0" byte-count="0">
+      <rule>
+        <conditions>
+          <match>
+            <i>enp0s8</i>
+            <p>udp</p>
+          </match>
+          <udp>
+            <dport>2000</dport>
+          </udp>
+          <pkttype>
+            <pkt-type>MULTICAST</pkt-type>
+          </pkttype>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <i>enp0s8</i>
+            <p>tcp</p>
+          </match>
+          <tcp>
+            <dport>22</dport>
+          </tcp>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <i>enp0s8</i>
+            <p>tcp</p>
+          </match>
+          <tcp>
+            <dport>1081</dport>
+          </tcp>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <i>enp0s3</i>
+            <p>udp</p>
+          </match>
+          <udp>
+            <dport>2000</dport>
+          </udp>
+          <pkttype>
+            <pkt-type>MULTICAST</pkt-type>
+          </pkttype>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <i>enp0s3</i>
+            <p>tcp</p>
+          </match>
+          <tcp>
+            <dport>22</dport>
+          </tcp>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <i>enp0s3</i>
+            <p>tcp</p>
+          </match>
+          <tcp>
+            <dport>1081</dport>
+          </tcp>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <i>lo</i>
+          </match>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+    </chain>
+    <chain name="FORWARD" policy="ACCEPT" packet-count="0" byte-count="0">
+      <rule>
+        <conditions>
+          <conntrack>
+            <ctstate>ESTABLISHED</ctstate>
+          </conntrack>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <i>lo</i>
+          </match>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <o>lo</o>
+          </match>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+    </chain>
+    <chain name="OUTPUT" policy="ACCEPT" packet-count="0" byte-count="0">
+      <rule>
+        <conditions>
+          <addrtype>
+            <dst-type>MULTICAST</dst-type>
+          </addrtype>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <conntrack>
+            <ctstate>ESTABLISHED</ctstate>
+          </conntrack>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <o>lo</o>
+          </match>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <p>icmp</p>
+          </match>
+          <icmp>
+            <icmp-type>3</icmp-type>
+          </icmp>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+    </chain>
+  </table>
+</iptables-rules>

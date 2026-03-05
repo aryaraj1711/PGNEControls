@@ -1,0 +1,15 @@
+ <MRow17 Number="17">
+                    <MAP2 Number="2" SNODE="Channel-2 DNP TCP Slave_Node_2">
+                        <Row Number="1">
+                            <OBJTYPE>Analog Inputs</OBJTYPE>
+                            <ADDRESS Type="key1">1</ADDRESS>
+                            <NPOINTS Type="key2">1</NPOINTS>
+                            <CMASK>1</CMASK>
+                            <SDVAR>1</SDVAR>
+                            <EDVAR>1</EDVAR>
+                            <DESC></DESC>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP2>
+</MRow17>
+               

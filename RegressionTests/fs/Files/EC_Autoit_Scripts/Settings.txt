@@ -1,0 +1,35 @@
+Program_Location:C:\Program Files (x86)\Kalkitech\EasyConnect\EasyConnect.exe
+UserName:Admin
+Password:nit123
+ECC_File_Location:E:\Projects_RDI\Automation Common\fs\Files\EC_Autoit_Scripts\test123.ecc
+ECC_File_Name:test123.ecc
+
+EasyConnect_Version_others:EasyConnect version Name	6.2.1
+EasyConnect_Version_genc:6.2.1
+DCCP_Version_others:DCCP version Name 	3.6.0
+DCCP_Version_Genc:4.2.1
+GPC_Version_others:GPC version Name 	3.6.0
+GPC_Version_genc:4.2.1
+GPC_BUILD_DATE_OTHERS:Build Date 	23 Jan 2018 18:44:58
+GPC_BUILD_DATE_GENC:29 Nov 2018 16:16:28
+DEVICE_GENERATION_GENC:GEN_C
+DEVICE_GENERATION_OTHERS:Device Generation	GEN_B
+
+Location_to_save_version_info:C:\Users\Vaisakh\Desktop\AutoIT\Scripts\DeviceInfo.txt
+Location_to_save_packet_capture:C:\Users\Vaisakh\Desktop\AutoIT\Scripts\Etpck40.PCAP
+
+TIMEZONE:Time Zone	(GMT+05:00)Islamabad, Karachi, Tashkent
+
+Ping_Retry:400
+Device_IPAddress:192.168.100.52
+Device_IPAddress_New:192.168.100.77
+ipn0:192
+ipn1:168
+ipn2:100
+ipn3:77
+ipeth1:1    
+ipeth2:2		
+ipeth3:3		
+ipeth4:4		
+ipeth5:5
+---------------------------------------------------------------

@@ -1,0 +1,117 @@
+<configuration>
+	<DERControlList name = "DERControlList" href="/DERControlList">
+		<_name>dercl1</_name>
+		<pollRate type="attrib">10</pollRate>
+		<href type="attrib">/DERControlList/dercl1</href>
+		<subscribable type="attrib">1</subscribable>
+	</DERControlList>
+	<DefaultDERControl name="DefaultDERControl" href="/DefaultDERControl">
+		<_name>dderc1</_name>
+		<href type="attrib">/DefaultDERControl/dderc1</href>
+		<subscribable type="attrib">0</subscribable>
+		<DERControlBase_opModConnect></DERControlBase_opModConnect>
+		<DERControlBase_opModEnergize></DERControlBase_opModEnergize>
+		<DERControlBase_opModFixedPFAbsorbW_displacement>560</DERControlBase_opModFixedPFAbsorbW_displacement>
+		<DERControlBase_opModFixedPFAbsorbW_excitation>1</DERControlBase_opModFixedPFAbsorbW_excitation>
+		<DERControlBase_opModFixedPFAbsorbW_multiplier>1</DERControlBase_opModFixedPFAbsorbW_multiplier>
+		<DERControlBase_opModFixedPFInjectW_displacement></DERControlBase_opModFixedPFInjectW_displacement>
+		<DERControlBase_opModFixedPFInjectW_excitation></DERControlBase_opModFixedPFInjectW_excitation>
+		<DERControlBase_opModFixedPFInjectW_multiplier></DERControlBase_opModFixedPFInjectW_multiplier>
+		<DERControlBase_opModFixedVar_refType></DERControlBase_opModFixedVar_refType>
+		<DERControlBase_opModFixedVar_value></DERControlBase_opModFixedVar_value>
+		<DERControlBase_opModFixedW>8888</DERControlBase_opModFixedW>
+		<DERControlBase_opModFreqDroop_dBOF></DERControlBase_opModFreqDroop_dBOF>
+		<DERControlBase_opModFreqDroop_dBUF></DERControlBase_opModFreqDroop_dBUF>
+		<DERControlBase_opModFreqDroop_kOF></DERControlBase_opModFreqDroop_kOF>
+		<DERControlBase_opModFreqDroop_kUF></DERControlBase_opModFreqDroop_kUF>
+		<DERControlBase_opModFreqDroop_openLoopTms></DERControlBase_opModFreqDroop_openLoopTms>
+		<DERControlBase_opModFreqWatt></DERControlBase_opModFreqWatt>
+		<DERControlBase_opModHFRTMustTrip></DERControlBase_opModHFRTMustTrip>
+		<DERControlBase_opModHVRTMomentaryCessation></DERControlBase_opModHVRTMomentaryCessation>
+		<DERControlBase_opModHVRTMustTrip></DERControlBase_opModHVRTMustTrip>
+		<DERControlBase_opModLFRTMustTrip></DERControlBase_opModLFRTMustTrip>
+		<DERControlBase_opModLVRTMomentaryCessation></DERControlBase_opModLVRTMomentaryCessation>
+		<DERControlBase_opModLVRTMustTrip></DERControlBase_opModLVRTMustTrip>
+		<DERControlBase_opModMaxLimW></DERControlBase_opModMaxLimW>
+		<DERControlBase_opModTargetVar_multiplier></DERControlBase_opModTargetVar_multiplier>
+		<DERControlBase_opModTargetVar_value></DERControlBase_opModTargetVar_value>
+		<DERControlBase_opModTargetW_multiplier></DERControlBase_opModTargetW_multiplier>
+		<DERControlBase_opModTargetW_value></DERControlBase_opModTargetW_value>
+		<DERControlBase_opModVoltVar></DERControlBase_opModVoltVar>
+		<DERControlBase_opModVoltWatt></DERControlBase_opModVoltWatt>
+		<DERControlBase_opModWattPF></DERControlBase_opModWattPF>
+		<DERControlBase_opModWattVar></DERControlBase_opModWattVar>
+		<DERControlBase_rampTms></DERControlBase_rampTms>
+		<setESDelay></setESDelay>
+		<setESHighFreq></setESHighFreq>
+		<setESHighVolt></setESHighVolt>
+		<setESLowFreq></setESLowFreq>
+		<setESLowVolt></setESLowVolt>
+		<setESRampTms></setESRampTms>
+		<setESRandomDelay></setESRandomDelay>
+		<setGradW></setGradW>
+		<setSoftGradW></setSoftGradW>
+	</DefaultDERControl>
+	<DERProgramList name="DERProgramList" href="/DERProgramList">
+		<_name>dpl1</_name>
+		<pollRate type="attrib">40</pollRate>
+		<href type="attrib">/DERProgramList/dpl1</href>
+		<subscribable type="attrib">1</subscribable>
+	</DERProgramList>
+
+	<DERProgram name="dpl1" href="/DERProgramList/dpl1">
+		<_name>dp1</_name>
+		<href type="attrib">/DERProgramList/dpl1/dp1</href>
+		<mRID>80020000634ebed300000001000010c7</mRID>
+		<description>dp1</description>
+		<ActiveDERControlListLink></ActiveDERControlListLink>
+		<DefaultDERControlLink>/DefaultDERControl/dderc1</DefaultDERControlLink>
+		<DERControlListLink>/DERControlList/dercl1</DERControlListLink>
+		<DERCurveListLink>/DERCurveList/dcl1</DERCurveListLink>
+		<primacy>1</primacy>
+	</DERProgram>
+	<FunctionSetAssignmentsList name="FunctionSetAssignmentsList" href="/FunctionSetAssignmentsList">
+		<_name>fsal1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<href type="attrib">/FunctionSetAssignmentsList/fsal1</href>
+		<subscribable type="attrib">1</subscribable>
+	</FunctionSetAssignmentsList>
+	<FunctionSetAssignments name="fsal1" href="/FunctionSetAssignmentsList/fsal1">
+		<_name>fsa1</_name>
+		<href type="attrib">/FunctionSetAssignmentsList/fsal1/fsa1</href>
+		<DERProgramListLink>/DERProgramList/dpl1</DERProgramListLink>
+		<TimeLink>/tm</TimeLink>
+		<mRID>80020000634ebf5100000003000010c7</mRID>
+		<description>fsa1</description>
+	</FunctionSetAssignments>
+	<EndDeviceList name="EndDeviceList" href="/EndDeviceList">
+		<_name>edev1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<subscribable type="attrib">1</subscribable>
+		<href type="attrib">/EndDeviceList/edev1</href>
+		<_isAggregator>0</_isAggregator>
+	</EndDeviceList>
+	<EndDevice name = "edev1" href="/EndDeviceList/edev1">
+		<_name>SolarDev1</_name>
+		<href type="attrib">/EndDeviceList/edev1/SolarDev1</href>
+		<subscribable type="attrib">1</subscribable>
+		<_derCount>1</_derCount>
+		<deviceCategory>00</deviceCategory>
+		<DeviceInformationLink></DeviceInformationLink>
+		<lFDI>090B816C1EB1AE89E37BE913A0DB89E1E17AB3E5</lFDI>
+		<sFDI>24279835532</sFDI>
+		<changedTime>1594273391</changedTime>
+		<FunctionSetAssignmentsListLink>/FunctionSetAssignmentsList/fsal1</FunctionSetAssignmentsListLink>
+		<SubscriptionListLink></SubscriptionListLink>
+		<Registration_pIN>130178</Registration_pIN>
+	</EndDevice>
+	<dcap name = "DeviceCapability" href="/DeviceCapability">
+		<_name>1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<href type="attrib">/dcap</href>
+		<DERProgramListLink>/DERProgramList/dpl1</DERProgramListLink>
+		<TimeLink>/tm</TimeLink>
+		<EndDeviceListLink>/EndDeviceList/edev1</EndDeviceListLink>
+		<MirrorUsagePointListLink>/mup</MirrorUsagePointListLink>
+	</dcap>
+</configuration>

@@ -1,0 +1,37 @@
+<MRow18 Number="18">
+                    <MAP2 Number="2" SNODE="Channel-2 MQTT Peer_Publisher_Node_2">
+                        <Row Number="1">
+                            <KEY1 Type="key1">18</KEY1>
+                            <NPOINTS Type="key2">1</NPOINTS>
+                            <ADDTOPIC></ADDTOPIC>
+                            <GPC>2</GPC>
+                            <SCALE>1</SCALE>
+                            <ENPPRDPSH Type="ENPPRDPSH">0</ENPPRDPSH>
+                            <POLLPRD Type="POLLPRD">5</POLLPRD>
+                            <TAGID Type="key3"></TAGID>
+                            <DESC></DESC>
+                            <MQUSRPATCH>
+                                <PATCH>
+                                    <PATH>/point</PATH>
+                                    <TYPE>0</TYPE>
+                                    <VALUE>A</VALUE>
+                                </PATCH>
+                                <PATCH>
+                                    <PATH>/modelid</PATH>
+                                    <TYPE>1</TYPE>
+                                    <VALUE>101</VALUE>
+                                </PATCH>
+                                <PATCH>
+                                    <PATH>/block</PATH>
+                                    <TYPE>0</TYPE>
+                                    <VALUE>fixed</VALUE>
+                                </PATCH>
+                                <PATCH>
+                                    <PATH>/blocknumber</PATH>
+                                    <TYPE>1</TYPE>
+                                    <VALUE>0</VALUE>
+                                </PATCH>
+                            </MQUSRPATCH>
+                        </Row>
+                    </MAP2>
+                </MRow18>

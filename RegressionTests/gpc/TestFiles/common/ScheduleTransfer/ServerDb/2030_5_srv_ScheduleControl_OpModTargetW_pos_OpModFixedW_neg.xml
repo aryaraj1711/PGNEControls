@@ -1,0 +1,54 @@
+<configuration>
+	<DERControl name = "Control1" href="/DERControlList/Control1">
+		<_name>1</_name>
+		<href type="attrib">/DERControlList/Control1/1</href>
+		<replyTo type="attrib">/rsps/schedule/rsp</replyTo>
+		<responseRequired type="attrib">07</responseRequired>
+		<mRID>800200005f34310b00000004000010c7</mRID>
+		<description>control1</description>
+		<version>1</version>
+		<creationTime>1590901700</creationTime>
+		<EventStatus_currentStatus>0</EventStatus_currentStatus>
+		<EventStatus_dateTime>1590901700</EventStatus_dateTime>
+		<EventStatus_potentiallySuperseded>0</EventStatus_potentiallySuperseded>
+		<EventStatus_potentiallySupersededTime>0</EventStatus_potentiallySupersededTime>
+		<EventStatus_reason>test</EventStatus_reason>
+		<interval_duration>30</interval_duration>
+		<interval_start>1608730056</interval_start>
+		<randomizeDuration>0</randomizeDuration>
+		<randomizeStart>0</randomizeStart>
+		<DERControlBase_opModConnect></DERControlBase_opModConnect>
+		<DERControlBase_opModEnergize></DERControlBase_opModEnergize>
+		<DERControlBase_opModFixedPFAbsorbW_displacement></DERControlBase_opModFixedPFAbsorbW_displacement>
+		<DERControlBase_opModFixedPFAbsorbW_excitation></DERControlBase_opModFixedPFAbsorbW_excitation>
+		<DERControlBase_opModFixedPFAbsorbW_multiplier></DERControlBase_opModFixedPFAbsorbW_multiplier>
+		<DERControlBase_opModFixedPFInjectW_displacement></DERControlBase_opModFixedPFInjectW_displacement>
+		<DERControlBase_opModFixedPFInjectW_excitation></DERControlBase_opModFixedPFInjectW_excitation>
+		<DERControlBase_opModFixedPFInjectW_multiplier></DERControlBase_opModFixedPFInjectW_multiplier>
+		<DERControlBase_opModFixedVar_refType></DERControlBase_opModFixedVar_refType>
+		<DERControlBase_opModFixedVar_value></DERControlBase_opModFixedVar_value>
+		<DERControlBase_opModFixedW>-2222</DERControlBase_opModFixedW>
+		<DERControlBase_opModFreqDroop_dBOF></DERControlBase_opModFreqDroop_dBOF>
+		<DERControlBase_opModFreqDroop_dBUF></DERControlBase_opModFreqDroop_dBUF>
+		<DERControlBase_opModFreqDroop_kOF></DERControlBase_opModFreqDroop_kOF>
+		<DERControlBase_opModFreqDroop_kUF></DERControlBase_opModFreqDroop_kUF>
+		<DERControlBase_opModFreqDroop_openLoopTms></DERControlBase_opModFreqDroop_openLoopTms>
+		<DERControlBase_opModFreqWatt></DERControlBase_opModFreqWatt>
+		<DERControlBase_opModHFRTMustTrip></DERControlBase_opModHFRTMustTrip>
+		<DERControlBase_opModHVRTMomentaryCessation></DERControlBase_opModHVRTMomentaryCessation>
+		<DERControlBase_opModHVRTMustTrip></DERControlBase_opModHVRTMustTrip>
+		<DERControlBase_opModLFRTMustTrip></DERControlBase_opModLFRTMustTrip>
+		<DERControlBase_opModLVRTMomentaryCessation></DERControlBase_opModLVRTMomentaryCessation>
+		<DERControlBase_opModLVRTMustTrip></DERControlBase_opModLVRTMustTrip>
+		<DERControlBase_opModMaxLimW></DERControlBase_opModMaxLimW>
+		<DERControlBase_opModTargetVar_multiplier></DERControlBase_opModTargetVar_multiplier>
+		<DERControlBase_opModTargetVar_value></DERControlBase_opModTargetVar_value>
+		<DERControlBase_opModTargetW_multiplier>0</DERControlBase_opModTargetW_multiplier>
+		<DERControlBase_opModTargetW_value>1111</DERControlBase_opModTargetW_value>
+		<DERControlBase_opModVoltVar></DERControlBase_opModVoltVar>
+		<DERControlBase_opModVoltWatt></DERControlBase_opModVoltWatt>
+		<DERControlBase_opModWattPF></DERControlBase_opModWattPF>
+		<DERControlBase_opModWattVar></DERControlBase_opModWattVar>
+		<DERControlBase_rampTms></DERControlBase_rampTms>
+	</DERControl>
+</configuration>

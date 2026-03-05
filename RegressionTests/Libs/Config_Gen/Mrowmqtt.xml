@@ -1,0 +1,14 @@
+<MRow19 Number="19">
+                    <MAP2 Number="2" SNODE="Channel-1 MQTT Peer_Publisher_Node_2">
+                        <Row Number="1">
+                            <KEY1 Type="key1">19</KEY1>
+                            <NPOINTS Type="key2">1</NPOINTS>
+                            <TAGID Type="key3">100001BD</TAGID>
+                            <GPC>2</GPC>
+                            <ENPPRDPSH Type="ENPPRDPSH">0</ENPPRDPSH>
+                            <POLLPRD Type="POLLPRD">60</POLLPRD>
+                            <SCALE>1</SCALE>
+                            <DESC></DESC>
+                        </Row>
+                    </MAP2>
+                </MRow19>

@@ -1,0 +1,16 @@
+<configuration>
+	<EndDevice name = "edev1" href="/EndDeviceList/edev1">
+		<_name>2</_name>
+		<href type="attrib">/EndDeviceList/edev1/2</href>
+		<subscribable type="attrib">1</subscribable>
+		<_derCount>2</_derCount>
+		<deviceCategory>00</deviceCategory>
+		<DeviceInformationLink></DeviceInformationLink>
+		<lFDI>406E4928158415B4C585406E4928158415B4C585</lFDI>
+		<sFDI>172955121935</sFDI>
+		<changedTime>1594273391</changedTime>
+		<FunctionSetAssignmentsListLink></FunctionSetAssignmentsListLink>
+		<SubscriptionListLink></SubscriptionListLink>
+		<Registration_pIN>130178</Registration_pIN>
+	</EndDevice>
+</configuration>

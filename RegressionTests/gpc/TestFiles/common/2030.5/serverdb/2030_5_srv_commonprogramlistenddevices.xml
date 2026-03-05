@@ -1,0 +1,239 @@
+<configuration>
+	<DERCurveList name = "DERCurveList" href="/DERCurveList">
+		<_name>curve1</_name>
+		<href type="attrib">/DERCurveList/curve1</href>
+	</DERCurveList>
+	<DERCurve name = "curve1" href="/DERCurveList/curve1" _name="1">
+		<_name>1</_name>
+		<href type="attrib">/DERCurveList/curve1/1</href>
+		<mRID>800200005f33db0f00000000000010c7</mRID>
+		<description>testing</description>
+		<autonomousVRefEnable>0</autonomousVRefEnable>
+		<autonomousVRefTimeConstant>1</autonomousVRefTimeConstant>
+		<creationTime>1590901700</creationTime>
+		<CurveData_xvalue type="array">1,2,3,4,5,6,7,8,9,10</CurveData_xvalue>
+		<CurveData_yvalue type="array">100,200,300,400,500,600,700,800,900,1000</CurveData_yvalue>
+		<curveType>2</curveType>
+		<openLoopTms>1</openLoopTms>
+		<rampDecTms>2</rampDecTms>
+		<rampIncTms>3</rampIncTms>
+		<rampPT1Tms>4</rampPT1Tms>
+		<vRef>0</vRef>
+		<xMultiplier>0</xMultiplier>
+		<yMultiplier>0</yMultiplier>
+		<yRefType>0</yRefType>
+	</DERCurve>
+	<DERControlList name = "DERControlList" href="/DERControlList">
+		<_name>Control1</_name>
+		<pollRate type="attrib"></pollRate>
+		<href type="attrib">/DERControlList/Control1</href>
+		<subscribable type="attrib">1</subscribable>
+	</DERControlList>
+	<DERControl name = "Control1" href="/DERControlList/Control1">
+		<_name>1</_name>
+		<href type="attrib">/DERControlList/Control1/1</href>
+		<replyTo type="attrib"></replyTo>
+		<responseRequired type="attrib">00</responseRequired>
+		<mRID>800200005f34310b00000004000010c7</mRID>
+		<description>control1</description>
+		<version>1</version>
+		<creationTime>1590901700</creationTime>
+		<EventStatus_currentStatus>2</EventStatus_currentStatus>
+		<EventStatus_dateTime>1590901700</EventStatus_dateTime>
+		<EventStatus_potentiallySuperseded>0</EventStatus_potentiallySuperseded>
+		<EventStatus_potentiallySupersededTime>0</EventStatus_potentiallySupersededTime>
+		<EventStatus_reason>test</EventStatus_reason>
+		<interval_duration>20</interval_duration>
+		<interval_start>1590901700</interval_start>
+		<randomizeDuration>0</randomizeDuration>
+		<randomizeStart>0</randomizeStart>
+		<DERControlBase_opModConnect></DERControlBase_opModConnect>
+		<DERControlBase_opModEnergize></DERControlBase_opModEnergize>
+		<DERControlBase_opModFixedPFAbsorbW_displacement></DERControlBase_opModFixedPFAbsorbW_displacement>
+		<DERControlBase_opModFixedPFAbsorbW_excitation></DERControlBase_opModFixedPFAbsorbW_excitation>
+		<DERControlBase_opModFixedPFAbsorbW_multiplier></DERControlBase_opModFixedPFAbsorbW_multiplier>
+		<DERControlBase_opModFixedPFInjectW_displacement></DERControlBase_opModFixedPFInjectW_displacement>
+		<DERControlBase_opModFixedPFInjectW_excitation></DERControlBase_opModFixedPFInjectW_excitation>
+		<DERControlBase_opModFixedPFInjectW_multiplier></DERControlBase_opModFixedPFInjectW_multiplier>
+		<DERControlBase_opModFixedVar_refType></DERControlBase_opModFixedVar_refType>
+		<DERControlBase_opModFixedVar_value></DERControlBase_opModFixedVar_value>
+		<DERControlBase_opModFixedW></DERControlBase_opModFixedW>
+		<DERControlBase_opModFreqDroop_dBOF></DERControlBase_opModFreqDroop_dBOF>
+		<DERControlBase_opModFreqDroop_dBUF></DERControlBase_opModFreqDroop_dBUF>
+		<DERControlBase_opModFreqDroop_kOF></DERControlBase_opModFreqDroop_kOF>
+		<DERControlBase_opModFreqDroop_kUF></DERControlBase_opModFreqDroop_kUF>
+		<DERControlBase_opModFreqDroop_openLoopTms></DERControlBase_opModFreqDroop_openLoopTms>
+		<DERControlBase_opModFreqWatt></DERControlBase_opModFreqWatt>
+		<DERControlBase_opModHFRTMustTrip></DERControlBase_opModHFRTMustTrip>
+		<DERControlBase_opModHVRTMomentaryCessation></DERControlBase_opModHVRTMomentaryCessation>
+		<DERControlBase_opModHVRTMustTrip></DERControlBase_opModHVRTMustTrip>
+		<DERControlBase_opModLFRTMustTrip></DERControlBase_opModLFRTMustTrip>
+		<DERControlBase_opModLVRTMomentaryCessation></DERControlBase_opModLVRTMomentaryCessation>
+		<DERControlBase_opModLVRTMustTrip></DERControlBase_opModLVRTMustTrip>
+		<DERControlBase_opModMaxLimW></DERControlBase_opModMaxLimW>
+		<DERControlBase_opModTargetVar_multiplier></DERControlBase_opModTargetVar_multiplier>
+		<DERControlBase_opModTargetVar_value></DERControlBase_opModTargetVar_value>
+		<DERControlBase_opModTargetW_multiplier></DERControlBase_opModTargetW_multiplier>
+		<DERControlBase_opModTargetW_value></DERControlBase_opModTargetW_value>
+		<DERControlBase_opModVoltVar></DERControlBase_opModVoltVar>
+		<DERControlBase_opModVoltWatt></DERControlBase_opModVoltWatt>
+		<DERControlBase_opModWattPF>/DERCurveList/curve1/1</DERControlBase_opModWattPF>
+		<DERControlBase_opModWattVar></DERControlBase_opModWattVar>
+		<DERControlBase_rampTms></DERControlBase_rampTms>
+	</DERControl>
+	<DefaultDERControl name="DefaultDERControl" href="/DefaultDERControl">
+		<_name>1</_name>
+		<href type="attrib">/DefaultDERControl/1</href>
+		<subscribable type="attrib">1</subscribable>
+		<DERControlBase_opModConnect></DERControlBase_opModConnect>
+		<DERControlBase_opModEnergize></DERControlBase_opModEnergize>
+		<DERControlBase_opModFixedPFAbsorbW_displacement></DERControlBase_opModFixedPFAbsorbW_displacement>
+		<DERControlBase_opModFixedPFAbsorbW_excitation></DERControlBase_opModFixedPFAbsorbW_excitation>
+		<DERControlBase_opModFixedPFAbsorbW_multiplier></DERControlBase_opModFixedPFAbsorbW_multiplier>
+		<DERControlBase_opModFixedPFInjectW_displacement></DERControlBase_opModFixedPFInjectW_displacement>
+		<DERControlBase_opModFixedPFInjectW_excitation></DERControlBase_opModFixedPFInjectW_excitation>
+		<DERControlBase_opModFixedPFInjectW_multiplier></DERControlBase_opModFixedPFInjectW_multiplier>
+		<DERControlBase_opModFixedVar_refType></DERControlBase_opModFixedVar_refType>
+		<DERControlBase_opModFixedVar_value></DERControlBase_opModFixedVar_value>
+		<DERControlBase_opModFixedW>9500</DERControlBase_opModFixedW>
+		<DERControlBase_opModFreqDroop_dBOF></DERControlBase_opModFreqDroop_dBOF>
+		<DERControlBase_opModFreqDroop_dBUF></DERControlBase_opModFreqDroop_dBUF>
+		<DERControlBase_opModFreqDroop_kOF></DERControlBase_opModFreqDroop_kOF>
+		<DERControlBase_opModFreqDroop_kUF></DERControlBase_opModFreqDroop_kUF>
+		<DERControlBase_opModFreqDroop_openLoopTms></DERControlBase_opModFreqDroop_openLoopTms>
+		<DERControlBase_opModFreqWatt></DERControlBase_opModFreqWatt>
+		<DERControlBase_opModHFRTMustTrip></DERControlBase_opModHFRTMustTrip>
+		<DERControlBase_opModHVRTMomentaryCessation></DERControlBase_opModHVRTMomentaryCessation>
+		<DERControlBase_opModHVRTMustTrip></DERControlBase_opModHVRTMustTrip>
+		<DERControlBase_opModLFRTMustTrip></DERControlBase_opModLFRTMustTrip>
+		<DERControlBase_opModLVRTMomentaryCessation></DERControlBase_opModLVRTMomentaryCessation>
+		<DERControlBase_opModLVRTMustTrip></DERControlBase_opModLVRTMustTrip>
+		<DERControlBase_opModMaxLimW></DERControlBase_opModMaxLimW>
+		<DERControlBase_opModTargetVar_multiplier></DERControlBase_opModTargetVar_multiplier>
+		<DERControlBase_opModTargetVar_value></DERControlBase_opModTargetVar_value>
+		<DERControlBase_opModTargetW_multiplier></DERControlBase_opModTargetW_multiplier>
+		<DERControlBase_opModTargetW_value></DERControlBase_opModTargetW_value>
+		<DERControlBase_opModVoltVar></DERControlBase_opModVoltVar>
+		<DERControlBase_opModVoltWatt></DERControlBase_opModVoltWatt>
+		<DERControlBase_opModWattPF></DERControlBase_opModWattPF>
+		<DERControlBase_opModWattVar></DERControlBase_opModWattVar>
+		<DERControlBase_rampTms></DERControlBase_rampTms>
+		<setESDelay>1</setESDelay>
+		<setESHighFreq></setESHighFreq>
+		<setESHighVolt></setESHighVolt>
+		<setESLowFreq></setESLowFreq>
+		<setESLowVolt></setESLowVolt>
+		<setESRampTms></setESRampTms>
+		<setESRandomDelay></setESRandomDelay>
+		<setGradW></setGradW>
+		<setSoftGradW></setSoftGradW>
+	</DefaultDERControl>
+	<DERProgramList name="DERProgramList" href="/DERProgramList">
+		<_name>program1</_name>
+		<pollRate type="attrib"></pollRate>
+		<href type="attrib">/DERProgramList/program1</href>
+		<subscribable type="attrib">1</subscribable>
+	</DERProgramList>
+	<DERProgram name="program1" href="/DERProgramList/program1">
+		<_name>1</_name>
+		<href type="attrib">/DERProgramList/program1/1</href>
+		<mRID>800200005f3437f800000006000010c7</mRID>
+		<description>program1</description>
+		<ActiveDERControlListLink></ActiveDERControlListLink>
+		<DefaultDERControlLink>/DefaultDERControl/1</DefaultDERControlLink>
+		<DERControlListLink>/DERControlList/Control1</DERControlListLink>
+		<DERCurveListLink>/DERCurveList/curve1</DERCurveListLink>
+		<primacy>0</primacy>
+	</DERProgram>
+	<FunctionSetAssignmentsList name="FunctionSetAssignmentsList" href="/FunctionSetAssignmentsList">
+		<_name>fsa1</_name>
+		<pollRate type="attrib"></pollRate>
+		<href type="attrib">/FunctionSetAssignmentsList/fsa1</href>
+		<subscribable type="attrib">1</subscribable>
+	</FunctionSetAssignmentsList>
+	<FunctionSetAssignments name="fsa1" href="/FunctionSetAssignmentsList/fsa1">
+		<_name>1</_name>
+		<href type="attrib">/FunctionSetAssignmentsList/fsa1/1</href>
+		<DERProgramListLink>/DERProgramList/program1</DERProgramListLink>
+		<TimeLink>/tm</TimeLink>
+		<mRID>800200005f3439f200000008000010c7</mRID>
+		<description>fsa1</description>
+	</FunctionSetAssignments>
+	<FunctionSetAssignmentsList name="FunctionSetAssignmentsList" href="/FunctionSetAssignmentsList">
+		<_name>fsa2</_name>
+		<pollRate type="attrib"></pollRate>
+		<href type="attrib">/FunctionSetAssignmentsList/fsa2</href>
+		<subscribable type="attrib">1</subscribable>
+	</FunctionSetAssignmentsList>
+	<FunctionSetAssignments name="fsa2" href="/FunctionSetAssignmentsList/fsa2">
+		<_name>1</_name>
+		<href type="attrib">/FunctionSetAssignmentsList/fsa2/1</href>
+		<DERProgramListLink>/DERProgramList/program1</DERProgramListLink>
+		<TimeLink>/tm</TimeLink>
+		<mRID>800200005f3439f200000008000010c7</mRID>
+		<description>fsa2</description>
+	</FunctionSetAssignments>
+	<SubscriptionList name="SubscriptionList" href="/SubscriptionList">
+		<_name>sub1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<href type="attrib">/SubscriptionList/sub1</href>
+	</SubscriptionList>
+	<EndDeviceList name="EndDeviceList" href="/EndDeviceList">
+		<_name>edev1</_name>
+		<pollRate type="attrib"></pollRate>
+		<subscribable type="attrib">1</subscribable>
+		<href type="attrib">/EndDeviceList/edev1</href>
+		<_isAggregator>1</_isAggregator>
+	</EndDeviceList>
+	<EndDevice name = "edev1" href="/EndDeviceList/edev1">
+		<_name>3</_name>
+		<href type="attrib">/EndDeviceList/edev1/3</href>
+		<subscribable type="attrib">1</subscribable>
+		<_derCount>3</_derCount>
+		<deviceCategory>00</deviceCategory>
+		<DeviceInformationLink></DeviceInformationLink>
+		<lFDI>427468FF9B96E4D47EB25AECBF1BC52E46D87A95</lFDI>
+		<sFDI>178388049859</sFDI>
+		<changedTime>1594273391</changedTime>
+		<FunctionSetAssignmentsListLink>/FunctionSetAssignmentsList/fsa2</FunctionSetAssignmentsListLink>
+		<SubscriptionListLink>/SubscriptionList/sub1</SubscriptionListLink>
+		<Registration_pIN>130178</Registration_pIN>
+	</EndDevice>
+	<EndDevice name = "edev1" href="/EndDeviceList/edev1">
+		<_name>2</_name>
+		<href type="attrib">/EndDeviceList/edev1/2</href>
+		<subscribable type="attrib">1</subscribable>
+		<_derCount>3</_derCount>
+		<deviceCategory>00</deviceCategory>
+		<DeviceInformationLink></DeviceInformationLink>
+		<lFDI>4E3BD3CC0106C381902CFFABE57906A0AFFB4AF8</lFDI>
+		<sFDI>210006990724</sFDI>
+		<changedTime>1594273391</changedTime>
+		<FunctionSetAssignmentsListLink>/FunctionSetAssignmentsList/fsa1</FunctionSetAssignmentsListLink>
+		<SubscriptionListLink>/SubscriptionList/sub1</SubscriptionListLink>
+		<Registration_pIN>130178</Registration_pIN>
+	</EndDevice>
+	<EndDevice name = "edev1" href="/EndDeviceList/edev1">
+		<_name>1</_name>
+		<href type="attrib">/EndDeviceList/edev1/1</href>
+		<subscribable type="attrib">1</subscribable>
+		<_derCount>1</_derCount>
+		<deviceCategory>00</deviceCategory>
+		<DeviceInformationLink></DeviceInformationLink>
+		<lFDI>090b816c1eb1ae89e37be913a0db89e1e17ab3e5</lFDI>
+		<sFDI>24279835532</sFDI>
+		<changedTime>1594273391</changedTime>
+		<FunctionSetAssignmentsListLink></FunctionSetAssignmentsListLink>
+		<SubscriptionListLink>/SubscriptionList/sub1</SubscriptionListLink>
+		<Registration_pIN>130178</Registration_pIN>
+	</EndDevice>
+	<dcap name = "DeviceCapability" href="/DeviceCapability">
+		<_name>1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<href type="attrib">/dcap</href>
+		<DERProgramListLink></DERProgramListLink>
+		<TimeLink>/tm</TimeLink>
+		<EndDeviceListLink>/EndDeviceList/edev1</EndDeviceListLink>
+		<MirrorUsagePointListLink>/mup</MirrorUsagePointListLink>
+	</dcap>
+</configuration>

@@ -1,0 +1,24 @@
+<MirrorUsagePoint xmlns="urn:ieee:std:2030.5:ns">
+  <mRID>ccdddc6a17a1f46c956ff44f04a47dc9</mRID>
+  <description>MIRROR UP</description>
+  <roleFlags>09</roleFlags>
+  <serviceCategoryKind>0</serviceCategoryKind>
+  <status>1</status>
+  <deviceLFDI>7a9a34424f5efabdc646113053d7c6520c676d6e</deviceLFDI>
+  <MirrorMeterReading>
+    <mRID>39fc71c1b8f95cd0b0b31b1f348d3bab</mRID>
+    <description></description>
+    <lastUpdateTime>1637581288</lastUpdateTime>
+    <nextUpdateTime>1637581348</nextUpdateTime>
+    <ReadingType>
+      <accumulationBehaviour>0</accumulationBehaviour>
+      <commodity>0</commodity>
+      <dataQualifier>0</dataQualifier>
+      <flowDirection>0</flowDirection>
+      <kind>0</kind>
+      <phase>0</phase>
+      <powerOfTenMultiplier>0</powerOfTenMultiplier>
+      <uom>5</uom>
+    </ReadingType>
+  </MirrorMeterReading>
+</MirrorUsagePoint>

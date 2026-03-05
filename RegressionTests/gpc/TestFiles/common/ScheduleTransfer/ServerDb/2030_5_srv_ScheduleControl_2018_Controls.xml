@@ -1,0 +1,58 @@
+<configuration>
+	<DERControl name = "Control1" href="/DERControlList/Control1">
+		<_name>1</_name>
+		<href type="attrib">/DERControlList/Control1/1</href>
+		<replyTo type="attrib">/rsps/schedule/rsp</replyTo>
+		<responseRequired type="attrib">07</responseRequired>
+		<mRID>800200005f34310b00000004000010c7</mRID>
+		<description>control1</description>
+		<version>1</version>
+		<creationTime>1590901700</creationTime>
+		<EventStatus_currentStatus>0</EventStatus_currentStatus>
+		<EventStatus_dateTime>1590901700</EventStatus_dateTime>
+		<EventStatus_potentiallySuperseded>0</EventStatus_potentiallySuperseded>
+		<EventStatus_potentiallySupersededTime>0</EventStatus_potentiallySupersededTime>
+		<EventStatus_reason>test</EventStatus_reason>
+		<interval_duration>30</interval_duration>
+		<interval_start>1608730056</interval_start>
+		<randomizeDuration>0</randomizeDuration>
+		<randomizeStart>0</randomizeStart>
+		<DERControlBase_opModConnect>1</DERControlBase_opModConnect>
+		<DERControlBase_opModEnergize>1</DERControlBase_opModEnergize>
+		<DERControlBase_opModFixedPFAbsorbW_displacement>15</DERControlBase_opModFixedPFAbsorbW_displacement>
+		<DERControlBase_opModFixedPFAbsorbW_excitation>1</DERControlBase_opModFixedPFAbsorbW_excitation>
+		<DERControlBase_opModFixedPFAbsorbW_multiplier>0</DERControlBase_opModFixedPFAbsorbW_multiplier>
+		<DERControlBase_opModFixedPFInjectW_displacement>15</DERControlBase_opModFixedPFInjectW_displacement>
+		<DERControlBase_opModFixedPFInjectW_excitation>1</DERControlBase_opModFixedPFInjectW_excitation>
+		<DERControlBase_opModFixedPFInjectW_multiplier>0</DERControlBase_opModFixedPFInjectW_multiplier>
+		<DERControlBase_opModFixedVar_refType>1</DERControlBase_opModFixedVar_refType>
+		<DERControlBase_opModFixedVar_value>1111</DERControlBase_opModFixedVar_value>
+		<DERControlBase_opModFixedW>1111</DERControlBase_opModFixedW>
+		<DERControlBase_opModFreqDroop_dBOF>15</DERControlBase_opModFreqDroop_dBOF>
+		<DERControlBase_opModFreqDroop_dBUF>1</DERControlBase_opModFreqDroop_dBUF>
+		<DERControlBase_opModFreqDroop_kOF>1</DERControlBase_opModFreqDroop_kOF>
+		<DERControlBase_opModFreqDroop_kUF>1</DERControlBase_opModFreqDroop_kUF>
+		<DERControlBase_opModFreqDroop_openLoopTms>1</DERControlBase_opModFreqDroop_openLoopTms>
+		<DERControlBase_opModFreqWatt>/DERCurveList/curve1/2</DERControlBase_opModFreqWatt>
+		<DERControlBase_opModHFRTMustTrip>/DERCurveList/curve1/2</DERControlBase_opModHFRTMustTrip>
+		<DERControlBase_opModHFRTMayTrip>/DERCurveList/curve1/2</DERControlBase_opModHFRTMayTrip>
+		<DERControlBase_opModHVRTMomentaryCessation>/DERCurveList/curve1/2</DERControlBase_opModHVRTMomentaryCessation>
+		<DERControlBase_opModHVRTMustTrip>/DERCurveList/curve1/2</DERControlBase_opModHVRTMustTrip>
+		<DERControlBase_opModHVRTMayTrip>/DERCurveList/curve1/2</DERControlBase_opModHVRTMayTrip>
+		<DERControlBase_opModLFRTMustTrip>/DERCurveList/curve1/2</DERControlBase_opModLFRTMustTrip>
+		<DERControlBase_opModLFRTMayTrip>/DERCurveList/curve1/2</DERControlBase_opModLFRTMayTrip>
+		<DERControlBase_opModLVRTMomentaryCessation>/DERCurveList/curve1/2</DERControlBase_opModLVRTMomentaryCessation>
+		<DERControlBase_opModLVRTMustTrip>/DERCurveList/curve1/2</DERControlBase_opModLVRTMustTrip>
+		<DERControlBase_opModLVRTMayTrip>/DERCurveList/curve1/2</DERControlBase_opModLVRTMayTrip>
+		<DERControlBase_opModMaxLimW>1111</DERControlBase_opModMaxLimW>
+		<DERControlBase_opModTargetVar_multiplier>0</DERControlBase_opModTargetVar_multiplier>
+		<DERControlBase_opModTargetVar_value>1111</DERControlBase_opModTargetVar_value>
+		<DERControlBase_opModTargetW_multiplier>0</DERControlBase_opModTargetW_multiplier>
+		<DERControlBase_opModTargetW_value>1111</DERControlBase_opModTargetW_value>
+		<DERControlBase_opModVoltVar>/DERCurveList/curve1/2</DERControlBase_opModVoltVar>
+		<DERControlBase_opModVoltWatt>/DERCurveList/curve1/2</DERControlBase_opModVoltWatt>
+		<DERControlBase_opModWattPF>/DERCurveList/curve1/2</DERControlBase_opModWattPF>
+		<DERControlBase_opModWattVar>/DERCurveList/curve1/2</DERControlBase_opModWattVar>
+		<DERControlBase_rampTms></DERControlBase_rampTms>
+	</DERControl>
+</configuration>

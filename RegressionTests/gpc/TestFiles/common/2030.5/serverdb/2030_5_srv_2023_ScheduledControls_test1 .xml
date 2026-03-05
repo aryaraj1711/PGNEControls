@@ -1,0 +1,69 @@
+<configuration>
+	<DERControlList name = "DERControlList" href="/DERControlList">
+		<_name>Control1</_name>
+		<pollRate type="attrib"></pollRate>
+		<href type="attrib">/DERControlList/Control1</href>
+		<subscribable type="attrib">1</subscribable>
+	</DERControlList>
+	<DERProgramList name="DERProgramList" href="/DERProgramList">
+		<_name>program1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<href type="attrib">/DERProgramList/program1</href>
+		<subscribable type="attrib">1</subscribable>
+	</DERProgramList>
+	<DERProgram name="program1" href="/DERProgramList/program1">
+		<_name>1</_name>
+		<href type="attrib">/DERProgramList/program1/1</href>
+		<mRID>800200005f3437f800000006000010c7</mRID>
+		<description>program1</description>
+		<ActiveDERControlListLink></ActiveDERControlListLink>
+		<DefaultDERControlLink></DefaultDERControlLink>
+		<DERControlListLink>/DERControlList/Control1</DERControlListLink>
+		<DERCurveListLink></DERCurveListLink>
+		<primacy>0</primacy>
+	</DERProgram>
+	<FunctionSetAssignmentsList name="FunctionSetAssignmentsList" href="/FunctionSetAssignmentsList">
+		<_name>fsa1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<href type="attrib">/FunctionSetAssignmentsList/fsa1</href>
+		<subscribable type="attrib">1</subscribable>
+	</FunctionSetAssignmentsList>
+	<FunctionSetAssignments name="fsa1" href="/FunctionSetAssignmentsList/fsa1">
+		<_name>1</_name>
+		<href type="attrib">/FunctionSetAssignmentsList/fsa1/1</href>
+		<DERProgramListLink>/DERProgramList/program1</DERProgramListLink>
+		<TimeLink>/tm</TimeLink>
+		<mRID>800200005f3439f200000008000010c7</mRID>
+		<description>fsa1</description>
+	</FunctionSetAssignments>
+	<EndDeviceList name="EndDeviceList" href="/EndDeviceList">
+		<_name>edev1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<subscribable type="attrib">0</subscribable>
+		<href type="attrib">/EndDeviceList/edev1</href>
+		<_isAggregator>0</_isAggregator>
+	</EndDeviceList>
+	<EndDevice name = "edev1" href="/EndDeviceList/edev1">
+		<_name>1</_name>
+		<href type="attrib">/EndDeviceList/edev1/1</href>
+		<subscribable type="attrib">1</subscribable>
+		<_derCount>1</_derCount>
+		<deviceCategory>00</deviceCategory>
+		<DeviceInformationLink></DeviceInformationLink>
+		<lFDI>A3960D0DC174E480A78CA3960D0DC174E480A78C</lFDI>
+		<sFDI>439123191962</sFDI>
+		<changedTime>1594273391</changedTime>
+		<FunctionSetAssignmentsListLink></FunctionSetAssignmentsListLink>
+		<SubscriptionListLink></SubscriptionListLink>
+		<Registration_pIN>130178</Registration_pIN>
+	</EndDevice>
+	<dcap name = "DeviceCapability" href="/DeviceCapability">
+		<_name>1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<href type="attrib">/dcap</href>
+		<DERProgramListLink></DERProgramListLink>
+		<TimeLink>/tm</TimeLink>
+		<EndDeviceListLink>/EndDeviceList/edev1</EndDeviceListLink>
+		<MirrorUsagePointListLink>/mup</MirrorUsagePointListLink>
+	</dcap>
+</configuration>

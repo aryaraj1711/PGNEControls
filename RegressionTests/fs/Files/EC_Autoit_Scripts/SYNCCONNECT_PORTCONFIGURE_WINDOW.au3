@@ -1,0 +1,19 @@
+#include <File.au3>
+#RequireAdmin
+Opt("SendKeyDelay", 100)
+Sleep(2000)
+LogMessage("Fail")
+If WinActive("EasyConnect","SYNCConnect-M1") Then
+   ControlClick("EasyConnect","","[CLASS:WindowsForms10.BUTTON.app.0.2780b98_r9_ad1; INSTANCE:1]")
+   Sleep(1000)
+   If WinWait("Hardware details","",2) Then
+	  LogMessage("Pass")
+	  WinClose("Hardware details")
+   EndIf
+EndIf
+
+Func LogMessage($Result)
+   $LogFile = _PathFull(@ScriptDir&"\test_log.txt")
+   $File = FileOpen($LogFile,$FO_OVERWRITE)
+   FileWrite($File,"SYNCCONNECT_PORTCONFIGURE_WINDOW:"&$Result&@CRLF)
+EndFunc

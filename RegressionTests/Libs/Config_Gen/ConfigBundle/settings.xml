@@ -1,0 +1,9 @@
+<Settings>
+  <DeviceInfo>
+    <Model Value="SYNCConnect-M1" />
+  </DeviceInfo>
+  <FireWallSettings>
+    <NATEnable Value="1" />
+    <IPForwardEnable Value="1" />
+  </FireWallSettings>
+</Settings>

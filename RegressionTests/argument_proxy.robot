@@ -1,0 +1,2 @@
+SyncProxy/TestCases/ProxyInbound
+SyncProxy/TestCases/ProxyOutbound

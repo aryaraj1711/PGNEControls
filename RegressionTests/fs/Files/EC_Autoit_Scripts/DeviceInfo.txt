@@ -1,0 +1,49 @@
+License Info
+
+Device Serial Number                              : 3000M03KA1811000006
+Product Name                                      : SYNC3000-M3
+Licensed Masters                                  : DNP3, IEC101, IEC104, IEC103, MODBUS, DLMS, IEC61850, C37118, EVENTLOGGER, M1107, MLGMASTER, RP570, PROCOME, SPA, COURIER, SEPAMMODBUS, SPORT, SEL, RTK, MAUELLMODBUS, SNMP, FRTUIO, MRTU, IOBMODULE, FILETRANSFER, ModbusRTUMasterForEnergyMeter, EXCOM
+Licensed Slaves                                   : DNP3, IEC101, IEC104, IEC103, MODBUS, DLMS, IEC61850, C37118, RP570, FILETRANSFER, SNMP
+Licensed Peers                                    : ICCP, TRIGUARD
+Licensed Add On Modules                           : HSB, LOGICINTERFACE, IEC61131LOGIC, SMSINTERFACE, NMEA, SNTP, TRANSPARENTPEER, WEBHMI, DIALUP, VPN, PowerOutageNotification, M2M_IMEI, M2M_DDNS, SMS_Conf, SYNCAPI, FILETRANSFER, DLMS
+Unsupported Protocols/Modules                     : Masters : M1107, MLGMASTER, RP570, PROCOME, SEPAMMODBUS, SPORT, RTK, MAUELLMODBUS, FRTUIO, MRTU, IOBMODULE, ModbusRTUMasterForEnergyMeter, EXCOM
+
+Slaves : RP570
+
+Peers : ICCP, TRIGUARD
+
+Add On Modules : SMSINTERFACE, NMEA, DIALUP, PowerOutageNotification, M2M_IMEI, M2M_DDNS, SMS_Conf, FILETRANSFER, DLMS
+Licensed Packages                                 : NA
+No. of Serial Ports                               : 12
+Licensed Ethernet Ports                           : 6
+Number of Tags Supported                          : 50000
+License Staging Information                       : Development
+Client Authentication Signer Certificate Installed: NA
+Kalki.io Connectivity Installed                   : NA
+Main Primary URL                                  : 
+Kalki.io Connectivity Status                      : NA
+Device Generation                                 : GEN_C
+
+Version Info
+
+
+Apps
+
+GPC Version                                       : 4.2.1
+GPC Build date                                    : 29 Nov 2018 16:16:28
+DCCP Version                                      : 4.2.1
+DCCP Build date                                   : 17 Jan 2019 09:21:55
+SYNC API Version                                  : 1
+Customization(If Any)                             : 
+EasyConnect Version                               : 6.2.1
+EasyConnect Build Date                            : Jan 23,2019
+
+System Info
+
+CPU Speed (Mhz)                                   : 1200
+Total RAM (MB)                                    : 923
+Total Flash (MB)                                  : 4031
+Time                                              : 22:28 :02 : 000 , 31 / 01 / 2019
+Time Zone                                         : (GMT-11:00)Coordinated Universal Time-11
+Kernel/FS Version                                 : 2.0 [20190117120621]
+

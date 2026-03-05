@@ -1,0 +1,1212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Converter>
+    <CONFIGURATION>
+        <Channel Number="254" Name="Logic Engine Master" DisplayName="Logic tags" Type="Master">
+            <PRM>
+                <CHNO Type="CHNO">254</CHNO>
+                <CHSTATE Type="CHSTATE">1</CHSTATE>
+                <PID Type="PID">48</PID>
+            </PRM>
+            <Node Number="65535" DisplayName="Node_65535">
+                <NPRM>
+                    <NODENO Type="NODENO">65535</NODENO>
+                    <NSTATE Type="NSTATE">1</NSTATE>
+                </NPRM>
+                <Profile PNAME="Profile" />
+            </Node>
+        </Channel>
+        <Channel Number="253" Name="Globals Master" DisplayName="Diagnostic tags" Type="Master">
+            <PRM>
+                <CHNO Type="CHNO">253</CHNO>
+                <CHSTATE Type="CHSTATE">1</CHSTATE>
+                <PID Type="PID">49</PID>
+            </PRM>
+            <Node Number="65534" DisplayName="Node_65534">
+                <NPRM>
+                    <NODENO Type="NODENO">65534</NODENO>
+                    <NSTATE Type="NSTATE">1</NSTATE>
+                </NPRM>
+                <Profile PNAME="Profile">
+                    <Row Number="1">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Device Serial Number</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>92</INDEX>
+                        <DLEN>30</DLEN>
+                        <SCANINV>0</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">1</ROWID>
+                        <GPC>5</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>30</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>device_serial_number</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="2">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>CPU Usage</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>91</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL>50</TRIGBYVAL>
+                        <ROWID Type="key1">2</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>cpu_usage</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="3">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>ROM Usage</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>73</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">3</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>rom_usage</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="4">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>RAM Usage</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>74</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">4</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>ram_usage</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="5">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Total RAM</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>133</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">5</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>total_ram</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="6">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Total ROM</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>132</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">6</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>total_rom</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="7">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Up Time</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>76</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">7</ROWID>
+                        <GPC>6</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>up_time</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="8">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Time Sync Status</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>125</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">8</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>time_sync_status</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="9">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Last SYNC Time</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>123</INDEX>
+                        <DLEN>32</DLEN>
+                        <SCANINV>0</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">9</ROWID>
+                        <GPC>6</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>last_sync_time</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="10">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Time Since Last SYNC</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>124</INDEX>
+                        <DLEN>32</DLEN>
+                        <SCANINV>1000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">10</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>time_since_last_sync</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="11">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Last License update date and time</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>98</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">11</ROWID>
+                        <GPC>6</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>last_license_update_date_and_time</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="12">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Last User Access Date and Time</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>97</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">12</ROWID>
+                        <GPC>6</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>last_user_access_date_and_time</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="13">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Station Name</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>93</INDEX>
+                        <DLEN>16</DLEN>
+                        <SCANINV>0</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">13</ROWID>
+                        <GPC>5</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>16</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>station_name</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="14">
+                        <CATEGORY>Application</CATEGORY>
+                        <GNAME>SW Watchdog Status</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>127</INDEX>
+                        <DLEN>1</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">14</ROWID>
+                        <GPC>1</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>sw_watchdog_status</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="15">
+                        <CATEGORY>Interface</CATEGORY>
+                        <GNAME>Ethernet Port Status</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>99</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">15</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>ethernet_port_status</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="16">
+                        <CATEGORY>Interface</CATEGORY>
+                        <GNAME>Serial Port Status_Port1</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>61</INDEX>
+                        <DLEN>1</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">16</ROWID>
+                        <GPC>1</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <TIMEOFFSET>0</TIMEOFFSET>
+                        <OCCURCOUNT>3</OCCURCOUNT>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>serial_port_status_port1</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                </Profile>
+            </Node>
+        </Channel>
+        <Channel Number="1" Name="MQTT Peer" DisplayName="Channel-1 MQTT Peer" Type="Peer">
+            <PRM>
+                <CHNO Type="CHNO">1</CHNO>
+                <CHSTATE Type="CHSTATE">1</CHSTATE>
+                <PID Type="PID">56</PID>
+                <CLIENTID Type="CLIENTID">b0d7cac411</CLIENTID>
+                <CLEANSESSN Type="CLEANSESSN">1</CLEANSESSN>
+                <CONTYP Type="CONTYP">0</CONTYP>
+                <URL Type="URL">127.0.0.1</URL>
+                <BPORT Type="BPORT">1883</BPORT>
+                <MQTTUSRNAME Type="MQTTUSRNAME"></MQTTUSRNAME>
+                <MQTTPASSWD Type="MQTTPASSWD"></MQTTPASSWD>
+                <MQTTSERVERAUTH Type="MQTTSERVERAUTH">1</MQTTSERVERAUTH>
+                <MQTTDEVCERT Type="MQTTDEVCERT"></MQTTDEVCERT>
+                <MQTTDEVKEY Type="MQTTDEVKEY"></MQTTDEVKEY>
+                <MQTTKEYPASSWD Type="MQTTKEYPASSWD"></MQTTKEYPASSWD>
+                <MQTTROOTCA Type="MQTTROOTCA"></MQTTROOTCA>
+                <HSBSOC Type="HSBSOC">1</HSBSOC>
+            </PRM>
+            <Node Number="1" DisplayName="MQTT Subscriber Node_1">
+                <NPRM>
+                    <NODENO Type="NODENO" Type2="Master">1</NODENO>
+                    <NSTATE Type="NSTATE">1</NSTATE>
+                    <TOPIC Type="TOPIC">sensor/data</TOPIC>
+                    <QOS Type="QOS">0</QOS>
+                    <PLTYP Type="PLTYP">0</PLTYP>
+                    <SUBSTIMEOUT Type="SUBSTIMEOUT">0</SUBSTIMEOUT>
+                </NPRM>
+                <Profile PNAME="Profile">
+                    <Row Number="17">
+                        <KEY1 Type="key1">17</KEY1>
+                        <NPOINTS Type="key2">1</NPOINTS>
+                        <VALUE></VALUE>
+                        <SELECTOR></SELECTOR>
+                        <GPC>1</GPC>
+                        <NCHARS>0</NCHARS>
+                        <TIME></TIME>
+                        <TIMEFORMAT>0</TIMEFORMAT>
+                        <TIMEFORMATSTR>%Y-%m-%d %H:%M:%S</TIMEFORMATSTR>
+                        <QUALITY></QUALITY>
+                        <SCALEFACTOR></SCALEFACTOR>
+                        <SCALEFACTORTYPE>Multiplier</SCALEFACTORTYPE>
+                        <EVENT>1</EVENT>
+                        <SCALE>1</SCALE>
+                        <DBAND>0</DBAND>
+                        <DESC>Diagnostic Point Event</DESC>
+                        <DIAG>1</DIAG>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH1N1PR17</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="18">
+                        <KEY1 Type="key1">18</KEY1>
+                        <NPOINTS Type="key2">1</NPOINTS>
+                        <VALUE>/metervalue</VALUE>
+                        <SELECTOR></SELECTOR>
+                        <GPC>2</GPC>
+                        <NCHARS>0</NCHARS>
+                        <TIME></TIME>
+                        <TIMEFORMAT>0</TIMEFORMAT>
+                        <TIMEFORMATSTR>%Y-%m-%d %H:%M:%S</TIMEFORMATSTR>
+                        <QUALITY></QUALITY>
+                        <SCALEFACTOR></SCALEFACTOR>
+                        <SCALEFACTORTYPE>Multiplier</SCALEFACTORTYPE>
+                        <EVENT>1</EVENT>
+                        <SCALE>1</SCALE>
+                        <DBAND>0</DBAND>
+                        <DESC></DESC>
+                        <DIAG></DIAG>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH1N1PR18</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                </Profile>
+            </Node>
+            <Node Number="3" DisplayName="MQTT Publisher Node_3">
+                <NPRM>
+                    <NODENO Type="NODENO" Type2="Master" Type3="Command">3</NODENO>
+                    <NSTATE Type="NSTATE">1</NSTATE>
+                    <TOPIC Type="TOPIC">meter/value</TOPIC>
+                    <QOS Type="QOS">0</QOS>
+                    <RETAIN Type="RETAIN">0</RETAIN>
+                    <MAXPUBLISHSIZE Type="MAXPUBLISHSIZE">2048</MAXPUBLISHSIZE>
+                    <EQS Type="EQS">20000</EQS>
+                    <PLTYP Type="PLTYP">0</PLTYP>
+                    <MQTIMEFORMAT Type="MQTIMEFORMAT">0</MQTIMEFORMAT>
+                    <MQSAMPMSG Type="MQSAMPMSG"><![CDATA[{
+  "value": 0
+}]]></MQSAMPMSG>
+                    <MQTEMPLATE Type="MQTEMPLATE">1</MQTEMPLATE>
+                    <MQGWPID Type="MQGWPID">Gateway PointId</MQGWPID>
+                    <MQTAGID Type="MQTAGID">Tag Id</MQTAGID>
+                    <MQVAL Type="MQVAL">Value</MQVAL>
+                    <MQTIME Type="MQTIME">Time</MQTIME>
+                    <MQQUAL Type="MQQUAL">Quality</MQQUAL>
+                    <MQEVENT Type="MQEVENT">Event</MQEVENT>
+                    <MQALIAS Type="MQALIAS">Alias Name</MQALIAS>
+                    <MQDESC Type="MQDESC">Description</MQDESC>
+                    <MQENARR Type="MQENARR">1</MQENARR>
+                    <MQARRKEY Type="MQARRKEY">GENPOINT</MQARRKEY>
+                    <MQREPEATINGBLOCKKEY Type="MQREPEATINGBLOCKKEY"></MQREPEATINGBLOCKKEY>
+                    <PublishProperties>
+                        <DataModelType>Command</DataModelType>
+                        <Command>
+                            <MissingTags>Fill Value With Null</MissingTags>
+                            <Ack>Disable</Ack>
+                            <AckSubscriptionTopic>KIOE/Ack1</AckSubscriptionTopic>
+                            <AckPublishTag></AckPublishTag>
+                            <AckResponseTag></AckResponseTag>
+                            <AckResultSuccess></AckResultSuccess>
+                        </Command>
+                    </PublishProperties>
+                    <MQCONSTANTPATCH />
+                    <MQNODESYNCPATCH>
+                        <PATCH>
+                            <PATH>/value</PATH>
+                            <TYPE>1</TYPE>
+                            <VALUE>Sync.Command.Value</VALUE>
+                        </PATCH>
+                    </MQNODESYNCPATCH>
+                    <MQNODECUSTOMPATCH />
+                    <MQROWSYNCPATCH />
+                </NPRM>
+                <Profile PNAME="Profile">
+                    <Row Number="22">
+                        <KEY1 Type="key1">22</KEY1>
+                        <NPOINTS Type="key2">1</NPOINTS>
+                        <ADDTOPIC></ADDTOPIC>
+                        <GPC>10</GPC>
+                        <SCALE>1</SCALE>
+                        <TAGID Type="key3"></TAGID>
+                        <DESC></DESC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH1N3PR22</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Write</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                        <MQUSRPATCH />
+                    </Row>
+                </Profile>
+            </Node>
+        </Channel>
+        <Channel Number="2" Name="DLMS TCP Master" DisplayName="Channel-2 DLMS TCP Master" Type="Master">
+            <PRM>
+                <CHNO Type="CHNO">2</CHNO>
+                <CHSTATE Type="CHSTATE">1</CHSTATE>
+                <CHTYPE Type="CHTYPE">TCP</CHTYPE>
+                <IP Type="IP">127.0.0.1</IP>
+                <PN Type="PN">9000</PN>
+                <CTout Type="CTout">2</CTout>
+                <SELTOUT Type="SELTOUT">5</SELTOUT>
+                <HSBSOC Type="HSBSOC">0</HSBSOC>
+                <HTOUT Type="HTOUT">1000</HTOUT>
+                <RESPTIMEOUT Type="RESPTIMEOUT">120</RESPTIMEOUT>
+                <IFTIMEOUT Type="IFTIMEOUT">1000</IFTIMEOUT>
+                <COSEMBUFSIZE Type="COSEMBUFSIZE">100000</COSEMBUFSIZE>
+                <LINKBUFFSIZE Type="LINKBUFFSIZE">1024</LINKBUFFSIZE>
+                <ICTTOUT Type="ICTTOUT">0</ICTTOUT>
+                <FCW Type="FCW">0</FCW>
+                <OPP Type="OPP">10</OPP>
+                <MFSS Type="MFSS">10</MFSS>
+                <LFDIR Type="LFDIR">/home/lite/out/FileHandler</LFDIR>
+                <FWMASK Type="FWMASK">1</FWMASK>
+                <OBPRD Type="OBPRD">30</OBPRD>
+                <NETDELAY Type="NETDELAY">2</NETDELAY>
+                <PID Type="PID">37</PID>
+                <STANAME Type="STANAME">Kalkitech</STANAME>
+            </PRM>
+            <Node Number="2" DisplayName="Node_2">
+                <NPRM>
+                    <NODENO Type="NODENO">2</NODENO>
+                    <NSTATE Type="NSTATE">1</NSTATE>
+                    <CLIENTID Type="CLIENTID">16</CLIENTID>
+                    <LOGICALDEVID Type="LOGICALDEVID">1</LOGICALDEVID>
+                    <APPCNTXT Type="APPCNTXT">1</APPCNTXT>
+                    <AUTHENTICATIONLVL Type="AUTHENTICATIONLVL">0</AUTHENTICATIONLVL>
+                    <SECRETPROCMETH Type="SECRETPROCMETH"></SECRETPROCMETH>
+                    <PASSWD Type="PASSWD"></PASSWD>
+                    <CMAXPDUSIZE Type="CMAXPDUSIZE">65535</CMAXPDUSIZE>
+                    <DLMSVERSION Type="DLMSVERSION">6</DLMSVERSION>
+                    <DIAGPTEVNT Type="DIAGPTEVNT">0</DIAGPTEVNT>
+                    <MTRLOCCODE Type="MTRLOCCODE"></MTRLOCCODE>
+                    <MTRLOCDESC Type="MTRLOCDESC"></MTRLOCDESC>
+                    <MTRSLNO Type="MTRSLNO">Meter_1</MTRSLNO>
+                </NPRM>
+                <Profile PNAME="Profile">
+                    <Row Number="19">
+                        <OBIS>0.0.0.0.0.0</OBIS>
+                        <IC>1</IC>
+                        <Base>0</Base>
+                        <ID Type="attrMethID">2</ID>
+                        <GPC>1</GPC>
+                        <NPOINTS>1</NPOINTS>
+                        <DBAND>0</DBAND>
+                        <MAXCHANGEVAL>0</MAXCHANGEVAL>
+                        <CONSWRTINTVL>0</CONSWRTINTVL>
+                        <EVENTS>0</EVENTS>
+                        <DIAG>1</DIAG>
+                        <ACCSEL></ACCSEL>
+                        <ROWSEL1></ROWSEL1>
+                        <ROWSEL2></ROWSEL2>
+                        <COLSEL1></COLSEL1>
+                        <COLSEL2></COLSEL2>
+                        <TIME1></TIME1>
+                        <TIME2></TIME2>
+                        <WILDCARDPERIOD></WILDCARDPERIOD>
+                        <READINTERVAL>0:0:0:0</READINTERVAL>
+                        <PCAT Type="PCAT">1</PCAT>
+                        <DAYENTRY>0</DAYENTRY>
+                        <HDBUF Type="HDBUF">30</HDBUF>
+                        <ENSELACC Type="ENSELACC">1</ENSELACC>
+                        <PTYPE Type="PTYPE">0</PTYPE>
+                        <SELPERIOD>0</SELPERIOD>
+                        <EVNTCNTOBJOBIS>0.0.0.0.0.0</EVNTCNTOBJOBIS>
+                        <EVNTCNTOBJIC></EVNTCNTOBJIC>
+                        <SPO>0.0.0.0.0.0</SPO>
+                        <APSC Type="APSC">0</APSC>
+                        <MANSC>1</MANSC>
+                        <REF1 Type="KEY1">65535</REF1>
+                        <REF2 Type="KEY2">65535</REF2>
+                        <REF3 Type="KEY3">1</REF3>
+                        <REF4 Type="KEY4">1</REF4>
+                        <RESCAPOBJIND>0</RESCAPOBJIND>
+                        <SELCOLUMN>0</SELCOLUMN>
+                        <CAPOBJ Type="CAPOBJ">0</CAPOBJ>
+                        <MAXCOUNT>0</MAXCOUNT>
+                        <Comments>Diagnostic Point Event</Comments>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR19</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="20">
+                        <OBIS>0.0.0.0.0.0</OBIS>
+                        <IC></IC>
+                        <Base>0</Base>
+                        <ID Type="attrMethID"></ID>
+                        <GPC>9</GPC>
+                        <NPOINTS>1</NPOINTS>
+                        <DBAND>0</DBAND>
+                        <MAXCHANGEVAL>0</MAXCHANGEVAL>
+                        <CONSWRTINTVL>0</CONSWRTINTVL>
+                        <EVENTS>1</EVENTS>
+                        <DIAG>1</DIAG>
+                        <ACCSEL></ACCSEL>
+                        <ROWSEL1></ROWSEL1>
+                        <ROWSEL2></ROWSEL2>
+                        <COLSEL1></COLSEL1>
+                        <COLSEL2></COLSEL2>
+                        <TIME1></TIME1>
+                        <TIME2></TIME2>
+                        <WILDCARDPERIOD></WILDCARDPERIOD>
+                        <READINTERVAL>0:0:0:0</READINTERVAL>
+                        <PCAT Type="PCAT">1</PCAT>
+                        <DAYENTRY>0</DAYENTRY>
+                        <HDBUF Type="HDBUF">30</HDBUF>
+                        <ENSELACC Type="ENSELACC">1</ENSELACC>
+                        <PTYPE Type="PTYPE">0</PTYPE>
+                        <SELPERIOD>0</SELPERIOD>
+                        <EVNTCNTOBJOBIS>0.0.0.0.0.0</EVNTCNTOBJOBIS>
+                        <EVNTCNTOBJIC></EVNTCNTOBJIC>
+                        <SPO>0.0.0.0.0.0</SPO>
+                        <APSC Type="APSC">0</APSC>
+                        <MANSC>1</MANSC>
+                        <REF1 Type="KEY1">65534</REF1>
+                        <REF2 Type="KEY2">65534</REF2>
+                        <REF3 Type="KEY3"></REF3>
+                        <REF4 Type="KEY4"></REF4>
+                        <RESCAPOBJIND>0</RESCAPOBJIND>
+                        <SELCOLUMN>0</SELCOLUMN>
+                        <CAPOBJ Type="CAPOBJ">0</CAPOBJ>
+                        <MAXCOUNT>0</MAXCOUNT>
+                        <Comments>Event Profile</Comments>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR20</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="21">
+                        <OBIS>0.0.128.0.0.255</OBIS>
+                        <IC>3</IC>
+                        <Base></Base>
+                        <ID Type="attrMethID">2</ID>
+                        <GPC>3</GPC>
+                        <NPOINTS>1</NPOINTS>
+                        <DBAND>0</DBAND>
+                        <MAXCHANGEVAL>0</MAXCHANGEVAL>
+                        <CONSWRTINTVL>0</CONSWRTINTVL>
+                        <EVENTS>0</EVENTS>
+                        <ACCSEL></ACCSEL>
+                        <ROWSEL1></ROWSEL1>
+                        <ROWSEL2></ROWSEL2>
+                        <COLSEL1></COLSEL1>
+                        <COLSEL2></COLSEL2>
+                        <TIME1></TIME1>
+                        <TIME2></TIME2>
+                        <WILDCARDPERIOD></WILDCARDPERIOD>
+                        <READINTERVAL>0:0:1:0</READINTERVAL>
+                        <PCAT Type="PCAT">1</PCAT>
+                        <DAYENTRY>0</DAYENTRY>
+                        <HDBUF Type="HDBUF">30</HDBUF>
+                        <ENSELACC Type="ENSELACC">1</ENSELACC>
+                        <PTYPE Type="PTYPE">0</PTYPE>
+                        <SELPERIOD>0</SELPERIOD>
+                        <EVNTCNTOBJOBIS>0.0.0.0.0.0</EVNTCNTOBJOBIS>
+                        <EVNTCNTOBJIC></EVNTCNTOBJIC>
+                        <SPO>0.0.0.0.0.0</SPO>
+                        <APSC Type="APSC">0</APSC>
+                        <MANSC>1</MANSC>
+                        <REF1 Type="KEY1">32768</REF1>
+                        <REF2 Type="KEY2">16842498</REF2>
+                        <REF4 Type="KEY4">00000771</REF4>
+                        <RESCAPOBJIND>0</RESCAPOBJIND>
+                        <SELCOLUMN>0</SELCOLUMN>
+                        <CAPOBJ Type="CAPOBJ">0</CAPOBJ>
+                        <MAXCOUNT>0</MAXCOUNT>
+                        <Comments></Comments>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR21</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                </Profile>
+            </Node>
+        </Channel>
+        <Channel Number="3" Name="DLMS Slave" DisplayName="Channel-3 DLMS Slave" Type="Slave">
+            <PRM>
+                <CHNO Type="CHNO">3</CHNO>
+                <CHSTATE Type="CHSTATE">1</CHSTATE>
+                <CPROF Type="CPROF">2</CPROF>
+                <CHTYPE Type="CHTYPE">TCP/IP</CHTYPE>
+                <CM Type="CM">Half duplex</CM>
+                <Port Type="Port">Com1</Port>
+                <BAUD Type="BAUD">9600</BAUD>
+                <DB Type="DB">8</DB>
+                <SB Type="SB">1</SB>
+                <Parity Type="Parity">Even</Parity>
+                <FC Type="FC">None</FC>
+                <CTS Type="CTS">30</CTS>
+                <IPADDR Type="IPADDR">0.0.0.0</IPADDR>
+                <TCPPORT Type="TCPPORT">9000</TCPPORT>
+                <PID Type="PID">37</PID>
+                <EVENTNT Type="EVENTNT">1</EVENTNT>
+                <CLIPADDR Type="CLIPADDR">0.0.0.0</CLIPADDR>
+                <PORTNUM Type="PORTNUM">56789</PORTNUM>
+                <HDEBUF Type="HDEBUF">10</HDEBUF>
+            </PRM>
+            <Node Number="4" DisplayName="Node_4">
+                <NPRM>
+                    <NODENO Type="NODENO">4</NODENO>
+                    <NSTATE Type="NSTATE">1</NSTATE>
+                    <INTBFSZ Type="INTBFSZ">1024</INTBFSZ>
+                    <APDURXSZ Type="APDURXSZ">1024</APDURXSZ>
+                    <APDUTXSZ Type="APDUTXSZ">1024</APDUTXSZ>
+                    <ISIZETX Type="ISIZETX">128</ISIZETX>
+                    <ISIZERX Type="ISIZERX">128</ISIZERX>
+                    <ITOUT Type="ITOUT">120</ITOUT>
+                    <PHYID Type="PHYID">100</PHYID>
+                    <WINDOWSIZETX Type="WINDOWSIZETX">1</WINDOWSIZETX>
+                    <WINDOWSIZERX Type="WINDOWSIZERX">1</WINDOWSIZERX>
+                    <IOTOUT Type="IOTOUT">500</IOTOUT>
+                    <NASCN Type="NASCN">1</NASCN>
+                    <MGTRTO Type="MGTRTO">300</MGTRTO>
+                    <WPSVR Type="WPSVR">1</WPSVR>
+                </NPRM>
+                <AssociationList>
+                    <Association Number="1">
+                        <ASNTYPE Type="ASNTYPE">1</ASNTYPE>
+                        <OBIS Type="OBIS">0.0.40.0.0.255</OBIS>
+                        <WPCNT Type="WPCNT">16</WPCNT>
+                        <WPSVR Type="WPSVR">1</WPSVR>
+                        <ASID Type="ASID">1</ASID>
+                        <ACID Type="ACID">16</ACID>
+                        <APCON Type="APCON">1</APCON>
+                        <AUTHMECH Type="AUTHMECH">0</AUTHMECH>
+                        <PASSWD Type="PASSWD"></PASSWD>
+                        <CFMNS Type="CFMNS">1579037</CFMNS>
+                        <DLMSVER Type="DLMSVER">6</DLMSVER>
+                        <ICLASS Type="ICLASS">15</ICLASS>
+                        <VER Type="VER">0</VER>
+                        <HISTORY Type="HISTORY">0</HISTORY>
+                        <SNAME Type="SNAME">0</SNAME>
+                        <DESC Type="DESC"></DESC>
+                        <PERM1 Type="PERM1">00000101010101010101</PERM1>
+                    </Association>
+                </AssociationList>
+                <ObjectList>
+                    <Object Number="1">
+                        <OBJPRM>
+                            <OBIS Type="OBIS">0.0.128.0.0.255</OBIS>
+                            <SNAME Type="SNAME">1</SNAME>
+                            <VER Type="VER">0</VER>
+                            <HISTORY Type="HISTORY">0</HISTORY>
+                            <ICLASS Type="ICLASS">3</ICLASS>
+                            <DTYPE Type="DTYPE">5</DTYPE>
+                            <DLEN Type="DLEN">1</DLEN>
+                            <SCALAR Type="SCALAR">1</SCALAR>
+                            <UNIT Type="UNIT">1</UNIT>
+                            <STTYPE Type="STTYPE"></STTYPE>
+                            <STLEN Type="STLEN"></STLEN>
+                            <PRFDS Type="PRFDS"></PRFDS>
+                            <CPERIOD Type="CPERIOD"></CPERIOD>
+                            <SORTMETH Type="SORTMETH"></SORTMETH>
+                            <MAXENT Type="MAXENT"></MAXENT>
+                            <CLKBASE Type="CLKBASE"></CLKBASE>
+                            <DESC Type="DESC"></DESC>
+                            <PERM1 Type="PERM1">1011101</PERM1>
+                            <USEMASCAP Type="USEMASCAP">0</USEMASCAP>
+                        </OBJPRM>
+                    </Object>
+                </ObjectList>
+            </Node>
+        </Channel>
+        <Channel Number="252" Name="KalkiIo Peer" DisplayName="Channel-252 KalkiIo Peer" Type="Peer">
+            <PRM>
+                <CHNO Type="CHNO">252</CHNO>
+                <CHSTATE Type="CHSTATE">1</CHSTATE>
+                <PID Type="PID">59</PID>
+                <RetryPeriod Type="RetryPeriod">10</RetryPeriod>
+                <TransmissionQueueSize Type="TransmissionQueueSize">100</TransmissionQueueSize>
+            </PRM>
+        </Channel>
+    </CONFIGURATION>
+    <LogicVariableList />
+    <CustomProtocolGUIDList />
+    <CONVERSION>
+        <ID1>
+            <M1 Number="1" Name="Channel-1 MQTT Peer_Subscriber_Node_1">
+                <MRow18 Number="18">
+                    <MAP2 Number="2" MNODE="Channel-2 DLMS TCP Master_Node_2">
+                        <Row Number="1">
+                            <OBIS>0.0.128.0.0.255</OBIS>
+                            <IC>3</IC>
+                            <Base></Base>
+                            <ID Type="attrMethID">2</ID>
+                            <GPC>4</GPC>
+                            <NPOINTS>1</NPOINTS>
+                            <DBAND>0</DBAND>
+                            <MAXCHANGEVAL>0</MAXCHANGEVAL>
+                            <CONSWRTINTVL>0</CONSWRTINTVL>
+                            <EVENTS>0</EVENTS>
+                            <ACCSEL></ACCSEL>
+                            <ROWSEL1></ROWSEL1>
+                            <ROWSEL2></ROWSEL2>
+                            <COLSEL1></COLSEL1>
+                            <COLSEL2></COLSEL2>
+                            <TIME1></TIME1>
+                            <TIME2></TIME2>
+                            <WILDCARDPERIOD></WILDCARDPERIOD>
+                            <READINTERVAL>0:0:0:0</READINTERVAL>
+                            <PCAT Type="PCAT">1</PCAT>
+                            <DAYENTRY>0</DAYENTRY>
+                            <HDBUF Type="HDBUF">30</HDBUF>
+                            <ENSELACC Type="ENSELACC">1</ENSELACC>
+                            <PTYPE Type="PTYPE">0</PTYPE>
+                            <SELPERIOD>0</SELPERIOD>
+                            <EVNTCNTOBJOBIS>0.0.0.0.0.0</EVNTCNTOBJOBIS>
+                            <EVNTCNTOBJIC></EVNTCNTOBJIC>
+                            <SPO>0.0.0.0.0.0</SPO>
+                            <APSC Type="APSC">0</APSC>
+                            <MANSC>1</MANSC>
+                            <REF1 Type="KEY1">32768</REF1>
+                            <REF2 Type="KEY2">33619714</REF2>
+                            <REF4 Type="KEY4">00001027</REF4>
+                            <RESCAPOBJIND>0</RESCAPOBJIND>
+                            <SELCOLUMN>0</SELCOLUMN>
+                            <CAPOBJ Type="CAPOBJ">0</CAPOBJ>
+                            <MAXCOUNT>0</MAXCOUNT>
+                            <Comments></Comments>
+                        </Row>
+                    </MAP2>
+                </MRow18>
+            </M1>
+            <M3 Number="3" Name="Channel-1 MQTT Peer_Publisher_Node_3">
+                <MRow22 Number="22">
+                    <MAP4 Number="4" SNODE="Channel-3 DLMS Slave_Node_4">
+                        <Row Number="1">
+                            <GPC>4</GPC>
+                            <OBIS>0.0.128.0.0.255</OBIS>
+                            <ATMID Type="Type">2</ATMID>
+                            <NPOINTS>1</NPOINTS>
+                            <REF1 Type="KEY1">32768</REF1>
+                            <REF2 Type="KEY2">33619714</REF2>
+                            <DSRC Type="KEY4">2</DSRC>
+                            <SPO></SPO>
+                            <REF3 Type="KEY3">1</REF3>
+                            <Comments></Comments>
+                        </Row>
+                    </MAP4>
+                </MRow22>
+            </M3>
+            <M65534 Number="65534" Name="Channel-253 Globals Master_Node_65534">
+                <MRow2 Number="2">
+                    <MAP4 Number="4" SNODE="Channel-3 DLMS Slave_Node_4">
+                        <Row Number="1">
+                            <GPC>3</GPC>
+                            <OBIS>0.0.128.0.0.255</OBIS>
+                            <ATMID Type="Type">2</ATMID>
+                            <NPOINTS>1</NPOINTS>
+                            <REF1 Type="KEY1">32768</REF1>
+                            <REF2 Type="KEY2">16842498</REF2>
+                            <DSRC Type="KEY4">2</DSRC>
+                            <SPO></SPO>
+                            <REF3 Type="KEY3">1</REF3>
+                            <Comments></Comments>
+                        </Row>
+                    </MAP4>
+                </MRow2>
+            </M65534>
+        </ID1>
+    </CONVERSION>
+    <GENERAL>
+        <Name>SS2</Name>
+        <CMPNAME>Kalkitech</CMPNAME>
+        <DEVSERIALNO></DEVSERIALNO>
+        <Model>1000</Model>
+        <HardwareProfile>KIOE</HardwareProfile>
+        <Series>KIOE</Series>
+        <Version>SCT 4.22.0-Sp.5+3724</Version>
+        <Sport>1</Sport>
+        <Eport>1</Eport>
+        <Dist>3</Dist>
+        <ChCount>252</ChCount>
+        <DBMONEN>1</DBMONEN>
+        <DBMONBUF>65535</DBMONBUF>
+        <SDBEDB>0</SDBEDB>
+        <ENKIO>2</ENKIO>
+        <MAXROW>22</MAXROW>
+        <NPOINTS>22</NPOINTS>
+        <COMPATNUM>1</COMPATNUM>
+        <CONFID>1418727901</CONFID>
+        <CONTIMEOUT>60</CONTIMEOUT>
+        <DEVGEN>GEN_C</DEVGEN>
+        <ConfigVersion>1.1</ConfigVersion>
+        <LOCCODE>2</LOCCODE>
+        <LOCNAME>DCU</LOCNAME>
+        <LATTITUDE>0.0</LATTITUDE>
+        <LONGITUDE>0.0</LONGITUDE>
+        <CloudPriURLTout>100</CloudPriURLTout>
+        <CloudPriURLRtryCnt>3</CloudPriURLRtryCnt>
+        <SOKTOUT>60000</SOKTOUT>
+        <SOKRETRYDELAY>10</SOKRETRYDELAY>
+        <TCPKALVPRD>10</TCPKALVPRD>
+        <PINGPERIOD>300</PINGPERIOD>
+        <PINGTOUT>60</PINGTOUT>
+        <TUNPORTSTCP></TUNPORTSTCP>
+        <TUNPORTSUDP></TUNPORTSUDP>
+        <SERIALNUM></SERIALNUM>
+        <CLOUDURL></CLOUDURL>
+        <ACTUALNPOINTS>3</ACTUALNPOINTS>
+        <DATALOGGERSTORAGEPATH Mode="Default">Default</DATALOGGERSTORAGEPATH>
+        <DATALOGGERPERIODICQUEUESIZE>10</DATALOGGERPERIODICQUEUESIZE>
+        <DATALOGGEREVENTQUEUESIZE>20</DATALOGGEREVENTQUEUESIZE>
+        <MAXFSS>100</MAXFSS>
+    </GENERAL>
+    <PORTMAPPING>
+        <COMPORT Count="1">
+            <COM>
+                <KEY>Com1</KEY>
+                <VALUE>ttyS0</VALUE>
+            </COM>
+        </COMPORT>
+        <ETHINTERFACE Count="1">
+            <ETH>
+                <KEY>eth0</KEY>
+                <VALUE>eth0</VALUE>
+            </ETH>
+        </ETHINTERFACE>
+    </PORTMAPPING>
+    <SyncUserDefinedKeywords />
+    <LOGCONFIG>
+        <ENINTNLOG>1</ENINTNLOG>
+        <INTNLLOGDIR>/tmp/</INTNLLOGDIR>
+        <PROTLOGFILESIZE>512</PROTLOGFILESIZE>
+        <ENSYSLOG>0</ENSYSLOG>
+        <SYSLOGUPDATEMODE>1</SYSLOGUPDATEMODE>
+        <SYSLOGPERIOD>60</SYSLOGPERIOD>
+        <DIAGLOGPS>1</DIAGLOGPS>
+        <ENPDCLOG>0</ENPDCLOG>
+        <LOGELMNTS>200</LOGELMNTS>
+        <LOGFILTER>7</LOGFILTER>
+        <CMMLOGSIZE>100</CMMLOGSIZE>
+        <CMMLOGDIR>Non-Persistent</CMMLOGDIR>
+        <SYSLOGSIZE>20</SYSLOGSIZE>
+        <SYSLOGDIR>/etc/</SYSLOGDIR>
+        <SYSLOGLEVEL>Critical</SYSLOGLEVEL>
+        <PDCLOGDIR>/etc/</PDCLOGDIR>
+        <PDCLOGSIZE>20</PDCLOGSIZE>
+        <PDCLOGLEVEL>Critical</PDCLOGLEVEL>
+        <OPENVPNLOG>0</OPENVPNLOG>
+        <OPENVPNMODE>/tmp/</OPENVPNMODE>
+        <OPENVPNSIZE>1</OPENVPNSIZE>
+        <DIALUPLOG>0</DIALUPLOG>
+        <DIALUPMODE>/tmp/</DIALUPMODE>
+        <DIALUPSIZE>1</DIALUPSIZE>
+        <IPTYPE>0</IPTYPE>
+        <LOGSERVERIP>0.0.0.0</LOGSERVERIP>
+        <LOGSERVERPORT>514</LOGSERVERPORT>
+        <FACILITY>1</FACILITY>
+        <SEVERITY>1</SEVERITY>
+        <TRFLOGSIZE>20</TRFLOGSIZE>
+    </LOGCONFIG>
+    <TIMESYNCCONFIG>
+        <TIMESYNC>0</TIMESYNC>
+        <GENERALCLOCKVLDPRD>0</GENERALCLOCKVLDPRD>
+        <TIMEQLTYMODFCTN>0</TIMEQLTYMODFCTN>
+        <IRIGBHeading></IRIGBHeading>
+        <IRIGTIMESYNC>0</IRIGTIMESYNC>
+        <IRIGSTD>B</IRIGSTD>
+        <IRIGFORMAT>C37</IRIGFORMAT>
+        <IRIGUPDATEINT>10</IRIGUPDATEINT>
+        <IRIGTIMELOCAL>1</IRIGTIMELOCAL>
+        <IEEE1588Heading></IEEE1588Heading>
+        <MODEOFOPER>Slave</MODEOFOPER>
+        <PTPINTERFACE>eth0</PTPINTERFACE>
+        <PTPTAIOFFSET>0</PTPTAIOFFSET>
+        <PTPINTERVAL>10</PTPINTERVAL>
+        <preset>slaveonly</preset>
+        <transport>ethernet</transport>
+        <ip_mode>hybrid</ip_mode>
+        <unicast_address>0.0.0.0</unicast_address>
+        <delay_mechanism>P2P</delay_mechanism>
+        <domain>0</domain>
+        <slave_only>Yes</slave_only>
+        <inbound_latency>0</inbound_latency>
+        <outbound_latency>0</outbound_latency>
+        <always_respect_utc_offset>No</always_respect_utc_offset>
+        <log_announce_interval>1</log_announce_interval>
+        <log_sync_interval>0</log_sync_interval>
+        <log_delayreq_interval_initial>0</log_delayreq_interval_initial>
+        <log_delayreq_interval>0</log_delayreq_interval>
+        <log_peer_delayreq_interval>1</log_peer_delayreq_interval>
+        <foreignrecord_capacity>5</foreignrecord_capacity>
+        <ptp_allan_variance>28768</ptp_allan_variance>
+        <ptp_clock_accuracy>ACC_UNKNOWN</ptp_clock_accuracy>
+        <utc_offset>0</utc_offset>
+        <utc_offset_valid>No</utc_offset_valid>
+        <time_traceable>No</time_traceable>
+        <frequency_traceable>No</frequency_traceable>
+        <ptp_timescale>ARB</ptp_timescale>
+        <ptp_timesource>INTERNAL_OSCILLATOR</ptp_timesource>
+        <vlag_tagvalue>0</vlag_tagvalue>
+        <max_offset>3600</max_offset>
+        <max_syn_wait_time>10</max_syn_wait_time>
+        <time_valid_interval>300</time_valid_interval>
+    </TIMESYNCCONFIG>
+</Converter>

@@ -1,0 +1,104 @@
+<?xml version="1.0"?>
+<iptables-rules version="1.0">
+  <table name="nat">
+    <chain name="POSTROUTING" policy="ACCEPT" packet-count="0" byte-count="0" />
+    <chain name="PREROUTING" policy="ACCEPT" packet-count="0" byte-count="0" />
+    <chain name="OUTPUT" policy="ACCEPT" packet-count="0" byte-count="0" />
+  </table>
+  <table name="filter">
+    <chain name="INPUT" policy="ACCEPT" packet-count="0" byte-count="0">
+      <rule>
+        <conditions>
+          <match>
+            <i>eth0</i>
+            <s>192.168.100.37</s>
+            <p>tcp</p>
+          </match>
+          <tcp>
+            <dport>4059</dport>
+          </tcp>
+        </conditions>
+        <actions>
+          <REJECT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <i>lo</i>
+          </match>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+    </chain>
+    <chain name="FORWARD" policy="ACCEPT" packet-count="0" byte-count="0">
+      <rule>
+        <conditions>
+          <conntrack>
+            <ctstate>ESTABLISHED</ctstate>
+          </conntrack>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <i>lo</i>
+          </match>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <o>lo</o>
+          </match>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+    </chain>
+    <chain name="OUTPUT" policy="ACCEPT" packet-count="0" byte-count="0">
+      <rule>
+        <conditions>
+          <conntrack>
+            <ctstate>ESTABLISHED</ctstate>
+          </conntrack>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <o>lo</o>
+          </match>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+      <rule>
+        <conditions>
+          <match>
+            <p>icmp</p>
+          </match>
+          <icmp>
+            <icmp-type>3</icmp-type>
+          </icmp>
+        </conditions>
+        <actions>
+          <ACCEPT />
+        </actions>
+      </rule>
+    </chain>
+  </table>
+</iptables-rules>

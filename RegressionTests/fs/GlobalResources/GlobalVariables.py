@@ -1,0 +1,5 @@
+# Version Info
+GPC_VERSION='4.8.0'
+DCCP_VERSION='4.8.0'
+KERNEL_VERSION='4.15.0-72-generic'
+IS_SECURE='YES'

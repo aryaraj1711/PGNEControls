@@ -1,0 +1,48 @@
+$script = <<-SCRIPT
+sudo sed  -i 's/ChallengeResponseAuthentication no/ChallengeResponseAuthentication yes/' /etc/ssh/sshd_config
+sudo systemctl restart sshd
+sudo touch /usr/sbin/tcpdump
+sudo chmod +x /usr/sbin/tcpdump
+sudo touch /usr/sbin/tcpslice
+sudo chmod +x /usr/sbin/tcpslice
+SCRIPT
+
+$rhelscript = <<-SCRIPT
+sudo firewall-cmd --zone=public --permanent --add-port 1081/tcp
+sudo firewall-cmd --zone=public --permanent --add-port 1883/tcp
+sudo firewall-cmd --zone=public --permanent --add-port 3000/tcp
+sudo firewall-cmd --zone=public --permanent --add-port 20000/tcp
+sudo firewall-cmd --zone=public --permanent --add-port 20001/tcp
+sudo firewall-cmd --permanent --zone=public --add-interface=eth1:0
+sudo firewall-cmd --reload
+sudo service firewalld stop
+sudo systemctl disable firewalld
+SCRIPT
+
+Vagrant.configure("2") do |config|
+  config.vm.provision "shell", inline: $script
+
+  config.vm.define :test1 do |test1|
+    test1.vm.provision "shell", inline: $rhelscript
+
+    test1.vm.box = "generic/rhel7"
+    test1.vm.network "public_network", ip: "192.168.51.71", bridge: "eno1"
+    #test1.vm.network "private_network", ip: "192.168.50.71"
+    test1.vm.provider :virtualbox do |vb|
+      vb.customize ['modifyvm', :id,'--memory', '512']
+    end
+  end
+
+  config.vm.define :test2 do |test2|
+    test2.vm.provision "shell", inline: $rhelscript
+
+    test2.vm.box = "generic/rhel7"
+    test2.vm.network "public_network", ip: "192.168.51.72", bridge: "eno1"
+    #test2.vm.network "private_network", ip: "192.168.50.71"
+    test2.vm.provider :virtualbox do |vb|
+      vb.customize ['modifyvm', :id,'--memory', '512']
+    end
+  end
+
+
+end

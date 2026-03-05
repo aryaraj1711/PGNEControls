@@ -1,0 +1,2084 @@
+<sunSpecModels v="1">
+  <!-- 711: DERFreqDroop -->
+  <model id="711" len="52" name="DERFreqDroop">
+    <Profile PNAME="Profile">
+        <Row Number="17">
+            <GPID Type="key1">17</GPID>
+            <MODNO Type="key2">-1</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>Node_Diagnostic</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>int16</POINTTYPE>
+            <POINTOFFSET Type="key3">0</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>60000</PC>
+            <EVENT>1</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Diagnostic Point Event</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>1</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR17</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="18">
+            <GPID Type="key1">18</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>Ena</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>enum16</POINTTYPE>
+            <POINTOFFSET Type="key3">0</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>DER Frequency-Watt (Frequency-Droop) control enable.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR18</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="19">
+            <GPID Type="key1">19</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>Ena</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>enum16</POINTTYPE>
+            <POINTOFFSET Type="key3">0</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>DER Frequency-Watt (Frequency-Droop) control enable.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR19</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="20">
+            <GPID Type="key1">20</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>AdptCtlReq</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">1</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Set active control. 0 = No active control.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR20</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="21">
+            <GPID Type="key1">21</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>AdptCtlReq</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">1</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Set active control. 0 = No active control.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR21</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="22">
+            <GPID Type="key1">22</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>AdptCtlRslt</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>enum16</POINTTYPE>
+            <POINTOFFSET Type="key3">2</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Result of last set active control operation.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR22</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="23">
+            <GPID Type="key1">23</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>NCtl</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">3</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Number of stored controls supported.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR23</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="24">
+            <GPID Type="key1">24</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RvrtTms</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">4</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Reversion time in seconds.  0 = No reversion time.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR24</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="25">
+            <GPID Type="key1">25</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RvrtTms</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">4</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Reversion time in seconds.  0 = No reversion time.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR25</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="26">
+            <GPID Type="key1">26</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RvrtRem</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">6</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Reversion time remaining in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR26</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="27">
+            <GPID Type="key1">27</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RvrtCtl</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">8</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Default control after reversion timeout.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR27</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="28">
+            <GPID Type="key1">28</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RvrtCtl</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">8</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Default control after reversion timeout.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR28</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="29">
+            <GPID Type="key1">29</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>Db_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">9</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Deadband scale factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR29</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="30">
+            <GPID Type="key1">30</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>K_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">10</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency change scale factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR30</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="31">
+            <GPID Type="key1">31</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RspTms_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">11</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Open loop response time scale factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR31</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="32">
+            <GPID Type="key1">32</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbOf</POINTID>
+            <RPTBLKNO>1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">12</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for over-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR32</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="33">
+            <GPID Type="key1">33</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbOf</POINTID>
+            <RPTBLKNO>1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">12</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for over-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR33</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="34">
+            <GPID Type="key1">34</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbUf</POINTID>
+            <RPTBLKNO>1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">14</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for under-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR34</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="35">
+            <GPID Type="key1">35</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbUf</POINTID>
+            <RPTBLKNO>1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">14</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for under-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR35</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="36">
+            <GPID Type="key1">36</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KOf</POINTID>
+            <RPTBLKNO>1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">16</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for over-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR36</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="37">
+            <GPID Type="key1">37</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KOf</POINTID>
+            <RPTBLKNO>1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">16</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for over-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR37</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="38">
+            <GPID Type="key1">38</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KUf</POINTID>
+            <RPTBLKNO>1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">17</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for under-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR38</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="39">
+            <GPID Type="key1">39</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KUf</POINTID>
+            <RPTBLKNO>1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">17</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for under-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR39</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="40">
+            <GPID Type="key1">40</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RspTms</POINTID>
+            <RPTBLKNO>1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">18</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>11</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The open-loop response time in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR40</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="41">
+            <GPID Type="key1">41</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RspTms</POINTID>
+            <RPTBLKNO>1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">18</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>11</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The open-loop response time in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR41</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="42">
+            <GPID Type="key1">42</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PMin</POINTID>
+            <RPTBLKNO>1</RPTBLKNO>
+            <POINTTYPE>int16</POINTTYPE>
+            <POINTOFFSET Type="key3">20</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The minimum active power output due to DER prime mover constraints, in percent of the DER active power rating. The valid range is -100 to 100. This setting applies only to the frequency droop control.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR42</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="43">
+            <GPID Type="key1">43</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PMin</POINTID>
+            <RPTBLKNO>1</RPTBLKNO>
+            <POINTTYPE>int16</POINTTYPE>
+            <POINTOFFSET Type="key3">20</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The minimum active power output due to DER prime mover constraints, in percent of the DER active power rating. The valid range is -100 to 100. This setting applies only to the frequency droop control.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR43</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="44">
+            <GPID Type="key1">44</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ReadOnly</POINTID>
+            <RPTBLKNO>1</RPTBLKNO>
+            <POINTTYPE>enum16</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Control read-write access.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR44</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="45">
+            <GPID Type="key1">45</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbOf</POINTID>
+            <RPTBLKNO>2</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">22</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for over-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR45</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="46">
+            <GPID Type="key1">46</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbOf</POINTID>
+            <RPTBLKNO>2</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">22</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for over-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR46</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="47">
+            <GPID Type="key1">47</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbUf</POINTID>
+            <RPTBLKNO>2</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">24</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for under-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR47</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="48">
+            <GPID Type="key1">48</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbUf</POINTID>
+            <RPTBLKNO>2</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">24</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for under-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR48</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="49">
+            <GPID Type="key1">49</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KOf</POINTID>
+            <RPTBLKNO>2</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">26</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for over-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR49</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="50">
+            <GPID Type="key1">50</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KOf</POINTID>
+            <RPTBLKNO>2</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">26</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for over-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR50</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="51">
+            <GPID Type="key1">51</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KUf</POINTID>
+            <RPTBLKNO>2</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">27</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for under-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR51</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="52">
+            <GPID Type="key1">52</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KUf</POINTID>
+            <RPTBLKNO>2</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">27</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for under-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR52</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="53">
+            <GPID Type="key1">53</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RspTms</POINTID>
+            <RPTBLKNO>2</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">28</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>11</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The open-loop response time in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR53</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="54">
+            <GPID Type="key1">54</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RspTms</POINTID>
+            <RPTBLKNO>2</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">28</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>11</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The open-loop response time in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR54</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="55">
+            <GPID Type="key1">55</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PMin</POINTID>
+            <RPTBLKNO>2</RPTBLKNO>
+            <POINTTYPE>int16</POINTTYPE>
+            <POINTOFFSET Type="key3">30</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The minimum active power output due to DER prime mover constraints, in percent of the DER active power rating. The valid range is -100 to 100. This setting applies only to the frequency droop control.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR55</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="56">
+            <GPID Type="key1">56</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PMin</POINTID>
+            <RPTBLKNO>2</RPTBLKNO>
+            <POINTTYPE>int16</POINTTYPE>
+            <POINTOFFSET Type="key3">30</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The minimum active power output due to DER prime mover constraints, in percent of the DER active power rating. The valid range is -100 to 100. This setting applies only to the frequency droop control.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR56</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="57">
+            <GPID Type="key1">57</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ReadOnly</POINTID>
+            <RPTBLKNO>2</RPTBLKNO>
+            <POINTTYPE>enum16</POINTTYPE>
+            <POINTOFFSET Type="key3">31</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Control read-write access.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR57</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="58">
+            <GPID Type="key1">58</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbOf</POINTID>
+            <RPTBLKNO>3</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">32</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for over-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR58</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="59">
+            <GPID Type="key1">59</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbOf</POINTID>
+            <RPTBLKNO>3</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">32</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for over-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR59</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="60">
+            <GPID Type="key1">60</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbUf</POINTID>
+            <RPTBLKNO>3</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">34</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for under-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR60</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="61">
+            <GPID Type="key1">61</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbUf</POINTID>
+            <RPTBLKNO>3</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">34</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for under-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR61</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="62">
+            <GPID Type="key1">62</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KOf</POINTID>
+            <RPTBLKNO>3</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">36</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for over-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR62</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="63">
+            <GPID Type="key1">63</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KOf</POINTID>
+            <RPTBLKNO>3</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">36</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for over-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR63</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="64">
+            <GPID Type="key1">64</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KUf</POINTID>
+            <RPTBLKNO>3</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">37</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for under-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR64</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="65">
+            <GPID Type="key1">65</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KUf</POINTID>
+            <RPTBLKNO>3</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">37</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for under-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR65</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="66">
+            <GPID Type="key1">66</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RspTms</POINTID>
+            <RPTBLKNO>3</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">38</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>11</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The open-loop response time in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR66</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="67">
+            <GPID Type="key1">67</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RspTms</POINTID>
+            <RPTBLKNO>3</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">38</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>11</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The open-loop response time in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR67</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="68">
+            <GPID Type="key1">68</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PMin</POINTID>
+            <RPTBLKNO>3</RPTBLKNO>
+            <POINTTYPE>int16</POINTTYPE>
+            <POINTOFFSET Type="key3">40</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The minimum active power output due to DER prime mover constraints, in percent of the DER active power rating. The valid range is -100 to 100. This setting applies only to the frequency droop control.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR68</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="69">
+            <GPID Type="key1">69</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PMin</POINTID>
+            <RPTBLKNO>3</RPTBLKNO>
+            <POINTTYPE>int16</POINTTYPE>
+            <POINTOFFSET Type="key3">40</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The minimum active power output due to DER prime mover constraints, in percent of the DER active power rating. The valid range is -100 to 100. This setting applies only to the frequency droop control.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR69</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="70">
+            <GPID Type="key1">70</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ReadOnly</POINTID>
+            <RPTBLKNO>3</RPTBLKNO>
+            <POINTTYPE>enum16</POINTTYPE>
+            <POINTOFFSET Type="key3">41</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Control read-write access.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR70</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="71">
+            <GPID Type="key1">71</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbOf</POINTID>
+            <RPTBLKNO>4</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for over-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR71</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="72">
+            <GPID Type="key1">72</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbOf</POINTID>
+            <RPTBLKNO>4</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for over-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR72</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="73">
+            <GPID Type="key1">73</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbUf</POINTID>
+            <RPTBLKNO>4</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">44</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for under-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR73</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="74">
+            <GPID Type="key1">74</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>DbUf</POINTID>
+            <RPTBLKNO>4</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">44</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>9</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The deadband value for under-frequency conditions in Hz.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR74</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="75">
+            <GPID Type="key1">75</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KOf</POINTID>
+            <RPTBLKNO>4</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">46</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for over-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR75</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="76">
+            <GPID Type="key1">76</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KOf</POINTID>
+            <RPTBLKNO>4</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">46</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for over-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR76</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="77">
+            <GPID Type="key1">77</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KUf</POINTID>
+            <RPTBLKNO>4</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">47</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for under-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR77</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="78">
+            <GPID Type="key1">78</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>KUf</POINTID>
+            <RPTBLKNO>4</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">47</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>10</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency droop per-unit frequency change for under-frequency conditions corresponding to 1 per-unit power output change.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR78</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="79">
+            <GPID Type="key1">79</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RspTms</POINTID>
+            <RPTBLKNO>4</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">48</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>11</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The open-loop response time in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR79</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="80">
+            <GPID Type="key1">80</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>RspTms</POINTID>
+            <RPTBLKNO>4</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">48</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>11</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The open-loop response time in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR80</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="81">
+            <GPID Type="key1">81</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PMin</POINTID>
+            <RPTBLKNO>4</RPTBLKNO>
+            <POINTTYPE>int16</POINTTYPE>
+            <POINTOFFSET Type="key3">50</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The minimum active power output due to DER prime mover constraints, in percent of the DER active power rating. The valid range is -100 to 100. This setting applies only to the frequency droop control.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR81</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="82">
+            <GPID Type="key1">82</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PMin</POINTID>
+            <RPTBLKNO>4</RPTBLKNO>
+            <POINTTYPE>int16</POINTTYPE>
+            <POINTOFFSET Type="key3">50</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>The minimum active power output due to DER prime mover constraints, in percent of the DER active power rating. The valid range is -100 to 100. This setting applies only to the frequency droop control.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR82</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="83">
+            <GPID Type="key1">83</GPID>
+            <MODNO Type="key2">711</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ReadOnly</POINTID>
+            <RPTBLKNO>4</RPTBLKNO>
+            <POINTTYPE>enum16</POINTTYPE>
+            <POINTOFFSET Type="key3">51</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Control read-write access.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR83</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+    </Profile>
+  </model>
+</sunSpecModels>

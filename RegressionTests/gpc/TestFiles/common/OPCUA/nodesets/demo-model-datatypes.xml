@@ -1,0 +1,414 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<UANodeSet xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:uax="http://opcfoundation.org/UA/2008/02/Types.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://opcfoundation.org/UA/2011/03/UANodeSet.xsd">
+    <NamespaceUris>
+        <Uri>urn:kalkitech:UaServer:Model</Uri>
+    </NamespaceUris>
+    <Aliases>
+        <Alias Alias="Boolean">i=1</Alias>
+        <Alias Alias="SByte">i=2</Alias>
+        <Alias Alias="Byte">i=3</Alias>
+        <Alias Alias="Int16">i=4</Alias>
+        <Alias Alias="UInt16">i=5</Alias>
+        <Alias Alias="Int32">i=6</Alias>
+        <Alias Alias="UInt32">i=7</Alias>
+        <Alias Alias="Int64">i=8</Alias>
+        <Alias Alias="UInt64">i=9</Alias>
+        <Alias Alias="Float">i=10</Alias>
+        <Alias Alias="Double">i=11</Alias>
+        <Alias Alias="DateTime">i=13</Alias>
+        <Alias Alias="String">i=12</Alias>
+        <Alias Alias="ByteString">i=15</Alias>
+        <Alias Alias="Guid">i=14</Alias>
+        <Alias Alias="XmlElement">i=16</Alias>
+        <Alias Alias="NodeId">i=17</Alias>
+        <Alias Alias="ExpandedNodeId">i=18</Alias>
+        <Alias Alias="QualifiedName">i=20</Alias>
+        <Alias Alias="LocalizedText">i=21</Alias>
+        <Alias Alias="StatusCode">i=19</Alias>
+        <Alias Alias="Structure">i=22</Alias>
+        <Alias Alias="Number">i=26</Alias>
+        <Alias Alias="Integer">i=27</Alias>
+        <Alias Alias="UInteger">i=28</Alias>
+        <Alias Alias="HasComponent">i=47</Alias>
+        <Alias Alias="HasProperty">i=46</Alias>
+        <Alias Alias="Organizes">i=35</Alias>
+        <Alias Alias="HasEventSource">i=36</Alias>
+        <Alias Alias="HasNotifier">i=48</Alias>
+        <Alias Alias="HasSubtype">i=45</Alias>
+        <Alias Alias="HasTypeDefinition">i=40</Alias>
+        <Alias Alias="HasModellingRule">i=37</Alias>
+        <Alias Alias="HasEncoding">i=38</Alias>
+        <Alias Alias="HasDescription">i=39</Alias>
+    </Aliases>
+    <UAObject NodeId="ns=1;s=Taglist" BrowseName="1:Taglist" ParentNodeId="i=85">
+        <DisplayName>Taglist</DisplayName>
+        <Description>Taglist</Description>
+        <References>
+            <Reference ReferenceType="Organizes" IsForward="false">i=85</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=61</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=18</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=19</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=20</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=21</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=22</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=23</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=24</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=25</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=26</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=27</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=28</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=29</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=30</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=31</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=32</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=33</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=34</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=35</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=36</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=37</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=48</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=38</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=39</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=40</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=41</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=42</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=43</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=44</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=45</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=46</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=47</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=49</Reference>
+            <Reference ReferenceType="HasComponent">ns=1;i=50</Reference>
+        </References>
+    </UAObject>
+    <UAVariable NodeId="ns=1;i=18" BrowseName="1:CH1N1PR18" ParentNodeId="ns=1;s=Taglist" DataType="Float" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR18</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Float>0</uax:Float></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=19" BrowseName="1:CH1N1PR19" ParentNodeId="ns=1;s=Taglist" DataType="Double" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR19</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Double>0</uax:Double></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=20" BrowseName="1:CH1N1PR20" ParentNodeId="ns=1;s=Taglist" DataType="UInt16" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR20</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:UInt16>0</uax:UInt16></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=21" BrowseName="1:CH1N1PR21" ParentNodeId="ns=1;s=Taglist" DataType="UInt32" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR21</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:UInt32>0</uax:UInt32></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=22" BrowseName="1:CH1N1PR22" ParentNodeId="ns=1;s=Taglist" DataType="UInt64" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR22</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:UInt64>0</uax:UInt64></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=23" BrowseName="1:CH1N1PR23" ParentNodeId="ns=1;s=Taglist" DataType="Int16" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR23</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Int16>0</uax:Int16></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=24" BrowseName="1:CH1N1PR24" ParentNodeId="ns=1;s=Taglist" DataType="Int32" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR24</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Int32>0</uax:Int32></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=25" BrowseName="1:CH1N1PR25" ParentNodeId="ns=1;s=Taglist" DataType="Int64" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR25</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Int64>0</uax:Int64></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=26" BrowseName="1:CH1N1PR26" ParentNodeId="ns=1;s=Taglist" DataType="Byte" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR26</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Byte>0</uax:Byte></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=27" BrowseName="1:CH1N1PR27" ParentNodeId="ns=1;s=Taglist" DataType="SByte" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR27</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:SByte>0</uax:SByte></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=28" BrowseName="1:CH1N1PR28" ParentNodeId="ns=1;s=Taglist" DataType="Float" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR28</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Float>0</uax:Float></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=29" BrowseName="1:CH1N1PR29" ParentNodeId="ns=1;s=Taglist" DataType="Double" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR29</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Double>0</uax:Double></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=30" BrowseName="1:CH1N1PR30" ParentNodeId="ns=1;s=Taglist" DataType="UInt16" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR30</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:UInt16>0</uax:UInt16></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=31" BrowseName="1:CH1N1PR31" ParentNodeId="ns=1;s=Taglist" DataType="UInt32" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR31</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:UInt32>0</uax:UInt32></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=32" BrowseName="1:CH1N1PR32" ParentNodeId="ns=1;s=Taglist" DataType="UInt64" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR32</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:UInt64>0</uax:UInt64></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=33" BrowseName="1:CH1N1PR33" ParentNodeId="ns=1;s=Taglist" DataType="Int16" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR33</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Int16>0</uax:Int16></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=34" BrowseName="1:CH1N1PR34" ParentNodeId="ns=1;s=Taglist" DataType="Int32" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR34</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Int32>0</uax:Int32></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=35" BrowseName="1:CH1N1PR35" ParentNodeId="ns=1;s=Taglist" DataType="Int64" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR35</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Int64>0</uax:Int64></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=36" BrowseName="1:CH1N1PR36" ParentNodeId="ns=1;s=Taglist" DataType="Byte" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR36</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Byte>0</uax:Byte></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=37" BrowseName="1:CH1N1PR37" ParentNodeId="ns=1;s=Taglist" DataType="SByte" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR37</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:SByte>0</uax:SByte></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=48" BrowseName="1:CH1N1PR48" ParentNodeId="ns=1;s=Taglist" DataType="Boolean" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR48</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Boolean>False</uax:Boolean></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=38" BrowseName="1:CH1N1PR38" ParentNodeId="ns=1;s=Taglist" DataType="Float" UserAccessLevel="7" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR38</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Float>0</uax:Float></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=39" BrowseName="1:CH1N1PR39" ParentNodeId="ns=1;s=Taglist" DataType="Double" UserAccessLevel="7" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR39</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Double>0</uax:Double></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=40" BrowseName="1:CH1N1PR40" ParentNodeId="ns=1;s=Taglist" DataType="UInt16" UserAccessLevel="7" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR40</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:UInt16>0</uax:UInt16></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=41" BrowseName="1:CH1N1PR41" ParentNodeId="ns=1;s=Taglist" DataType="UInt32" UserAccessLevel="7" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR41</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:UInt32>0</uax:UInt32></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=42" BrowseName="1:CH1N1PR42" ParentNodeId="ns=1;s=Taglist" DataType="UInt64" UserAccessLevel="7" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR42</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:UInt64>0</uax:UInt64></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=43" BrowseName="1:CH1N1PR43" ParentNodeId="ns=1;s=Taglist" DataType="Int16" UserAccessLevel="7" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR43</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Int16>0</uax:Int16></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=44" BrowseName="1:CH1N1PR44" ParentNodeId="ns=1;s=Taglist" DataType="Int32" UserAccessLevel="7" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR44</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Int32>0</uax:Int32></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=45" BrowseName="1:CH1N1PR45" ParentNodeId="ns=1;s=Taglist" DataType="Int64" UserAccessLevel="7" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR45</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Int64>0</uax:Int64></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=46" BrowseName="1:CH1N1PR46" ParentNodeId="ns=1;s=Taglist" DataType="Byte" UserAccessLevel="7" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR46</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Byte>0</uax:Byte></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=47" BrowseName="1:CH1N1PR47" ParentNodeId="ns=1;s=Taglist" DataType="SByte" UserAccessLevel="7" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR47</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:SByte>0</uax:SByte></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=49" BrowseName="1:CH1N1PR49" ParentNodeId="ns=1;s=Taglist" DataType="Boolean" UserAccessLevel="7" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR49</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Boolean>False</uax:Boolean></Value>
+    </UAVariable>
+    <UAVariable NodeId="ns=1;i=50" BrowseName="1:CH1N1PR50" ParentNodeId="ns=1;s=Taglist" DataType="Boolean" AccessLevel="15" Historizing="true">
+        <DisplayName>CH1N1PR50</DisplayName>
+        <Description>
+        </Description>
+        <References>
+            <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Taglist</Reference>
+            <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+        </References>
+        <Value><uax:Boolean>False</uax:Boolean></Value>
+    </UAVariable>
+</UANodeSet>

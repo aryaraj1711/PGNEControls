@@ -1,0 +1,76 @@
+
+
+dependencies
+---------------------------------------------------------------------------------
+tornado ,asyncio
+---------------------------------------------------------------------------------
+sample usage
+
+sudo python3 portFwder.py 127.0.0.1 5002 127.0.0.1 1502 modbus_tcp
+
+list of protocols supported for watching 
+modbus_tcp
+modbus_serial
+---------------------------------------------------------------------------------
+
+APIs
+---------------------------------------------------------------------------------
+GET localhost:8082/api/watchlist
+
+eg response
+{"watchdata":
+	[
+		{"command": 16, "register": 522, "count": 1, "value": 0, "timestamp": 1648714954066638}
+	]
+}
+---------------------------------------------------------------------------------
+By default all functions and registers will be watched is watching is enabled
+/*JSON body - command/function to watch, register address to watch*/
+
+POST localhost:8082/api/watchlist
+{
+	"command":16,
+	"register":532
+}
+
+POST localhost:8082/api/watchlist
+{
+	"command":16,
+	"register":522
+}
+---------------------------------------------------------------------------------
+To start/stop watching
+
+to Start 
+
+POST localhost:8082/api/startstopwatch?function=start
+
+to stop 
+
+POST localhost:8082/api/startstopwatch?function=stop
+
+---------------------------------------------------------------------------------
+
+to clear watch data 
+POST localhost:8082/api/clearwatchdata
+
+to clear watch list
+POST localhost:8082/api/clearwatchlist
+---------------------------------------------------------------------------------
+To pause/resume forwarding
+
+To pause
+POST localhost:8082/api/pauseresume?function=pause
+
+To resume
+
+POST localhost:8082/api/pauseresume?function=resume
+
+---------------------------------------------------------------------------------
+
+__________________________________________________________________________________
+To create Binary file run
+./buildPortForwarder.sh
+
+the binary will be created in the same folder with the name portFwder
+__________________________________________________________________________________

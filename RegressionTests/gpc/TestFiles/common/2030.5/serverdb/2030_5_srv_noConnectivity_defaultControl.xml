@@ -1,0 +1,116 @@
+<configuration>
+	<DefaultDERControl name="DefaultDERControl" href="/DefaultDERControl">
+		<_name>1</_name>
+		<href type="attrib">/DefaultDERControl/1</href>
+		<subscribable type="attrib">0</subscribable>
+		<DERControlBase_opModConnect></DERControlBase_opModConnect>
+		<DERControlBase_opModEnergize></DERControlBase_opModEnergize>
+		<DERControlBase_opModFixedPFAbsorbW_displacement></DERControlBase_opModFixedPFAbsorbW_displacement>
+		<DERControlBase_opModFixedPFAbsorbW_excitation></DERControlBase_opModFixedPFAbsorbW_excitation>
+		<DERControlBase_opModFixedPFAbsorbW_multiplier></DERControlBase_opModFixedPFAbsorbW_multiplier>
+		<DERControlBase_opModFixedPFInjectW_displacement></DERControlBase_opModFixedPFInjectW_displacement>
+		<DERControlBase_opModFixedPFInjectW_excitation></DERControlBase_opModFixedPFInjectW_excitation>
+		<DERControlBase_opModFixedPFInjectW_multiplier></DERControlBase_opModFixedPFInjectW_multiplier>
+		<DERControlBase_opModFixedVar_refType></DERControlBase_opModFixedVar_refType>
+		<DERControlBase_opModFixedVar_value></DERControlBase_opModFixedVar_value>
+		<DERControlBase_opModFixedW></DERControlBase_opModFixedW>
+		<DERControlBase_opModFreqDroop_dBOF></DERControlBase_opModFreqDroop_dBOF>
+		<DERControlBase_opModFreqDroop_dBUF></DERControlBase_opModFreqDroop_dBUF>
+		<DERControlBase_opModFreqDroop_kOF></DERControlBase_opModFreqDroop_kOF>
+		<DERControlBase_opModFreqDroop_kUF></DERControlBase_opModFreqDroop_kUF>
+		<DERControlBase_opModFreqDroop_openLoopTms></DERControlBase_opModFreqDroop_openLoopTms>
+		<DERControlBase_opModFreqWatt></DERControlBase_opModFreqWatt>
+		<DERControlBase_opModHFRTMustTrip></DERControlBase_opModHFRTMustTrip>
+		<DERControlBase_opModHVRTMomentaryCessation></DERControlBase_opModHVRTMomentaryCessation>
+		<DERControlBase_opModHVRTMustTrip></DERControlBase_opModHVRTMustTrip>
+		<DERControlBase_opModLFRTMustTrip></DERControlBase_opModLFRTMustTrip>
+		<DERControlBase_opModLVRTMomentaryCessation></DERControlBase_opModLVRTMomentaryCessation>
+		<DERControlBase_opModLVRTMustTrip></DERControlBase_opModLVRTMustTrip>
+		<DERControlBase_opModMaxLimW></DERControlBase_opModMaxLimW>
+		<DERControlBase_opModTargetVar_multiplier></DERControlBase_opModTargetVar_multiplier>
+		<DERControlBase_opModTargetVar_value></DERControlBase_opModTargetVar_value>
+		<DERControlBase_opModTargetW_multiplier></DERControlBase_opModTargetW_multiplier>
+		<DERControlBase_opModTargetW_value></DERControlBase_opModTargetW_value>
+		<DERControlBase_opModVoltVar></DERControlBase_opModVoltVar>
+		<DERControlBase_opModVoltWatt></DERControlBase_opModVoltWatt>
+		<DERControlBase_opModWattPF></DERControlBase_opModWattPF>
+		<DERControlBase_opModWattVar></DERControlBase_opModWattVar>
+		<DERControlBase_rampTms></DERControlBase_rampTms>
+		<setESDelay>9000</setESDelay>
+		<setESHighFreq></setESHighFreq>
+		<setESHighVolt></setESHighVolt>
+		<setESLowFreq></setESLowFreq>
+		<setESLowVolt></setESLowVolt>
+		<setESRampTms></setESRampTms>
+		<setESRandomDelay></setESRandomDelay>
+		<setGradW></setGradW>
+		<setSoftGradW></setSoftGradW>
+	</DefaultDERControl>
+	<DERControlList name = "DERControlList" href="/DERControlList">
+		<_name>Control1</_name>
+		<pollRate type="attrib"></pollRate>
+		<href type="attrib">/DERControlList/Control1</href>
+		<subscribable type="attrib">1</subscribable>
+	</DERControlList>
+	<DERProgramList name="DERProgramList" href="/DERProgramList">
+		<_name>program1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<href type="attrib">/DERProgramList/program1</href>
+		<subscribable type="attrib">1</subscribable>
+	</DERProgramList>
+	<DERProgram name="program1" href="/DERProgramList/program1">
+		<_name>1</_name>
+		<href type="attrib">/DERProgramList/program1/1</href>
+		<mRID>800200005f3437f800000006000010c7</mRID>
+		<description>program1</description>
+		<ActiveDERControlListLink></ActiveDERControlListLink>
+		<DefaultDERControlLink>/DefaultDERControl/1</DefaultDERControlLink>
+		<DERControlListLink>/DERControlList/Control1</DERControlListLink>
+		<DERCurveListLink></DERCurveListLink>
+		<primacy>0</primacy>
+	</DERProgram>
+	<FunctionSetAssignmentsList name="FunctionSetAssignmentsList" href="/FunctionSetAssignmentsList">
+		<_name>fsa1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<href type="attrib">/FunctionSetAssignmentsList/fsa1</href>
+		<subscribable type="attrib">1</subscribable>
+	</FunctionSetAssignmentsList>
+	<FunctionSetAssignments name="fsa1" href="/FunctionSetAssignmentsList/fsa1">
+		<_name>1</_name>
+		<href type="attrib">/FunctionSetAssignmentsList/fsa1/1</href>
+		<DERProgramListLink>/DERProgramList/program1</DERProgramListLink>
+		<TimeLink>/tm</TimeLink>
+		<mRID>800200005f3439f200000008000010c7</mRID>
+		<description>fsa1</description>
+	</FunctionSetAssignments>
+	<EndDeviceList name="EndDeviceList" href="/EndDeviceList">
+		<_name>edev1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<subscribable type="attrib">1</subscribable>
+		<href type="attrib">/EndDeviceList/edev1</href>
+		<_isAggregator>1</_isAggregator>
+	</EndDeviceList>
+	<EndDevice name = "edev1" href="/EndDeviceList/edev1">
+		<_name>1</_name>
+		<href type="attrib">/EndDeviceList/edev1/1</href>
+		<subscribable type="attrib">1</subscribable>
+		<_derCount>1</_derCount>
+		<deviceCategory>00</deviceCategory>
+		<DeviceInformationLink></DeviceInformationLink>
+		<lFDI>7A9A34424F5EFABDC646113053D7C6520C676D6E</lFDI>
+		<sFDI>329108203886</sFDI>
+		<changedTime>1594273391</changedTime>
+		<FunctionSetAssignmentsListLink>/FunctionSetAssignmentsList/fsa1</FunctionSetAssignmentsListLink>
+		<SubscriptionListLink></SubscriptionListLink>
+		<Registration_pIN>130178</Registration_pIN>
+	</EndDevice>
+	<dcap name = "DeviceCapability" href="/DeviceCapability">
+		<_name>1</_name>
+		<pollRate type="attrib">30</pollRate>
+		<href type="attrib">/dcap</href>
+		<DERProgramListLink>/DERProgramList/program1</DERProgramListLink>
+		<TimeLink>/tm</TimeLink>
+		<EndDeviceListLink>/EndDeviceList/edev1</EndDeviceListLink>
+		<MirrorUsagePointListLink>/mup</MirrorUsagePointListLink>
+	</dcap>
+</configuration>

@@ -1,0 +1,3 @@
+RecoveryApp/TestCases/ApplicationRestart/
+RecoveryApp/TestCases/DeviceRestart/
+RecoveryApp/TestCases/Baseline/

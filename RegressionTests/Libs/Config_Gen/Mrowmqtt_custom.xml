@@ -1,0 +1,22 @@
+<MRow19 Number="19">
+                    <MAP2 Number="2" SNODE="Channel-1 MQTT Peer_Publisher_Node_2">
+                        <Row Number="1">
+                            <KEY1 Type="key1">19</KEY1>
+                            <NPOINTS Type="key2">1</NPOINTS>
+                            <ADDTOPIC></ADDTOPIC>
+                            <GPC>2</GPC>
+                            <SCALE>1</SCALE>
+                            <ENPPRDPSH Type="ENPPRDPSH">0</ENPPRDPSH>
+                            <POLLPRD Type="POLLPRD">60</POLLPRD>
+                            <TAGID Type="key3"></TAGID>
+                            <DESC></DESC>
+                            <MQUSRPATCH>
+                                <PATCH>
+                                    <PATH>/GENPOINT/0/Tag Id</PATH>
+                                    <TYPE>0</TYPE>
+                                    <VALUE>100001BD</VALUE>
+                                </PATCH>
+                            </MQUSRPATCH>
+                        </Row>
+                    </MAP2>
+                </MRow19>

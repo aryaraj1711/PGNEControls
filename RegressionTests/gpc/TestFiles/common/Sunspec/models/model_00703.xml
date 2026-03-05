@@ -1,0 +1,627 @@
+<sunSpecModels v="1">
+  <!-- 703: DEREnterService -->
+  <model id="703" len="17" name="DEREnterService">
+    <Profile PNAME="Profile">
+        <Row Number="17">
+            <GPID Type="key1">17</GPID>
+            <MODNO Type="key2">-1</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>Node_Diagnostic</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>int16</POINTTYPE>
+            <POINTOFFSET Type="key3">0</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>60000</PC>
+            <EVENT>1</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Diagnostic Point Event</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>1</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR17</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="18">
+            <GPID Type="key1">18</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ES</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>enum16</POINTTYPE>
+            <POINTOFFSET Type="key3">0</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Permit enter service.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR18</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="19">
+            <GPID Type="key1">19</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ES</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>enum16</POINTTYPE>
+            <POINTOFFSET Type="key3">0</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Permit enter service.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR19</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="20">
+            <GPID Type="key1">20</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESVHi</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">1</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>15</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service voltage high threshold as percent of normal voltage.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR20</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="21">
+            <GPID Type="key1">21</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESVHi</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">1</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>15</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service voltage high threshold as percent of normal voltage.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR21</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="22">
+            <GPID Type="key1">22</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESVLo</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">2</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>15</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service voltage low threshold as percent of normal voltage.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR22</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="23">
+            <GPID Type="key1">23</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESVLo</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">2</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>15</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service voltage low threshold as percent of normal voltage.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR23</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="24">
+            <GPID Type="key1">24</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESHzHi</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">3</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>16</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service frequency high threshold.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR24</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="25">
+            <GPID Type="key1">25</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESHzHi</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">3</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>16</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service frequency high threshold.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR25</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="26">
+            <GPID Type="key1">26</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESHzLo</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">5</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>16</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service frequency low threshold.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR26</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="27">
+            <GPID Type="key1">27</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESHzLo</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">5</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>16</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service frequency low threshold.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR27</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="28">
+            <GPID Type="key1">28</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESDlyTms</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">7</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service delay time in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR28</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="29">
+            <GPID Type="key1">29</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESDlyTms</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">7</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service delay time in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR29</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="30">
+            <GPID Type="key1">30</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESRndTms</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">9</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service random delay in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR30</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="31">
+            <GPID Type="key1">31</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESRndTms</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">9</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service random delay in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR31</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="32">
+            <GPID Type="key1">32</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESRmpTms</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">11</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service ramp time in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR32</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="33">
+            <GPID Type="key1">33</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESRmpTms</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">11</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service ramp time in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR33</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="34">
+            <GPID Type="key1">34</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ESDlyRemTms</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint32</POINTTYPE>
+            <POINTOFFSET Type="key3">13</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Enter service delay time remaining in seconds.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR34</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="35">
+            <GPID Type="key1">35</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>V_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">15</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Voltage percentage scale factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR35</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="36">
+            <GPID Type="key1">36</GPID>
+            <MODNO Type="key2">703</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>Hz_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">16</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Frequency scale factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR36</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+    </Profile>
+  </model>
+</sunSpecModels>

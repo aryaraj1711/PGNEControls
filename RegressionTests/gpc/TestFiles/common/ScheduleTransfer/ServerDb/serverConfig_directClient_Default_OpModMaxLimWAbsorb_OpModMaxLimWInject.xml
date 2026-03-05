@@ -1,0 +1,54 @@
+<configuration>
+	<DefaultDERControl name="DefaultDERControl" href="/DefaultDERControl">
+		<_name>1</_name>
+		<href type="attrib">/DefaultDERControl/1</href>
+		<subscribable type="attrib">0</subscribable>
+		<mRID>80020000663e12dd00000004000010c7</mRID>
+		<DERControlBase_opModConnect></DERControlBase_opModConnect>
+		<DERControlBase_opModEnergize></DERControlBase_opModEnergize>
+		<DERControlBase_opModFixedPFAbsorbW_displacement></DERControlBase_opModFixedPFAbsorbW_displacement>
+		<DERControlBase_opModFixedPFAbsorbW_excitation></DERControlBase_opModFixedPFAbsorbW_excitation>
+		<DERControlBase_opModFixedPFAbsorbW_multiplier></DERControlBase_opModFixedPFAbsorbW_multiplier>
+		<DERControlBase_opModFixedPFInjectW_displacement></DERControlBase_opModFixedPFInjectW_displacement>
+		<DERControlBase_opModFixedPFInjectW_excitation></DERControlBase_opModFixedPFInjectW_excitation>
+		<DERControlBase_opModFixedPFInjectW_multiplier></DERControlBase_opModFixedPFInjectW_multiplier>
+		<DERControlBase_opModFixedVar_refType></DERControlBase_opModFixedVar_refType>
+		<DERControlBase_opModFixedVar_value></DERControlBase_opModFixedVar_value>
+		<DERControlBase_opModFixedW></DERControlBase_opModFixedW>
+		<DERControlBase_opModFreqDroop_dBOF></DERControlBase_opModFreqDroop_dBOF>
+		<DERControlBase_opModFreqDroop_dBUF></DERControlBase_opModFreqDroop_dBUF>
+		<DERControlBase_opModFreqDroop_kOF></DERControlBase_opModFreqDroop_kOF>
+		<DERControlBase_opModFreqDroop_kUF></DERControlBase_opModFreqDroop_kUF>
+		<DERControlBase_opModFreqDroop_openLoopTms></DERControlBase_opModFreqDroop_openLoopTms>
+		<DERControlBase_opModFreqWatt></DERControlBase_opModFreqWatt>
+		<DERControlBase_opModHFRTMustTrip></DERControlBase_opModHFRTMustTrip>
+		<DERControlBase_opModHVRTMomentaryCessation></DERControlBase_opModHVRTMomentaryCessation>
+		<DERControlBase_opModHVRTMustTrip></DERControlBase_opModHVRTMustTrip>
+		<DERControlBase_opModLFRTMustTrip></DERControlBase_opModLFRTMustTrip>
+		<DERControlBase_opModLVRTMomentaryCessation></DERControlBase_opModLVRTMomentaryCessation>
+		<DERControlBase_opModLVRTMustTrip></DERControlBase_opModLVRTMustTrip>
+		<DERControlBase_opModMaxLimW></DERControlBase_opModMaxLimW>
+		<DERControlBase_opModTargetVar_multiplier></DERControlBase_opModTargetVar_multiplier>
+		<DERControlBase_opModTargetVar_value></DERControlBase_opModTargetVar_value>
+		<DERControlBase_opModMaxLimWAbsorb_multiplier>0</DERControlBase_opModMaxLimWAbsorb_multiplier>
+		<DERControlBase_opModMaxLimWAbsorb_value>2000</DERControlBase_opModMaxLimWAbsorb_value>
+		<DERControlBase_opModMaxLimWInject_multiplier>0</DERControlBase_opModMaxLimWInject_multiplier>
+		<DERControlBase_opModMaxLimWInject_value>7000</DERControlBase_opModMaxLimWInject_value>
+		<DERControlBase_opModTargetW_multiplier></DERControlBase_opModTargetW_multiplier>
+		<DERControlBase_opModTargetW_value></DERControlBase_opModTargetW_value>
+		<DERControlBase_opModVoltVar></DERControlBase_opModVoltVar>
+		<DERControlBase_opModVoltWatt></DERControlBase_opModVoltWatt>
+		<DERControlBase_opModWattPF></DERControlBase_opModWattPF>
+		<DERControlBase_opModWattVar></DERControlBase_opModWattVar>
+		<DERControlBase_rampTms></DERControlBase_rampTms>
+		<setESDelay></setESDelay>
+		<setESHighFreq></setESHighFreq>
+		<setESHighVolt></setESHighVolt>
+		<setESLowFreq></setESLowFreq>
+		<setESLowVolt></setESLowVolt>
+		<setESRampTms></setESRampTms>
+		<setESRandomDelay></setESRandomDelay>
+		<setGradW></setGradW>
+		<setSoftGradW></setSoftGradW>
+	</DefaultDERControl>
+</configuration>

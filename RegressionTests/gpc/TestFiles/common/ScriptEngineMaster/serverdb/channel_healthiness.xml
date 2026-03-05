@@ -1,0 +1,46 @@
+<configuration>
+	<FunctionSetAssignmentsList name="FunctionSetAssignmentsList" href="/FunctionSetAssignmentsList">
+		<_name>fsa1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<href type="attrib">/FunctionSetAssignmentsList/fsa1</href>
+		<subscribable type="attrib">1</subscribable>
+	</FunctionSetAssignmentsList>
+	<FunctionSetAssignments name="fsa1" href="/FunctionSetAssignmentsList/fsa1">
+		<_name>1</_name>
+		<href type="attrib">/FunctionSetAssignmentsList/fsa1/1</href>
+		<DERProgramListLink></DERProgramListLink>
+		<TimeLink>/tm</TimeLink>
+		<mRID>800200005f3439f200000008000010c7</mRID>
+		<description>fsa1</description>
+	</FunctionSetAssignments>
+	<EndDeviceList name="EndDeviceList" href="/EndDeviceList">
+		<_name>edev1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<subscribable type="attrib">1</subscribable>
+		<href type="attrib">/EndDeviceList/edev1</href>
+		<_isAggregator>0</_isAggregator>
+	</EndDeviceList>
+	<EndDevice name = "edev1" href="/EndDeviceList/edev1">
+		<_name>1</_name>
+		<href type="attrib">/EndDeviceList/edev1/1</href>
+		<subscribable type="attrib">1</subscribable>
+		<_derCount>3</_derCount>
+		<deviceCategory>00</deviceCategory>
+		<DeviceInformationLink></DeviceInformationLink>
+		<lFDI>090B816C1EB1AE89E37BE913A0DB89E1E17AB3E5</lFDI>
+		<sFDI>24279835532</sFDI>
+		<changedTime>1594273391</changedTime>
+		<FunctionSetAssignmentsListLink>/FunctionSetAssignmentsList/fsa1</FunctionSetAssignmentsListLink>
+		<SubscriptionListLink></SubscriptionListLink>
+		<Registration_pIN>130178</Registration_pIN>
+	</EndDevice>
+	<dcap name = "DeviceCapability" href="/DeviceCapability">
+		<_name>1</_name>
+		<pollRate type="attrib">10</pollRate>
+		<href type="attrib">/dcap</href>
+		<DERProgramListLink></DERProgramListLink>
+		<TimeLink>/tm</TimeLink>
+		<EndDeviceListLink>/EndDeviceList/edev1</EndDeviceListLink>
+		<MirrorUsagePointListLink>/mup</MirrorUsagePointListLink>
+	</dcap>
+</configuration>

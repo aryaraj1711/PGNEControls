@@ -1,0 +1,10 @@
+<configuration>
+	<FunctionSetAssignments name="fsa1" href="/FunctionSetAssignmentsList/fsa1">
+		<_name>1</_name>
+		<href type="attrib">/FunctionSetAssignmentsList/fsa1/1</href>
+		<DERProgramListLink>/DERProgramList/program1</DERProgramListLink>
+		<TimeLink>/tm</TimeLink>
+		<mRID>800200005f3439f200000008000010c7</mRID>
+		<description>fsa1</description>
+	</FunctionSetAssignments>	
+</configuration>

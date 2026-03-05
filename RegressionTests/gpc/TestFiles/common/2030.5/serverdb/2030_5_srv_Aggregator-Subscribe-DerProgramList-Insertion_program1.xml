@@ -1,0 +1,13 @@
+<configuration>
+	<DERProgram name="program1" href="/DERProgramList/program1">
+		<_name>1</_name>
+		<href type="attrib">/DERProgramList/program1/1</href>
+		<mRID>800200005f3437f800000006000010c7</mRID>
+		<description>program1</description>
+		<ActiveDERControlListLink></ActiveDERControlListLink>
+		<DefaultDERControlLink>/DefaultDERControl/1</DefaultDERControlLink>
+		<DERControlListLink>/DERControlList/Control1</DERControlListLink>
+		<DERCurveListLink>/DERCurveList/curve1</DERCurveListLink>
+		<primacy>0</primacy>
+	</DERProgram>
+</configuration>

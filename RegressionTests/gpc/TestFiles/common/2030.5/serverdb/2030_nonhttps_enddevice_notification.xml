@@ -1,0 +1,28 @@
+<Notification xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:ieee:std:2030.5:ns">
+    <subscribedResource>/EndDeviceList/edev1</subscribedResource>
+    <status>0</status>
+    <subscriptionURI>/SubscriptionList/sub1/0</subscriptionURI>
+    <EndDeviceList xsi:schemaLocation="urn:ieee:std:2030.5:ns sep.xsd" pollRate="900" subscribable="1" href="/EndDeviceList/edev1" all="2" results="2">
+        <EndDevice href="/EndDeviceList/edev1/1" subscribable="1">
+            <DERListLink href="/EndDeviceList/edev1/1/der" all="1" />
+            <deviceCategory>00</deviceCategory>
+            <DeviceInformationLink></DeviceInformationLink>
+            <lFDI>090b816c1eb1ae89e37be913a0db89e1e17ab3e5</lFDI>
+            <LogEventListLink href="/EndDeviceList/edev1/1/lel" all="0" />
+            <sFDI>24279835532</sFDI>
+            <changedTime>1594273391</changedTime>
+            <RegistrationLink href="/EndDeviceList/edev1/1/reg" />
+            <SubscriptionListLink href="/SubscriptionList/sub1" all="1" />
+        </EndDevice>
+        <EndDevice href="/EndDeviceList/edev1/2" subscribable="1">
+            <DERListLink href="/EndDeviceList/edev1/2/der" all="2" />
+            <deviceCategory>00</deviceCategory>
+            <DeviceInformationLink></DeviceInformationLink>
+            <lFDI>406E4928158415B4C585406E4928158415B4C585</lFDI>
+            <LogEventListLink href="/EndDeviceList/edev1/2/lel" all="0" />
+            <sFDI>172955121935</sFDI>
+            <RegistrationLink href="/EndDeviceList/edev1/2/reg" />
+            <SubscriptionListLink href="/SubscriptionList/sub1" all="1" />
+        </EndDevice>
+    </EndDeviceList>
+</Notification>

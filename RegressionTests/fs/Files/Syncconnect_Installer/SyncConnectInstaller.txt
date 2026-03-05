@@ -1,0 +1,110 @@
+*********** Installation Steps Log ***********
+Downloading installation packages
+
+Transferring installation packages to the target device
+
+Installing SyncConnect in 192.168.100.52 (This may take a few minutes)
+
+Uploading Hardware License Key CONNM01KA1907000008.hky
+
+Retrieving product license
+
+Retrieving kalki.io connectivity license
+
+Installing product license
+
+Installing kalki.io connectivity license
+
+Verifying Installation (This may take a few minutes)
+
+Successfully installed SyncConnect package
+*********** Detailed Logs ***********
+Downloading installation packages.
+Successfully downloaded packages
+Transferring installation packages to the target device
+Successfully transferred packages to the device.
+Starting Debian Package Installation
+Executing Command dpkg --add-architecture i386
+Successfully executed command
+Executing Command apt-get update
+Error Executing Command apt-get update
+[sudo] password for user: E: Failed to fetch http://in.archive.ubuntu.com/ubuntu/dists/bionic-updates/main/binary-i386/by-hash/SHA256/5307992233d8e52ef7326ca65503b1d7650dde3e0a641eabd31c6956a506f5b2  Hash Sum mismatch
+   Hashes of expected file:
+    - Filesize:563268 [weak]
+    - SHA256:5307992233d8e52ef7326ca65503b1d7650dde3e0a641eabd31c6956a506f5b2
+    - SHA1:78c532485330a41a0bd69cc87efac53180d6309f [weak]
+    - MD5Sum:6ea73e9272e5715b788e39d4b537adbc [weak]
+   Hashes of received file:
+    - SHA256:314cd375aa5eb9f811183d3b5faa76c330ed6947fd7f5405384aacb66f338be7
+    - SHA1:01d8677eefab8d264b15e4af267e5b58a9560408 [weak]
+    - MD5Sum:65ecec698042b14bd72cd1c5d35c6ad8 [weak]
+    - Filesize:563268 [weak]
+   Last modification reported: Thu, 25 Jul 2019 07:05:41 +0000
+   Release file created at: Thu, 25 Jul 2019 07:27:31 +0000
+E: Failed to fetch http://in.archive.ubuntu.com/ubuntu/dists/bionic-updates/main/binary-amd64/by-hash/SHA256/275a748c882d0dd852cd9fb13db9e7103cae3860943f37d055741c0511a855b0  
+E: Failed to fetch http://in.archive.ubuntu.com/ubuntu/dists/bionic-updates/universe/binary-i386/by-hash/SHA256/781e51267ff8f517ceb0f2fb977f7f7cbf8916d76332ab60d29b6151fcf31f3c  
+E: Some index files failed to download. They have been ignored, or old ones used instead.
+
+Error Executing Command apt-get update
+[sudo] password for user: E: Failed to fetch http://in.archive.ubuntu.com/ubuntu/dists/bionic-updates/main/binary-i386/by-hash/SHA256/5307992233d8e52ef7326ca65503b1d7650dde3e0a641eabd31c6956a506f5b2  Hash Sum mismatch
+   Hashes of expected file:
+    - Filesize:563268 [weak]
+    - SHA256:5307992233d8e52ef7326ca65503b1d7650dde3e0a641eabd31c6956a506f5b2
+    - SHA1:78c532485330a41a0bd69cc87efac53180d6309f [weak]
+    - MD5Sum:6ea73e9272e5715b788e39d4b537adbc [weak]
+   Hashes of received file:
+    - SHA256:314cd375aa5eb9f811183d3b5faa76c330ed6947fd7f5405384aacb66f338be7
+    - SHA1:01d8677eefab8d264b15e4af267e5b58a9560408 [weak]
+    - MD5Sum:65ecec698042b14bd72cd1c5d35c6ad8 [weak]
+    - Filesize:563268 [weak]
+   Last modification reported: Thu, 25 Jul 2019 07:05:41 +0000
+   Release file created at: Thu, 25 Jul 2019 07:27:31 +0000
+E: Failed to fetch http://in.archive.ubuntu.com/ubuntu/dists/bionic-updates/main/binary-amd64/by-hash/SHA256/275a748c882d0dd852cd9fb13db9e7103cae3860943f37d055741c0511a855b0  
+E: Failed to fetch http://in.archive.ubuntu.com/ubuntu/dists/bionic-updates/universe/binary-i386/by-hash/SHA256/781e51267ff8f517ceb0f2fb977f7f7cbf8916d76332ab60d29b6151fcf31f3c  
+E: Some index files failed to download. They have been ignored, or old ones used instead.
+
+Executing Command DEBIAN_FRONTEND=noninteractive apt-get -y install libc6:i386
+Successfully executed command
+Executing Command DEBIAN_FRONTEND=noninteractive apt-get -y install libcap-ng0:i386
+Successfully executed command
+Executing Command DEBIAN_FRONTEND=noninteractive apt-get -y install libssl1.0.0:i386
+Successfully executed command
+Executing Command DEBIAN_FRONTEND=noninteractive apt-get -y install libev4:i386
+Successfully executed command
+Executing Command DEBIAN_FRONTEND=noninteractive apt-get -y install libexpat1:i386
+Successfully executed command
+Executing Command DEBIAN_FRONTEND=noninteractive apt-get -y install libsnmp30:i386
+Successfully executed command
+Executing Command DEBIAN_FRONTEND=noninteractive apt-get -y install libsqlite3-0:i386
+Successfully executed command
+Executing Command DEBIAN_FRONTEND=noninteractive apt-get -y install libssh2-1:i386
+Successfully executed command
+Executing Command DEBIAN_FRONTEND=noninteractive apt-get -y install zlib1g:i386
+Successfully executed command
+Executing Command DEBIAN_FRONTEND=noninteractive apt-get -y install unzip
+Successfully executed command
+Executing Command DEBIAN_FRONTEND=noninteractive apt-get -y install snmpd
+Successfully executed command
+Executing Command DEBIAN_FRONTEND=noninteractive apt-get -y install net-tools
+Successfully executed command
+Executing Command ACCEPTALL=1 dpkg -i SyncConnectDependencyLibs.deb
+Successfully executed command
+Executing Command ACCEPTALL=1 dpkg -i SyncConnect.deb
+Successfully executed command
+Debian Package Installation was successfull
+Uploading Hardware License Key to C:\Users\Nithin\Desktop\DEB_Package\CONNM01KA1907000008.hky
+Successfully Uploaded Hardware License Key to C:\Users\Nithin\Desktop\DEB_Package\CONNM01KA1907000008.hky
+Retrieving product license for the target device with serial number CONNM01KA1907000008
+Successfully retrieved product license
+Retrieving kalki.io connectivity license for the target device with serial number CONNM01KA1907000008
+Successfully retrieved kalki.io connectivity license
+Installing product license to the target device... 
+Successfully installed product license
+Installing kalki.io connectivity license to the target device... 
+Successfully installed kalki.io connectivity license
+Rebooting System
+System Reboot Complete
+Verifying Installation
+SyncConnect is up and running. Checking for kalki.io connectivity.
+Kalki.io connectivity is established.
+

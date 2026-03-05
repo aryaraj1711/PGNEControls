@@ -1,0 +1,49 @@
+<Row Number="17">
+                        <KEY1 Type="key1">17</KEY1>
+                        <NPOINTS Type="key2">1</NPOINTS>
+                        <VALUE>/senml/e/1/v</VALUE>
+                        <SELECTOR />
+                        <GPC>2</GPC>
+                        <TIME />
+                        <TIMEFORMAT>0</TIMEFORMAT>
+                        <QUALITY />
+                        <EVENT>1</EVENT>
+                        <SCALE>1</SCALE>
+                        <DBAND>0</DBAND>
+                        <DESC> m</DESC>
+                        <DIAG />
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH1N1PR17</NAME>
+                        <TDT />
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+<Row Number="24">
+                        <KEY1 Type="key1">17</KEY1>
+                        <NPOINTS Type="key2">1</NPOINTS>
+                        <VALUE>/senml/e/1/v</VALUE>
+                        <SELECTOR><![CDATA[/senml/e/0/sv=="100001BD8"&&/senml/e/0/n=="SERIAL_NUMBER" ]]>None</SELECTOR>
+                        <GPC>2</GPC>
+                        <TIME />
+                        <TIMEFORMAT>0</TIMEFORMAT>
+                        <QUALITY />
+                        <EVENT>1</EVENT>
+                        <SCALE>1</SCALE>
+                        <DBAND>0</DBAND>
+                        <DESC> m</DESC>
+                        <DIAG />
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH1N1PR17</NAME>
+                        <TDT />
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+</Row></Row>

@@ -1,0 +1,26 @@
+<Row Number="19">
+                        <KEY1 Type="key1">19</KEY1>
+                        <NPOINTS Type="key2">1</NPOINTS>
+                        <VALUE>/senml/e/1/v</VALUE>
+                        <SELECTOR><![CDATA[/senml/e/0/sv=="100001BD"&&/senml/e/0/n=="SERIAL_NUMBER"]]></SELECTOR>
+                        <GPC>2</GPC>
+                        <TIME></TIME>
+                        <TIMEFORMAT>0</TIMEFORMAT>
+                        <QUALITY></QUALITY>
+                        <EVENT>1</EVENT>
+                        <SCALE>1</SCALE>
+                        <DBAND>0</DBAND>
+                        <DESC> m</DESC>
+                        <DIAG></DIAG>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH1N1PR19</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+</Row>
+                   

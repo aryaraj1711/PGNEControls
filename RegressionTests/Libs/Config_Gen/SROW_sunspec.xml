@@ -1,0 +1,26 @@
+<Row Number="18">
+                        <GPID Type="key1">18</GPID>
+                        <MODNO Type="key2">101</MODNO>
+                        <POINTID>A</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">0</POINTOFFSET>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>4</SFOFFSET>
+                        <PC>30000</PC>
+                        <EVENT>1</EVENT>
+                        <Comments>AC Current</Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH1N1PR18</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>

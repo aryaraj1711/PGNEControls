@@ -1,0 +1,15 @@
+ <MRow19 Number="19">
+                    <MAP2 Number="3" SNODE="Channel-3 DNP TCP Slave_Node_3">
+                        <Row Number="3">
+                            <OBJTYPE>Analog Inputs</OBJTYPE>
+                            <ADDRESS Type="key1">1</ADDRESS>
+                            <NPOINTS Type="key2">1</NPOINTS>
+                            <CMASK>1</CMASK>
+                            <SDVAR>1</SDVAR>
+                            <EDVAR>1</EDVAR>
+                            <DESC></DESC>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP2>
+</MRow19>
+               

@@ -1,0 +1,60 @@
+<Manifest>
+  <Properties>
+    <Type>FullConfigBundle</Type>
+    <Source>EasyConnect_V_6.7.0</Source>
+    <FormatVersion>1.2</FormatVersion>
+    <COMPATNUM>3</COMPATNUM>
+  </Properties>
+  <Configuration>
+		<Entries type="CONF_FILE">
+				<File>Config.xml</File>
+				<DevPath>/home/lite/out/Config.xml</DevPath>
+				<LocPath>ProtocolConfiguration\Device#2.xml</LocPath>
+				<Hash>50407d923e3a7780841155b24f5590f8</Hash></Entries>
+		<Entries type="DATA_LOG_CONFIG">
+				<File>dataLogConfig.db</File>
+				<DevPath>/home/lite/out/dataLogConfig.db</DevPath>
+				<LocPath>EventsAndAlarms\dataLogConfig.db</LocPath>
+				<Hash>63c5493368f3c2c0c2ab333c5f526a31</Hash></Entries>
+		<Entries type="DEVICE_DETAILS">
+				<File>deviceDetails.csv</File>
+				<DevPath>/home/lite/out/deviceDetails.csv</DevPath>
+				<LocPath>ConfigBundle\deviceDetails.csv</LocPath>
+				<Hash>039723e9abc6ca5cb80c24e80a6e6538</Hash></Entries>
+		<Entries type="CHANNEL_LIST">
+				<File>channelDetails.csv</File>
+				<DevPath>/home/lite/out/channelDetails.csv</DevPath>
+				<LocPath>ConfigBundle\channelDetails.csv</LocPath>
+				<Hash>959207f7c921f4430c578fe8cae03604</Hash></Entries>
+		<Entries type="POINT_LIST">
+				<File>pointDetails.csv</File>
+				<DevPath>/home/lite/out/pointDetails.csv</DevPath>
+				<LocPath>ConfigBundle\pointDetails.csv</LocPath>
+				<Hash>740277f78059805e60fb711bafbe613c</Hash></Entries>
+		<Entries type="NODE_DIAGS">
+				<File>nodeDiags.csv</File>
+				<DevPath>/home/lite/out/nodeDiags.csv</DevPath>
+				<LocPath>ConfigBundle\nodeDiags.csv</LocPath>
+				<Hash>d41d8cd98f00b204e9800998ecf8427e</Hash></Entries></Configuration>
+  <Settings>
+		<Entries type="DCCP_CONFIG">
+				<File>dccpconfig.csv</File>
+				<DevPath>/home/lite/out/dccpconfig.csv</DevPath>
+				<LocPath>ConfigBundle\dccpconfig.csv</LocPath>
+				<Hash>553f2a31d51041c127648f42b7464064</Hash></Entries>
+		<Entries type="SETTINGSXML">
+				<File>settings.xml</File>
+				<DevPath>/home/lite/out/settings.xml</DevPath>
+				<LocPath>Settings\settings.xml</LocPath>
+				<Hash>8c13f5acfb13ccbf74836f6377572cc1</Hash></Entries>
+		<Entries type="SYS_LOG">
+				<File>rsyslog.conf</File>
+				<DevPath>/etc/rsyslog.conf</DevPath>
+				<LocPath>Settings\Logging\rsyslog.conf</LocPath>
+				<Hash>2fec5e2cf24f9e6b381f525738fc1b2c</Hash></Entries>
+		<Entries type="LOG_ROTATE">
+				<File>logrotate.conf</File>
+				<DevPath>/etc/logrotate.d/logrotate.conf</DevPath>
+				<LocPath>Settings\Logging\logrotate.conf</LocPath>
+				<Hash>3acac79655cce4df8affb0ff6dc861ff</Hash></Entries></Settings>
+</Manifest>

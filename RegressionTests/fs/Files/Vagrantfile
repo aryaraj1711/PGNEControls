@@ -1,0 +1,30 @@
+
+# Example 2
+#
+# Single box with VirtualBox provider.
+#
+# NOTE: Make sure you have the precise32 base box installed...
+# vagrant box add precise32 http://files.vagrantup.com/precise32.box
+#
+# VirtualBox modifyvm docs: http://www.virtualbox.org/manual/ch08.html#vboxmanage-modifyvm
+
+Vagrant.configure("2") do |config|
+  config.vm.box = "ubuntu/xenial64"
+  config.vm.hostname = "vagrantbox"
+  #config.vm.network :private_network, ip: "192.168.0.42"
+  config.vm.network :public_network, ip: '192.168.100.54', :netmask => '255.255.255.0', :bridge => 'eth0'
+  config.vm.provision "file", source: "sshd_config", destination: "/tmp/sshd_config_copy"
+  #config.vm.network "forwarded_port", guest: 22, host: 2222, host_ip: "localhost", id: "ssh", auto_correct: true
+  # default router
+  config.vm.provision "shell",
+  inline: "route add default gw 192.168.100.1; sudo cp /tmp/sshd_config_copy /etc/ssh/sshd_config"
+  
+
+  config.vm.provider :virtualbox do |vb|
+    vb.customize [
+      "modifyvm", :id,
+      "--cpuexecutioncap", "50",
+      "--memory", "256",
+    ]
+  end
+end

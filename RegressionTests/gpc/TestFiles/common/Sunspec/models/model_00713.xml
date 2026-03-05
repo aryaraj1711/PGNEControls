@@ -1,0 +1,255 @@
+<sunSpecModels v="1">
+  <!-- 713: DERStorageCapacity -->
+  <model id="713" len="7" name="DERStorageCapacity">
+    <Profile PNAME="Profile">
+        <Row Number="17">
+            <GPID Type="key1">17</GPID>
+            <MODNO Type="key2">-1</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>Node_Diagnostic</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>int16</POINTTYPE>
+            <POINTOFFSET Type="key3">0</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>60000</PC>
+            <EVENT>1</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Diagnostic Point Event</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>1</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR17</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="18">
+            <GPID Type="key1">18</GPID>
+            <MODNO Type="key2">713</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WHRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">0</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>5</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Energy rating of the DER storage.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR18</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="19">
+            <GPID Type="key1">19</GPID>
+            <MODNO Type="key2">713</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WHAvail</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">1</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>5</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Energy available of the DER storage (WHAvail = WHRtg * SoC * SoH)</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR19</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="20">
+            <GPID Type="key1">20</GPID>
+            <MODNO Type="key2">713</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>SoC</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">2</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>6</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>State of charge of the DER storage.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR20</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="21">
+            <GPID Type="key1">21</GPID>
+            <MODNO Type="key2">713</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>SoH</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">3</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>6</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>State of health of the DER storage.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR21</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="22">
+            <GPID Type="key1">22</GPID>
+            <MODNO Type="key2">713</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>Sta</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>enum16</POINTTYPE>
+            <POINTOFFSET Type="key3">4</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Storage status.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR22</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="23">
+            <GPID Type="key1">23</GPID>
+            <MODNO Type="key2">713</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WH_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">5</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Scale factor for energy capacity.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR23</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="24">
+            <GPID Type="key1">24</GPID>
+            <MODNO Type="key2">713</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>Pct_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">6</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Scale factor for percentage.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR24</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+    </Profile>
+  </model>
+</sunSpecModels>

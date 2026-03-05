@@ -1,0 +1,1964 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Converter>
+    <CONFIGURATION>
+        <Channel Number="254" Name="Logic Engine Master" DisplayName="Logic tags" Type="Master">
+            <PRM>
+                <CHNO Type="CHNO">254</CHNO>
+                <CHSTATE Type="CHSTATE">1</CHSTATE>
+                <PID Type="PID">48</PID>
+            </PRM>
+            <Node Number="65535" DisplayName="Node_65535">
+                <NPRM>
+                    <NODENO Type="NODENO">65535</NODENO>
+                    <NSTATE Type="NSTATE">1</NSTATE>
+                </NPRM>
+                <Profile PNAME="Profile" />
+            </Node>
+        </Channel>
+        <Channel Number="253" Name="Globals Master" DisplayName="Diagnostic tags" Type="Master">
+            <PRM>
+                <CHNO Type="CHNO">253</CHNO>
+                <CHSTATE Type="CHSTATE">1</CHSTATE>
+                <PID Type="PID">49</PID>
+            </PRM>
+            <Node Number="65534" DisplayName="Node_65534">
+                <NPRM>
+                    <NODENO Type="NODENO">65534</NODENO>
+                    <NSTATE Type="NSTATE">1</NSTATE>
+                </NPRM>
+                <Profile PNAME="Profile">
+                    <Row Number="1">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Device Serial Number</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>92</INDEX>
+                        <DLEN>30</DLEN>
+                        <SCANINV>0</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">1</ROWID>
+                        <GPC>5</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>30</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>device_serial_number</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="2">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>CPU Usage</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>91</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL>50</TRIGBYVAL>
+                        <ROWID Type="key1">2</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>cpu_usage</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="3">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>ROM Usage</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>73</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">3</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>rom_usage</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="4">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>RAM Usage</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>74</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">4</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>ram_usage</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="5">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Total RAM</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>133</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">5</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>total_ram</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="6">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Total ROM</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>132</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">6</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>total_rom</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="7">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Up Time</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>76</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">7</ROWID>
+                        <GPC>6</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>up_time</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="8">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Time Sync Status</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>125</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">8</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>time_sync_status</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="9">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Last SYNC Time</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>123</INDEX>
+                        <DLEN>32</DLEN>
+                        <SCANINV>0</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">9</ROWID>
+                        <GPC>6</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>last_sync_time</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="10">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Time Since Last SYNC</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>124</INDEX>
+                        <DLEN>32</DLEN>
+                        <SCANINV>1000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">10</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>time_since_last_sync</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="11">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Last License update date and time</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>98</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">11</ROWID>
+                        <GPC>6</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>last_license_update_date_and_time</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="12">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Last User Access Date and Time</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>97</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">12</ROWID>
+                        <GPC>6</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>last_user_access_date_and_time</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="13">
+                        <CATEGORY>Device INFO</CATEGORY>
+                        <GNAME>Station Name</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>93</INDEX>
+                        <DLEN>16</DLEN>
+                        <SCANINV>0</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">13</ROWID>
+                        <GPC>5</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>16</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>station_name</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="14">
+                        <CATEGORY>Application</CATEGORY>
+                        <GNAME>SW Watchdog Status</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>127</INDEX>
+                        <DLEN>1</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">14</ROWID>
+                        <GPC>1</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>sw_watchdog_status</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="15">
+                        <CATEGORY>Interface</CATEGORY>
+                        <GNAME>Ethernet Port Status</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>99</INDEX>
+                        <DLEN>8</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">15</ROWID>
+                        <GPC>2</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>ethernet_port_status</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="16">
+                        <CATEGORY>Interface</CATEGORY>
+                        <GNAME>Serial Port Status_Port1</GNAME>
+                        <CHNNAME></CHNNAME>
+                        <STNNAME></STNNAME>
+                        <DATAREF></DATAREF>
+                        <INDEX>61</INDEX>
+                        <DLEN>1</DLEN>
+                        <SCANINV>10000</SCANINV>
+                        <EVENT>1</EVENT>
+                        <EVNTTRGLIM></EVNTTRGLIM>
+                        <ENALARM>0</ENALARM>
+                        <TRIGBYVAL></TRIGBYVAL>
+                        <ROWID Type="key1">16</ROWID>
+                        <GPC>1</GPC>
+                        <DATAOFFSET>0</DATAOFFSET>
+                        <NCHARS>0</NCHARS>
+                        <NPOINTS>1</NPOINTS>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>serial_port_status_port1</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                </Profile>
+            </Node>
+        </Channel>
+        <Channel Number="1" Name="IEEE 2030.5 Slave" DisplayName="Channel-1 IEEE 2030.5 Client" Type="Slave">
+            <PRM>
+                <CHNO Type="CHNO">1</CHNO>
+                <CHSTATE Type="CHSTATE">1</CHSTATE>
+                <ComType Type="ComType">0</ComType>
+                <Uri Type="Uri"></Uri>
+                <DevCert Type="DevCert">Channel1_DC.pem</DevCert>
+                <PrivateKey Type="PrivateKey">Channel1_key.pem</PrivateKey>
+                <CaCert Type="CaCert">Channel1_sat-root.pem</CaCert>
+                <SDType Type="SDType">2</SDType>
+                <IPTYPE Type="IPTYPE">1</IPTYPE>
+                <DNSIP Type="DNSIP">192.168.43.30</DNSIP>
+                <Interface>eth0</Interface>
+                <PID Type="PID">55</PID>
+                <NotificationUrl Type="NotificationUrl">https://127.0.0.1:443/notify</NotificationUrl>
+                <InbandRegistration Type="InbandRegistration">0</InbandRegistration>
+                <SubscriptionRenewalTime Type="SubscriptionRenewalTime">1440</SubscriptionRenewalTime>
+            </PRM>
+            <Node Number="1" DisplayName="Node_1">
+                <NPRM>
+                    <NODENO Type="NODENO">1</NODENO>
+                    <NSTATE Type="NSTATE">1</NSTATE>
+                    <NTYPE Type="NTYPE">0</NTYPE>
+                    <LFDI Type="LFDI"></LFDI>
+                    <Pin Type="Pin">130178</Pin>
+                    <Pen Type="Pen">4295</Pen>
+                    <EVTQSZ Type="EVTQSZ">100</EVTQSZ>
+                    <MupMrid Type="MupMrid">46A1D79F3F14678D8F8A55C16AA398F3</MupMrid>
+                </NPRM>
+                <DerList>
+                    <Der Number="1">
+                        <DerType Type="DerType">4</DerType>
+                        <DerId Type="DerId">1</DerId>
+                        <ModesSupported Type="ModesSupported">65535</ModesSupported>
+                        <ModesEnabled Type="ModesEnabled">65535</ModesEnabled>
+                    </Der>
+                </DerList>
+            </Node>
+        </Channel>
+        <Channel Number="2" Name="SunSpec Modbus Master" DisplayName="Channel-2 SunSpec Modbus Master" Type="Master">
+            <PRM>
+                <CHNO Type="CHNO">2</CHNO>
+                <CHSTATE Type="CHSTATE">1</CHSTATE>
+                <PID Type="PID">57</PID>
+                <STANAME Type="STANAME">SunSpec2</STANAME>
+                <TYPE Type="TYPE">1</TYPE>
+                <TRNMODE Type="TRNMODE">1</TRNMODE>
+                <CHTYPE Type="CHTYPE">0</CHTYPE>
+                <CM Type="CM">0</CM>
+                <BAUD Type="BAUD">9600</BAUD>
+                <DB Type="DB">8</DB>
+                <SB Type="SB">1</SB>
+                <Parity Type="Parity">0</Parity>
+                <PORT Type="PORT">Com1</PORT>
+                <FC Type="FC">0</FC>
+                <CTS Type="CTS">15000</CTS>
+                <HTOUT Type="HTOUT">1000</HTOUT>
+                <HSBSOC Type="HSBSOC">0</HSBSOC>
+            </PRM>
+            <Node Number="2" DisplayName="Node_2">
+                <NPRM>
+                    <NODENO Type="NODENO">2</NODENO>
+                    <NSTATE Type="NSTATE">1</NSTATE>
+                    <DIVID Type="DIVID">Node2</DIVID>
+                    <NADDRESS Type="NADDRESS">1</NADDRESS>
+                    <RETRIES Type="RETRIES">3</RETRIES>
+                    <OPP Type="OPP">10</OPP>
+                    <IP Type="IP">0.0.0.0</IP>
+                    <PN Type="PN">1502</PN>
+                    <HTOUT Type="HTOUT">1000</HTOUT>
+                    <ENENCPT Type="ENENCPT">0</ENENCPT>
+                    <CIPHERSUITE Type="CIPHERSUITE">0</CIPHERSUITE>
+                    <PASSWORD Type="PASSWORD"></PASSWORD>
+                </NPRM>
+                <Profile PNAME="Profile">
+                    <Row Number="17">
+                        <GPID Type="key1">17</GPID>
+                        <MODNO Type="key2">-1</MODNO>
+                        <POINTID>Node_Diagnostic</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>int16</POINTTYPE>
+                        <POINTOFFSET Type="key3">0</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>0</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>60000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments>Diagnostic Point Event</Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>1</DIAG>
+                        <GPC>1</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR17</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="18">
+                        <GPID Type="key1">18</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint32_1</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>uint32</POINTTYPE>
+                        <POINTOFFSET Type="key3">34</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>2</POINTSIZE>
+                        <SFOFFSET>130</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR18</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="19">
+                        <GPID Type="key1">19</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint32_2</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>uint32</POINTTYPE>
+                        <POINTOFFSET Type="key3">36</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>2</POINTSIZE>
+                        <SFOFFSET>131</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR19</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="20">
+                        <GPID Type="key1">20</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint32_3</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>uint32</POINTTYPE>
+                        <POINTOFFSET Type="key3">38</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>2</POINTSIZE>
+                        <SFOFFSET>132</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR20</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="21">
+                        <GPID Type="key1">21</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_13</POINTID>
+                        <RPTBLKNO>1</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">140</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>0</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR21</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="22">
+                        <GPID Type="key1">22</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_11</POINTID>
+                        <RPTBLKNO>2</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">156</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>152</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR22</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="24">
+                        <GPID Type="key1">24</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_13</POINTID>
+                        <RPTBLKNO>2</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">158</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>0</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR24</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="25">
+                        <GPID Type="key1">25</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_11</POINTID>
+                        <RPTBLKNO>3</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">174</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>170</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR25</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="27">
+                        <GPID Type="key1">27</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_u</POINTID>
+                        <RPTBLKNO>2</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">159</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>0</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR27</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="28">
+                        <GPID Type="key1">28</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_12</POINTID>
+                        <RPTBLKNO>2</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">157</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>168</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR28</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="29">
+                        <GPID Type="key1">29</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_u</POINTID>
+                        <RPTBLKNO>1</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">141</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>0</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR29</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="30">
+                        <GPID Type="key1">30</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_12</POINTID>
+                        <RPTBLKNO>1</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">139</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>150</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR30</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="31">
+                        <GPID Type="key1">31</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_3</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">12</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>2</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR31</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="32">
+                        <GPID Type="key1">32</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_13</POINTID>
+                        <RPTBLKNO>4</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">194</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>0</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR32</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="33">
+                        <GPID Type="key1">33</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_u</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">15</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>0</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR33</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="34">
+                        <GPID Type="key1">34</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_5</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">14</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>0</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR34</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="35">
+                        <GPID Type="key1">35</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_11</POINTID>
+                        <RPTBLKNO>4</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">192</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>188</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR35</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="37">
+                        <GPID Type="key1">37</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_12</POINTID>
+                        <RPTBLKNO>3</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">175</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>186</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR37</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="38">
+                        <GPID Type="key1">38</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_13</POINTID>
+                        <RPTBLKNO>3</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">176</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>0</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR38</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="39">
+                        <GPID Type="key1">39</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_u</POINTID>
+                        <RPTBLKNO>3</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">177</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>0</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR39</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="40">
+                        <GPID Type="key1">40</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_4</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">13</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>3</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR40</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="42">
+                        <GPID Type="key1">42</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_12</POINTID>
+                        <RPTBLKNO>4</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">193</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>204</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR42</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="43">
+                        <GPID Type="key1">43</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_u</POINTID>
+                        <RPTBLKNO>4</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">195</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>0</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR43</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="44">
+                        <GPID Type="key1">44</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>uint16_1</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>uint16</POINTTYPE>
+                        <POINTOFFSET Type="key3">10</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>0</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR44</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="23">
+                        <GPID Type="key1">23</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>int16_4</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>int16</POINTTYPE>
+                        <POINTOFFSET Type="key3">7</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>3</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR23</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="36">
+                        <GPID Type="key1">36</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>int16_3</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>int16</POINTTYPE>
+                        <POINTOFFSET Type="key3">6</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>2</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR36</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="41">
+                        <GPID Type="key1">41</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>int16_2</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>int16</POINTTYPE>
+                        <POINTOFFSET Type="key3">5</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>1</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR41</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                    <Row Number="45">
+                        <GPID Type="key1">45</GPID>
+                        <MODNO Type="key2">63001</MODNO>
+                        <POINTID>int16_1</POINTID>
+                        <RPTBLKNO>-1</RPTBLKNO>
+                        <POINTTYPE>int16</POINTTYPE>
+                        <POINTOFFSET Type="key3">4</POINTOFFSET>
+                        <BITPOSITION>-1</BITPOSITION>
+                        <POINTSIZE>1</POINTSIZE>
+                        <SFOFFSET>0</SFOFFSET>
+                        <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+                        <PC>1000</PC>
+                        <EVENT>1</EVENT>
+                        <DBAND>0</DBAND>
+                        <SCALE>1</SCALE>
+                        <Comments></Comments>
+                        <NPOINTS>1</NPOINTS>
+                        <DIAG>0</DIAG>
+                        <GPC>2</GPC>
+                        <LOGICEN>0</LOGICEN>
+                        <NAME>CH2N2PR45</NAME>
+                        <TDT></TDT>
+                        <ATTRIBUTE>Read</ATTRIBUTE>
+                        <DIRECTION>Var</DIRECTION>
+                        <QUALITYEN>0</QUALITYEN>
+                        <TIMEEN>0</TIMEEN>
+                        <LOGICPRIORITY>0</LOGICPRIORITY>
+                        <UPDMETH>1</UPDMETH>
+                        <UPDRATE>60</UPDRATE>
+                    </Row>
+                </Profile>
+            </Node>
+        </Channel>
+    </CONFIGURATION>
+    <LogicVariableList />
+    <CustomProtocolGUIDList />
+    <CONVERSION>
+        <ID1>
+            <M2 Number="2" Name="Channel-2 SunSpec Modbus Master_Node_2">
+                <MRow18 Number="18">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="1">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">1</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setESDelay</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow18>
+                <MRow19 Number="19">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="2">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">6</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setESRampTMS</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow19>
+                <MRow20 Number="20">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="3">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">7</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setESRandomDelay</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow20>
+                <MRow21 Number="21">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="4">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">2</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setESHighFreq</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow21>
+                <MRow22 Number="22">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="5">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">4</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setESLowFreq</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow22>
+                <MRow24 Number="24">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="6">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">8</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setGradW</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow24>
+                <MRow25 Number="25">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="7">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">9</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMaxA</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow25>
+                <MRow27 Number="27">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="8">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">10</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMaxAh</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow27>
+                <MRow28 Number="28">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="9">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">11</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMaxChargeRateVA</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow28>
+                <MRow29 Number="29">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="10">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">12</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMaxChargeRateW</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow29>
+                <MRow30 Number="30">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="11">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">13</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMaxDischargeRateVA</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow30>
+                <MRow31 Number="31">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="12">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">14</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMaxDischargeRateW</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow31>
+                <MRow32 Number="32">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="13">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">15</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMaxV</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow32>
+                <MRow33 Number="33">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="14">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">16</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMaxVA</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow33>
+                <MRow34 Number="34">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="15">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">19</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMaxW</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow34>
+                <MRow35 Number="35">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="16">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">20</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMaxWh</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow35>
+                <MRow37 Number="37">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="17">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">21</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMinPFOverExcited</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow37>
+                <MRow38 Number="38">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="18">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">22</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMinPFUnderExcited</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow38>
+                <MRow39 Number="39">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="19">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">23</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMinV</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow39>
+                <MRow40 Number="40">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="20">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">24</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setSoftGradW</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow40>
+                <MRow42 Number="42">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="21">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">25</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setVNom</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow42>
+                <MRow43 Number="43">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="22">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">26</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setVRef</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow43>
+                <MRow44 Number="44">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="23">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">27</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setVRefOfs</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow44>
+                <MRow23 Number="23">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="24">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">3</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setESHighVolt</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow23>
+                <MRow36 Number="36">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="25">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">5</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setESLowVolt</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow36>
+                <MRow41 Number="41">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="26">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">17</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMaxVar</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow41>
+                <MRow45 Number="45">
+                    <MAP1 Number="1" SNODE="Channel-1 IEEE 2030.5 Client_Node_1">
+                        <Row Number="27">
+                            <FunctionSet Type="key1">6</FunctionSet>
+                            <Id Type="key2">1</Id>
+                            <DataSet Type="key3">18</DataSet>
+                            <PowerOfTenMultiplier>0</PowerOfTenMultiplier>
+                            <AccumulationBehaviour>0</AccumulationBehaviour>
+                            <Qualifiers>0</Qualifiers>
+                            <Phase>0</Phase>
+                            <NPOINTS Type="key4">1</NPOINTS>
+                            <DESC>setMaxVarNeg</DESC>
+                            <ActCurvIndx>-1</ActCurvIndx>
+                            <GPC>2</GPC>
+                        </Row>
+                    </MAP1>
+                </MRow45>
+            </M2>
+        </ID1>
+    </CONVERSION>
+    <GENERAL>
+        <Name>SS1</Name>
+        <CMPNAME>Kalkitech</CMPNAME>
+        <Model>28</Model>
+        <Version>SyncConnectConfigurator_V_4.10.4</Version>
+        <Sport>1</Sport>
+        <Eport>1</Eport>
+        <Dist>3</Dist>
+        <ChCount>2</ChCount>
+        <DBMONEN>0</DBMONEN>
+        <DBMONBUF>65535</DBMONBUF>
+        <SDBEDB>0</SDBEDB>
+        <MAXROW>45</MAXROW>
+        <NPOINTS>44</NPOINTS>
+        <COMPATNUM>1</COMPATNUM>
+        <CONFID>1341924387</CONFID>
+        <CONTIMEOUT>60</CONTIMEOUT>
+        <DEVGEN>GEN_C</DEVGEN>
+        <ConfigVersion>1.0</ConfigVersion>
+        <LOCCODE>1</LOCCODE>
+        <LOCNAME>DCU</LOCNAME>
+        <LATTITUDE>0.0</LATTITUDE>
+        <LONGITUDE>0.0</LONGITUDE>
+        <CloudPriURLTout>100</CloudPriURLTout>
+        <CloudPriURLRtryCnt>3</CloudPriURLRtryCnt>
+        <SOKTOUT>60000</SOKTOUT>
+        <SOKRETRYDELAY>10</SOKRETRYDELAY>
+        <TCPKALVPRD>10</TCPKALVPRD>
+        <PINGPERIOD>300</PINGPERIOD>
+        <PINGTOUT>60</PINGTOUT>
+        <TUNPORTSTCP></TUNPORTSTCP>
+        <TUNPORTSUDP></TUNPORTSUDP>
+        <SERIALNUM></SERIALNUM>
+        <CLOUDURL></CLOUDURL>
+        <ACTUALNPOINTS>27</ACTUALNPOINTS>
+        <MAXFSS>100</MAXFSS>
+    </GENERAL>
+    <LOGCONFIG>
+        <ENINTNLOG>1</ENINTNLOG>
+        <INTNLLOGDIR>/tmp/</INTNLLOGDIR>
+        <PROTLOGFILESIZE>512</PROTLOGFILESIZE>
+        <ENSYSLOG>0</ENSYSLOG>
+        <SYSLOGUPDATEMODE>1</SYSLOGUPDATEMODE>
+        <SYSLOGPERIOD>60</SYSLOGPERIOD>
+        <DIAGLOGPS>1</DIAGLOGPS>
+        <ENPDCLOG>0</ENPDCLOG>
+        <LOGELMNTS>200</LOGELMNTS>
+        <LOGFILTER>7</LOGFILTER>
+        <CMMLOGSIZE>800</CMMLOGSIZE>
+        <SYSLOGSIZE>20</SYSLOGSIZE>
+        <SYSLOGDIR>/etc/</SYSLOGDIR>
+        <SYSLOGLEVEL>Critical</SYSLOGLEVEL>
+        <PDCLOGDIR>/etc/</PDCLOGDIR>
+        <PDCLOGSIZE>20</PDCLOGSIZE>
+        <PDCLOGLEVEL>Critical</PDCLOGLEVEL>
+        <OPENVPNLOG>0</OPENVPNLOG>
+        <OPENVPNMODE>/tmp/</OPENVPNMODE>
+        <OPENVPNSIZE>1</OPENVPNSIZE>
+        <DIALUPLOG>0</DIALUPLOG>
+        <DIALUPMODE>/tmp/</DIALUPMODE>
+        <DIALUPSIZE>1</DIALUPSIZE>
+        <IPTYPE>0</IPTYPE>
+        <LOGSERVERIP>0.0.0.0</LOGSERVERIP>
+        <LOGSERVERPORT>514</LOGSERVERPORT>
+        <FACILITY>1</FACILITY>
+        <SEVERITY>1</SEVERITY>
+    </LOGCONFIG>
+    <PORTMAPPING>
+        <COMPORT Count="1">
+            <COM>
+                <KEY>Com1</KEY>
+                <VALUE>ttyS0</VALUE>
+            </COM>
+        </COMPORT>
+        <ETHINTERFACE Count="1">
+            <ETH>
+                <KEY>eth0</KEY>
+                <VALUE>eth0</VALUE>
+            </ETH>
+        </ETHINTERFACE>
+    </PORTMAPPING>
+</Converter>

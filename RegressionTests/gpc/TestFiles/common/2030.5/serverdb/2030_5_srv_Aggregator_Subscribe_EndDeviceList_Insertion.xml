@@ -1,0 +1,37 @@
+<configuration>
+	<SubscriptionList name="SubscriptionList" href="/SubscriptionList">
+		<_name>sub1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<href type="attrib">/SubscriptionList/sub1</href>
+	</SubscriptionList>
+	<EndDeviceList name="EndDeviceList" href="/EndDeviceList">
+		<_name>edev1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<subscribable type="attrib">1</subscribable>
+		<href type="attrib">/EndDeviceList/edev1</href>
+		<_isAggregator>1</_isAggregator>
+	</EndDeviceList>
+	<EndDevice name = "edev1" href="/EndDeviceList/edev1">
+		<_name>1</_name>
+		<href type="attrib">/EndDeviceList/edev1/1</href>
+		<subscribable type="attrib">1</subscribable>
+		<_derCount>1</_derCount>
+		<deviceCategory>00</deviceCategory>
+		<DeviceInformationLink></DeviceInformationLink>
+		<lFDI>090b816c1eb1ae89e37be913a0db89e1e17ab3e5</lFDI>
+		<sFDI>24279835532</sFDI>
+		<changedTime>1594273391</changedTime>
+		<FunctionSetAssignmentsListLink></FunctionSetAssignmentsListLink>
+		<SubscriptionListLink>/SubscriptionList/sub1</SubscriptionListLink>
+		<Registration_pIN>130178</Registration_pIN>
+	</EndDevice>
+	<dcap name = "DeviceCapability" href="/DeviceCapability">
+		<_name>1</_name>
+		<pollRate type="attrib">900</pollRate>
+		<href type="attrib">/dcap</href>
+		<DERProgramListLink></DERProgramListLink>
+		<TimeLink>/tm</TimeLink>
+		<EndDeviceListLink>/EndDeviceList/edev1</EndDeviceListLink>
+		<MirrorUsagePointListLink>/mup</MirrorUsagePointListLink>
+	</dcap>
+</configuration>

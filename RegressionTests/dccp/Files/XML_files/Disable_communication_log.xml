@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with Liquid Studio 2019 (https://www.liquid-technologies.com) -->
+<Configuration xmlns="http://kalkitech.com/sync/XMLSchema/config/01" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kalkitech.com/sync/XMLSchema/config/01 file:///E:/projects/SYNCConnect/4.5/Sprint2/MUT2/Utilities/SchemaFiles/ConfigRoot.xsd">
+    <Device name="SYNCConnect-M1">
+        <GeneralSettings>
+            <EnableSyncDbMonitor>0</EnableSyncDbMonitor>
+            <SerialPortCount>2</SerialPortCount>
+            <EthernetPortCount>1</EthernetPortCount>
+        </GeneralSettings>
+        <LogConfig>
+            <EnableCommunicationLog>0</EnableCommunicationLog>
+        </LogConfig>
+        <PortMapping>
+            <ComPort count="2">
+                <Port key="Com1">gndt</Port>
+                <Port key="Com2">sdzfv</Port>
+            </ComPort>
+            <EthernetPort count="1">
+                <Port key="eth0">xhxd</Port>
+            </EthernetPort>
+        </PortMapping>
+    </Device>
+    <Channels>
+        <ChannelDnp3TcpMaster id="vg" name="sdv">
+            <Params>
+                <ConnectionType>TCP</ConnectionType>
+            </Params>
+            <Nodes>
+                <Node id="Node_1" name="node1">
+                    <Params>
+                        <SourceAddress>2</SourceAddress>
+                        <DestinationAddress>5</DestinationAddress>
+                        <Class0PollInterval>1000</Class0PollInterval>
+                        <EnableDiagnosticPointEvent>1</EnableDiagnosticPointEvent>
+                    </Params>
+                    <Profile>
+                        <DiagnosticRow id="dr">
+                            <ObjectType>BinaryInputs</ObjectType>
+                            <StartAddress>65535</StartAddress>
+                            <NoOfPoints>1</NoOfPoints>
+                        </DiagnosticRow>
+                        <Row id="Row1">
+                            <ObjectType>BinaryInputs</ObjectType>
+                            <StartAddress>1</StartAddress>
+                            <NoOfPoints>1</NoOfPoints>
+                            <Comments>test</Comments>
+                        </Row>
+                        <Row id="Row2">
+                            <ObjectType>DoubleBitInputs</ObjectType>
+                            <StartAddress>1</StartAddress>
+                            <NoOfPoints>1</NoOfPoints>
+                            <Comments>Double Bit Input</Comments>
+                        </Row>
+                        <Row id="Row3" >
+                            <ObjectType>BinaryOutputStatus</ObjectType>
+                            <StartAddress>1001</StartAddress>
+                            <NoOfPoints>100</NoOfPoints>
+                            <Comments>100</Comments>
+                        </Row>
+                        <Row id="Row4">
+                            <ObjectType>AnalogInputs</ObjectType>
+                            <StartAddress>1001</StartAddress>
+                            <NoOfPoints>100</NoOfPoints>
+                            <Deadband>2147483648</Deadband>
+                        </Row>
+                    </Profile>
+                </Node>
+                <Node id="Node_2" name="meter1">
+                    <Params>
+                        <SourceAddress>3</SourceAddress>
+                        <DestinationAddress>6</DestinationAddress>
+                    </Params>
+                    <Profile>
+                        <DiagnosticRow id="dr2">
+                            <ObjectType>BinaryInputs</ObjectType>
+                            <StartAddress>65535</StartAddress>
+                            <NoOfPoints>1</NoOfPoints>
+                        </DiagnosticRow>
+                        <Row id="Row5">
+                            <ObjectType>FrozenCounters</ObjectType>
+                            <StartAddress>1</StartAddress>
+                            <NoOfPoints>1</NoOfPoints>
+                            <Comments>Frozencounterpoint</Comments>
+                        </Row>
+                        <Row id="Row6">
+                            <ObjectType>DoubleBitInputs</ObjectType>
+                            <StartAddress>1</StartAddress>
+                            <NoOfPoints>1</NoOfPoints>
+                            <Comments>Double Bit Input</Comments>
+                        </Row>
+                        <Row id="Row7" >
+                            <ObjectType>BinaryOutputStatus</ObjectType>
+                            <StartAddress>1001</StartAddress>
+                            <NoOfPoints>100</NoOfPoints>
+                            <Comments>100</Comments>
+                        </Row>
+                        <Row id="Row8">
+                            <ObjectType>AnalogInputs</ObjectType>
+                            <StartAddress>1001</StartAddress>
+                            <NoOfPoints>100</NoOfPoints>
+                            <Deadband>2147483648</Deadband>
+                        </Row>
+                    </Profile>
+                </Node>
+                <Node id="Node_3" name="Node3">
+                    <Params>
+                    </Params>
+                    <Profile>
+                        <DiagnosticRow id="dr3">
+                            <ObjectType>BinaryInputs</ObjectType>
+                            <StartAddress>65535</StartAddress>
+                            <NoOfPoints>1</NoOfPoints>
+                        </DiagnosticRow>
+                        <Row id="Row9">
+                            <ObjectType>FrozenCounters</ObjectType>
+                            <StartAddress>1</StartAddress>
+                            <NoOfPoints>1</NoOfPoints>
+                            <Comments>Frozencounterpoint</Comments>
+                        </Row>
+                        <Row id="Row10">
+                            <ObjectType>DoubleBitInputs</ObjectType>
+                            <StartAddress>2</StartAddress>
+                            <NoOfPoints>1</NoOfPoints>
+                            <Comments>Double Bit Input</Comments>
+                        </Row>
+                        <Row id="Row11" >
+                            <ObjectType>BinaryOutputStatus</ObjectType>
+                            <StartAddress>1001</StartAddress>
+                            <NoOfPoints>100</NoOfPoints>
+                            <Comments>100</Comments>
+                        </Row>
+                        <Row id="Row12">
+                            <ObjectType>AnalogInputs</ObjectType>
+                            <StartAddress>1001</StartAddress>
+                            <NoOfPoints>100</NoOfPoints>
+                            <Deadband>2147483648</Deadband>
+                        </Row>
+                    </Profile>
+                </Node>
+            </Nodes>
+        </ChannelDnp3TcpMaster>
+        <ChannelDnp3TcpSlave id="DNPTCPSlave_1" name="Channel_2">
+                <Params>
+                    <IpAddress>192.168.100.11</IpAddress>
+                    <PortNumber>20000</PortNumber>
+                </Params>
+                <Nodes>
+                    <Node id="Node2" name="meter2">
+                        <Params>
+                            <UnsolAllowed>1</UnsolAllowed>
+                            <UnsolClassMask>1</UnsolClassMask>
+                            <UnsolClass1MaxEvents>10</UnsolClass1MaxEvents>
+                            <UnsolClass1MaxDelay>15000</UnsolClass1MaxDelay>
+                            <Object1DefaultVariation>0</Object1DefaultVariation>
+                            <Object2DefaultVariation>0</Object2DefaultVariation>
+                            <Object3DefaultVariation>2</Object3DefaultVariation>
+                        </Params>
+                        <Mapping>
+                            <Row id="map1" ref="Row1" offset="0">
+                                <ObjectType>BinaryInputs</ObjectType>
+                                <StartAddress>1</StartAddress>
+                                <NoOfPoints>1</NoOfPoints>
+                                <StaticDefaultVariation>2</StaticDefaultVariation>
+                                <ChangeEventDefaultVariation>3</ChangeEventDefaultVariation>
+                            </Row>
+                        </Mapping>
+                    </Node>
+                </Nodes>
+        </ChannelDnp3TcpSlave>
+    </Channels>
+</Configuration>
+    

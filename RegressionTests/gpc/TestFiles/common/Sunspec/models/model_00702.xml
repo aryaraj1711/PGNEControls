@@ -1,0 +1,4130 @@
+<sunSpecModels v="1">
+  <!-- 702: DERCapacity-->
+  <model id="702" len="50" name="DERCapacity">
+    <Profile PNAME="Profile">
+        <Row Number="17">
+            <GPID Type="key1">17</GPID>
+            <MODNO Type="key2">-1</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>Node_Diagnostic</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>int16</POINTTYPE>
+            <POINTOFFSET Type="key3">0</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>60000</PC>
+            <EVENT>1</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Diagnostic Point Event</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>1</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR17</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="18">
+            <GPID Type="key1">18</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WMaxRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">0</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum active power rating at unity power factor in watts.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR18</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="19">
+            <GPID Type="key1">19</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WOvrExtRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">1</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Active power rating at specified over-excited power factor in watts.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR19</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="20">
+            <GPID Type="key1">20</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WOvrExtRtgPF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">2</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>44</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Specified over-excited power factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR20</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="21">
+            <GPID Type="key1">21</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WUndExtRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">3</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Active power rating at specified under-excited power factor in watts.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR21</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="22">
+            <GPID Type="key1">22</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WUndExtRtgPF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">4</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>44</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Specified under-excited power factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR22</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="23">
+            <GPID Type="key1">23</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VAMaxRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">5</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>45</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum apparent power rating in voltamperes.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR23</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="24">
+            <GPID Type="key1">24</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VarMaxInjRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">6</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>46</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum injected reactive power rating in vars.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR24</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="25">
+            <GPID Type="key1">25</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VarMaxAbsRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">7</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>46</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum absorbed reactive power rating in vars.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR25</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="26">
+            <GPID Type="key1">26</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WChaRteMaxRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">8</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum active power charge rate in watts.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR26</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="27">
+            <GPID Type="key1">27</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WDisChaRteMaxRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">9</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum active power discharge rate in watts.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR27</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="28">
+            <GPID Type="key1">28</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VAChaRteMaxRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">10</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>45</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum apparent power charge rate in voltamperes.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR28</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="29">
+            <GPID Type="key1">29</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VADisChaRteMaxRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">11</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>45</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum apparent power discharge rate in voltamperes.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR29</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="30">
+            <GPID Type="key1">30</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VNomRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">12</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>47</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>AC voltage nominal rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR30</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="31">
+            <GPID Type="key1">31</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VMaxRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">13</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>47</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>AC voltage maximum rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR31</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="32">
+            <GPID Type="key1">32</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VMinRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">14</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>47</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>AC voltage minimum rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR32</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="33">
+            <GPID Type="key1">33</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>AMaxRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">15</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>48</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>AC current maximum rating in amps.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR33</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="34">
+            <GPID Type="key1">34</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PFOvrExtRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">16</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>44</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Power factor over-excited rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR34</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="35">
+            <GPID Type="key1">35</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PFUndExtRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">17</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>44</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Power factor under-excited rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR35</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="36">
+            <GPID Type="key1">36</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>ReactSusceptRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">18</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>49</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Reactive susceptance that remains connected to the Area EPS in the cease to energize and trip state.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR36</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="37">
+            <GPID Type="key1">37</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>NorOpCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>enum16</POINTTYPE>
+            <POINTOFFSET Type="key3">19</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Normal operating performance category as specified in IEEE 1547-2018.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR37</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="38">
+            <GPID Type="key1">38</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>AbnOpCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>enum16</POINTTYPE>
+            <POINTOFFSET Type="key3">20</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Abnormal operating performance category as specified in IEEE 1547-2018.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR38</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="39">
+            <GPID Type="key1">39</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR39</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="40">
+            <GPID Type="key1">40</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>0</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR40</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="41">
+            <GPID Type="key1">41</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>1</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR41</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="42">
+            <GPID Type="key1">42</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>2</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR42</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="43">
+            <GPID Type="key1">43</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>3</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR43</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="44">
+            <GPID Type="key1">44</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>4</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR44</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="45">
+            <GPID Type="key1">45</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>5</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR45</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="46">
+            <GPID Type="key1">46</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>6</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR46</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="47">
+            <GPID Type="key1">47</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>7</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR47</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="48">
+            <GPID Type="key1">48</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>8</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR48</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="49">
+            <GPID Type="key1">49</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>9</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR49</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="50">
+            <GPID Type="key1">50</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>10</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR50</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="51">
+            <GPID Type="key1">51</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>11</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR51</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="52">
+            <GPID Type="key1">52</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>12</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR52</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="53">
+            <GPID Type="key1">53</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>13</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR53</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="54">
+            <GPID Type="key1">54</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>14</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR54</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="55">
+            <GPID Type="key1">55</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>15</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR55</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="56">
+            <GPID Type="key1">56</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>16</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR56</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="57">
+            <GPID Type="key1">57</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>17</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR57</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="58">
+            <GPID Type="key1">58</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>18</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR58</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="59">
+            <GPID Type="key1">59</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>19</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR59</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="60">
+            <GPID Type="key1">60</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>20</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR60</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="61">
+            <GPID Type="key1">61</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>21</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR61</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="62">
+            <GPID Type="key1">62</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>22</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR62</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="63">
+            <GPID Type="key1">63</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>23</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR63</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="64">
+            <GPID Type="key1">64</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>24</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR64</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="65">
+            <GPID Type="key1">65</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>25</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR65</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="66">
+            <GPID Type="key1">66</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>26</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR66</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="67">
+            <GPID Type="key1">67</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>27</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR67</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="68">
+            <GPID Type="key1">68</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>28</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR68</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="69">
+            <GPID Type="key1">69</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>29</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR69</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="70">
+            <GPID Type="key1">70</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>30</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR70</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="71">
+            <GPID Type="key1">71</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>CtrlModes</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield32</POINTTYPE>
+            <POINTOFFSET Type="key3">21</POINTOFFSET>
+            <BITPOSITION>31</BITPOSITION>
+            <POINTSIZE>2</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Supported control mode functions.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR71</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="72">
+            <GPID Type="key1">72</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR72</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="73">
+            <GPID Type="key1">73</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>0</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR73</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="74">
+            <GPID Type="key1">74</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR74</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="75">
+            <GPID Type="key1">75</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>2</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR75</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="76">
+            <GPID Type="key1">76</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>3</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR76</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="77">
+            <GPID Type="key1">77</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>4</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR77</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="78">
+            <GPID Type="key1">78</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>5</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR78</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="79">
+            <GPID Type="key1">79</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>6</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR79</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="80">
+            <GPID Type="key1">80</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>7</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR80</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="81">
+            <GPID Type="key1">81</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>8</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR81</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="82">
+            <GPID Type="key1">82</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>9</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR82</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="83">
+            <GPID Type="key1">83</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>10</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR83</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="84">
+            <GPID Type="key1">84</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>11</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR84</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="85">
+            <GPID Type="key1">85</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>12</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR85</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="86">
+            <GPID Type="key1">86</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>13</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR86</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="87">
+            <GPID Type="key1">87</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>14</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR87</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="88">
+            <GPID Type="key1">88</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCatRtg</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">23</POINTOFFSET>
+            <BITPOSITION>15</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR88</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="89">
+            <GPID Type="key1">89</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">24</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum active power setting used to adjust maximum active power setting.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR89</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="90">
+            <GPID Type="key1">90</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">24</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum active power setting used to adjust maximum active power setting.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR90</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="91">
+            <GPID Type="key1">91</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WMaxOvrExt</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">25</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Active power setting at specified over-excited power factor in watts.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR91</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="92">
+            <GPID Type="key1">92</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WMaxOvrExt</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">25</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Active power setting at specified over-excited power factor in watts.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR92</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="93">
+            <GPID Type="key1">93</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WOvrExtPF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">26</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>44</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Specified over-excited power factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR93</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="94">
+            <GPID Type="key1">94</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WOvrExtPF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">26</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>44</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Specified over-excited power factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR94</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="95">
+            <GPID Type="key1">95</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WMaxUndExt</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">27</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Active power setting at specified under-excited power factor in watts.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR95</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="96">
+            <GPID Type="key1">96</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WMaxUndExt</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">27</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Active power setting at specified under-excited power factor in watts.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR96</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="97">
+            <GPID Type="key1">97</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WUndExtPF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">28</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>44</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Specified under-excited power factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR97</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="98">
+            <GPID Type="key1">98</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WUndExtPF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">28</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>44</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Specified under-excited power factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR98</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="99">
+            <GPID Type="key1">99</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VAMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">29</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>45</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum apparent power setting used to adjust maximum apparent power rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR99</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="100">
+            <GPID Type="key1">100</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VAMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">29</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>45</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum apparent power setting used to adjust maximum apparent power rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR100</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="101">
+            <GPID Type="key1">101</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VarMaxInj</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">30</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>46</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum injected reactive power setting used to adjust maximum injected reactive power rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR101</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="102">
+            <GPID Type="key1">102</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VarMaxInj</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">30</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>46</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum injected reactive power setting used to adjust maximum injected reactive power rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR102</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="103">
+            <GPID Type="key1">103</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VarMaxAbs</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">31</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>46</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum absorbed reactive power setting used to adjust maximum absorbed reactive power rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR103</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="104">
+            <GPID Type="key1">104</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VarMaxAbs</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">31</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>46</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum absorbed reactive power setting used to adjust maximum absorbed reactive power rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR104</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="105">
+            <GPID Type="key1">105</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WChaRteMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">32</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum active power charge rate setting used to adjust maximum active power charge rate rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR105</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="106">
+            <GPID Type="key1">106</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WChaRteMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">32</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum active power charge rate setting used to adjust maximum active power charge rate rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR106</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="107">
+            <GPID Type="key1">107</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WDisChaRteMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">33</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum active power discharge rate setting used to adjust maximum active power discharge rate rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR107</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="108">
+            <GPID Type="key1">108</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>WDisChaRteMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">33</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>43</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum active power discharge rate setting used to adjust maximum active power discharge rate rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR108</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="109">
+            <GPID Type="key1">109</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VAChaRteMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">34</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>45</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum apparent power charge rate setting used to adjust maximum apparent power charge rate rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR109</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="110">
+            <GPID Type="key1">110</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VAChaRteMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">34</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>45</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum apparent power charge rate setting used to adjust maximum apparent power charge rate rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR110</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="111">
+            <GPID Type="key1">111</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VADisChaRteMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">35</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>45</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum apparent power discharge rate setting used to adjust maximum apparent power discharge rate rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR111</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="112">
+            <GPID Type="key1">112</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VADisChaRteMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">35</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>45</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum apparent power discharge rate setting used to adjust maximum apparent power discharge rate rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR112</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="113">
+            <GPID Type="key1">113</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VNom</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">36</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>47</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Nominal AC voltage setting.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR113</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="114">
+            <GPID Type="key1">114</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VNom</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">36</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>47</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Nominal AC voltage setting.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR114</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="115">
+            <GPID Type="key1">115</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">37</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>47</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>AC voltage maximum setting used to adjust AC voltage maximum rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR115</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="116">
+            <GPID Type="key1">116</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">37</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>47</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>AC voltage maximum setting used to adjust AC voltage maximum rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR116</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="117">
+            <GPID Type="key1">117</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VMin</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">38</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>47</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>AC voltage minimum setting used to adjust AC voltage minimum rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR117</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="118">
+            <GPID Type="key1">118</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VMin</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">38</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>47</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>AC voltage minimum setting used to adjust AC voltage minimum rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR118</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="119">
+            <GPID Type="key1">119</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>AMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">39</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>48</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum AC current setting used to adjust maximum AC current rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR119</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="120">
+            <GPID Type="key1">120</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>AMax</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">39</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>48</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Maximum AC current setting used to adjust maximum AC current rating.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR120</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="121">
+            <GPID Type="key1">121</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PFOvrExt</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">40</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>44</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Power factor over-excited setting.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR121</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="122">
+            <GPID Type="key1">122</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PFOvrExt</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">40</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>44</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Power factor over-excited setting.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR122</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="123">
+            <GPID Type="key1">123</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PFUndExt</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">41</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>44</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Power factor under-excited setting.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR123</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="124">
+            <GPID Type="key1">124</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PFUndExt</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>uint16</POINTTYPE>
+            <POINTOFFSET Type="key3">41</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>44</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Power factor under-excited setting.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR124</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="125">
+            <GPID Type="key1">125</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR125</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="126">
+            <GPID Type="key1">126</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>10</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR126</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Write</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="127">
+            <GPID Type="key1">127</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>0</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR127</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="128">
+            <GPID Type="key1">128</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR128</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="129">
+            <GPID Type="key1">129</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>2</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR129</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="130">
+            <GPID Type="key1">130</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>3</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR130</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="131">
+            <GPID Type="key1">131</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>4</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR131</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="132">
+            <GPID Type="key1">132</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>5</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR132</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="133">
+            <GPID Type="key1">133</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>6</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR133</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="134">
+            <GPID Type="key1">134</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>7</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR134</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="135">
+            <GPID Type="key1">135</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>8</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR135</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="136">
+            <GPID Type="key1">136</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>9</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR136</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="137">
+            <GPID Type="key1">137</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>10</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR137</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="138">
+            <GPID Type="key1">138</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>11</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR138</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="139">
+            <GPID Type="key1">139</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>12</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR139</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="140">
+            <GPID Type="key1">140</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>13</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR140</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="141">
+            <GPID Type="key1">141</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>14</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR141</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="142">
+            <GPID Type="key1">142</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>IntIslandCat</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>bitfield16</POINTTYPE>
+            <POINTOFFSET Type="key3">42</POINTOFFSET>
+            <BITPOSITION>15</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Intentional island categories.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>1</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR142</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="143">
+            <GPID Type="key1">143</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>W_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">43</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Active power scale factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR143</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="144">
+            <GPID Type="key1">144</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>PF_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">44</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Power factor scale factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR144</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="145">
+            <GPID Type="key1">145</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>VA_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">45</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Apparent power scale factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR145</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="146">
+            <GPID Type="key1">146</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>Var_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">46</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Reactive power scale factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR146</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="147">
+            <GPID Type="key1">147</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>V_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">47</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Voltage scale factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR147</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="148">
+            <GPID Type="key1">148</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>A_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">48</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Current scale factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR148</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+        <Row Number="149">
+            <GPID Type="key1">149</GPID>
+            <MODNO Type="key2">702</MODNO>
+            <MODINSTID>0</MODINSTID>
+            <POINTID>S_SF</POINTID>
+            <RPTBLKNO>-1</RPTBLKNO>
+            <POINTTYPE>sunssf</POINTTYPE>
+            <POINTOFFSET Type="key3">49</POINTOFFSET>
+            <BITPOSITION>-1</BITPOSITION>
+            <POINTSIZE>1</POINTSIZE>
+            <SFOFFSET>0</SFOFFSET>
+            <ACTCRVOFFSET>-1</ACTCRVOFFSET>
+            <PC>1000</PC>
+            <EVENT>0</EVENT>
+            <DBAND>0</DBAND>
+            <SCALE>1</SCALE>
+            <Comments>Susceptance scale factor.</Comments>
+            <NPOINTS>1</NPOINTS>
+            <DIAG>0</DIAG>
+            <GPC>2</GPC>
+            <LOGICEN>0</LOGICEN>
+            <NAME>CH1N1PR149</NAME>
+            <TDT></TDT>
+            <ATTRIBUTE>Read</ATTRIBUTE>
+            <DIRECTION>Var</DIRECTION>
+            <QUALITYEN>0</QUALITYEN>
+            <TIMEEN>0</TIMEEN>
+            <LOGICPRIORITY>0</LOGICPRIORITY>
+            <UPDMETH>1</UPDMETH>
+            <UPDRATE>60</UPDRATE>
+        </Row>
+    </Profile>
+  </model>
+</sunSpecModels>
